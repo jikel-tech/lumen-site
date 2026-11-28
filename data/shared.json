@@ -1,5 +1,6 @@
 {
   "ids": [
+    "6fdc97afa352",
     "314bffeeccf2",
     "53f9b899944f",
     "b410f6349d63",
@@ -71,8 +72,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "smartphones",
+  "lastCategory": "culture",
   "log": [
+    {
+      "at": "2026-11-28T16:30:26.575Z",
+      "id": "6fdc97afa352",
+      "title": "Black Friday : les meilleures offres du week-end, avant le Cyber Monday (EN DIRECT)",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-11-28T00:53:54.349Z",
       "id": "314bffeeccf2",
@@ -509,15 +519,6 @@
       "at": "2026-11-02T17:37:11.637Z",
       "id": "f8a8f428d56a",
       "title": "Yann LeCun tient peut-être la preuve que la taille d’un LLM ne fait pas sa qualité",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-01T21:31:13.107Z",
-      "id": "9872f59c8039",
-      "title": "Quel smartphone Samsung Galaxy choisir en 2026 ? Nos recommandations par budget",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
