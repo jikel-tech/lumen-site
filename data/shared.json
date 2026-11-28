@@ -1,5 +1,6 @@
 {
   "ids": [
+    "cbf2bdbe2aad",
     "6fdc97afa352",
     "314bffeeccf2",
     "53f9b899944f",
@@ -72,8 +73,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "culture",
+  "lastCategory": "smartphones",
   "log": [
+    {
+      "at": "2026-11-28T23:09:50.973Z",
+      "id": "cbf2bdbe2aad",
+      "title": "« Dans un supermarché, on n’accepterait jamais de tels écarts pour un même produit » : l’Europe doit mettre fin au chaos des prix aux bornes de charge",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-11-28T16:30:26.575Z",
       "id": "6fdc97afa352",
@@ -510,15 +520,6 @@
       "at": "2026-11-03T00:14:22.950Z",
       "id": "60a2f0712c33",
       "title": "Web host Squarespace lays off 19% of its employees",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-02T17:37:11.637Z",
-      "id": "f8a8f428d56a",
-      "title": "Yann LeCun tient peut-être la preuve que la taille d’un LLM ne fait pas sa qualité",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
