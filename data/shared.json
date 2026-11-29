@@ -1,5 +1,6 @@
 {
   "ids": [
+    "d714810be1dc",
     "a753a22a8455",
     "cbf2bdbe2aad",
     "6fdc97afa352",
@@ -74,8 +75,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "ia",
+  "lastCategory": "smartphones",
   "log": [
+    {
+      "at": "2026-11-29T23:33:30.311Z",
+      "id": "d714810be1dc",
+      "title": "Quels sont les meilleurs airfryers ? Notre comparatif des friteuses à air",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-11-29T16:38:22.603Z",
       "id": "a753a22a8455",
@@ -512,15 +522,6 @@
       "at": "2026-11-03T22:43:44.022Z",
       "id": "f7b02949050d",
       "title": "Ted Schlein’s Ballistic Ventures seeks $490M for new funds amid AI-driven cybersecurity boom",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-03T15:39:21.384Z",
-      "id": "0407086e4e06",
-      "title": "African-owned game Rise of Fearless raises $1 million for expansion",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
