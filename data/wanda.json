@@ -1,5 +1,20 @@
 [
   {
+    "id": "be086bdcbb9e",
+    "title": "Revue de presse économique du 23 au 28 novembre 2026 au Cameroun",
+    "source": "ActuCameroun",
+    "category": "wanda",
+    "sub": "actus",
+    "url": "https://actucameroun.com/2026/11/29/revue-de-presse-economique-du-23-au-28-novembre-2026-au-cameroun/",
+    "pubDate": "2026-11-29T00:01:09.000Z",
+    "summary": "L’actualité économique au Cameroun pour la semaine du 23 au 28 novembre 2026 a été dominée par les débats budgétaires (notamment le poids de la […]",
+    "coverage": 1,
+    "also": [],
+    "image": "https://images.pexels.com/photos/20177679/pexels-photo-20177679.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageBy": "Mwakapila Victor",
+    "imagePage": "https://www.pexels.com/photo/back-view-of-a-man-walking-on-a-street-with-a-bag-of-items-on-his-head-20177679/"
+  },
+  {
     "id": "bb940c382f9d",
     "title": "Cameroun : 36 milliards de FCFA supplémentaires pour accélérer le projet VIVA Bénoué",
     "source": "ActuCameroun",
@@ -2233,20 +2248,5 @@
     "image": "https://images.pexels.com/photos/32391849/pexels-photo-32391849.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "imageBy": "Ness'arts Prod",
     "imagePage": "https://www.pexels.com/photo/aerial-view-of-lush-greenery-and-water-bodies-32391849/"
-  },
-  {
-    "id": "f4de3420065a",
-    "title": "Le Bayern Munich pense à Choupo-Moting pour remplacer Harry Kane",
-    "source": "ActuCameroun",
-    "category": "wanda",
-    "sub": "actus",
-    "url": "https://actucameroun.com/2026/11/24/le-bayern-munich-pense-a-choupo-moting-pour-remplacer-harry-kane/",
-    "pubDate": "2026-11-24T09:38:39.000Z",
-    "summary": "Le Bayern Munich pourrait se tourner vers un visage bien connu pour renforcer son secteur offensif. Selon Sky Sport Allemagne, le club bavarois étudie la […]",
-    "coverage": 1,
-    "also": [],
-    "image": "https://images.pexels.com/photos/33918218/pexels-photo-33918218.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "imageBy": "Olarotimi Awolaja",
-    "imagePage": "https://www.pexels.com/photo/vibrant-street-scene-in-lagos-nigeria-33918218/"
   }
 ]
