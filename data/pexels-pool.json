@@ -1,6 +1,6 @@
 {
   "computer screen code": {
-    "at": "2026-11-22T20:04:48.465Z",
+    "at": "2026-11-30T00:35:03.042Z",
     "photos": [
       {
         "url": "https://images.pexels.com/photos/7325498/pexels-photo-7325498.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -23,6 +23,11 @@
         "page": "https://www.pexels.com/photo/blurry-photo-of-lines-of-code-on-screen-6424591/"
       },
       {
+        "url": "https://images.pexels.com/photos/256502/pexels-photo-256502.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pixabay",
+        "page": "https://www.pexels.com/photo/close-up-of-text-on-black-background-256502/"
+      },
+      {
         "url": "https://images.pexels.com/photos/113850/pexels-photo-113850.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Markus Spiske",
         "page": "https://www.pexels.com/photo/technology-computer-desktop-programming-113850/"
@@ -43,9 +48,9 @@
         "page": "https://www.pexels.com/photo/close-up-of-computer-screen-with-code-34804024/"
       },
       {
-        "url": "https://images.pexels.com/photos/10845119/pexels-photo-10845119.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Abdul Kayum",
-        "page": "https://www.pexels.com/photo/close-up-of-code-on-a-screen-10845119/"
+        "url": "https://images.pexels.com/photos/34803998/pexels-photo-34803998.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Daniil Komov",
+        "page": "https://www.pexels.com/photo/close-up-of-computer-screen-with-code-and-reflection-34803998/"
       },
       {
         "url": "https://images.pexels.com/photos/4955393/pexels-photo-4955393.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -53,9 +58,9 @@
         "page": "https://www.pexels.com/photo/a-black-flat-screen-monitor-4955393/"
       },
       {
-        "url": "https://images.pexels.com/photos/34803998/pexels-photo-34803998.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Daniil Komov",
-        "page": "https://www.pexels.com/photo/close-up-of-computer-screen-with-code-and-reflection-34803998/"
+        "url": "https://images.pexels.com/photos/10845119/pexels-photo-10845119.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Abdul Kayum",
+        "page": "https://www.pexels.com/photo/close-up-of-code-on-a-screen-10845119/"
       },
       {
         "url": "https://images.pexels.com/photos/374560/pexels-photo-374560.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -73,6 +78,11 @@
         "page": "https://www.pexels.com/photo/programming-data-on-a-computer-14553707/"
       },
       {
+        "url": "https://images.pexels.com/photos/2004161/pexels-photo-2004161.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Markus Spiske",
+        "page": "https://www.pexels.com/photo/codes-on-tilt-shift-lens-2004161/"
+      },
+      {
         "url": "https://images.pexels.com/photos/34804011/pexels-photo-34804011.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Daniil Komov",
         "page": "https://www.pexels.com/photo/reflection-in-a-laptop-screen-showing-code-34804011/"
@@ -81,11 +91,6 @@
         "url": "https://images.pexels.com/photos/4816921/pexels-photo-4816921.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Myburgh Roux",
         "page": "https://www.pexels.com/photo/shot-of-computer-screen-with-multicoloured-code-4816921/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/2004161/pexels-photo-2004161.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Markus Spiske",
-        "page": "https://www.pexels.com/photo/codes-on-tilt-shift-lens-2004161/"
       },
       {
         "url": "https://images.pexels.com/photos/4509131/pexels-photo-4509131.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -98,9 +103,9 @@
         "page": "https://www.pexels.com/photo/close-up-photo-of-programming-of-codes-546819/"
       },
       {
-        "url": "https://images.pexels.com/photos/1102797/pexels-photo-1102797.png?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Myburgh Roux",
-        "page": "https://www.pexels.com/photo/programming-codes-screengrab-1102797/"
+        "url": "https://images.pexels.com/photos/10816120/pexels-photo-10816120.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Stanislav Kondratiev",
+        "page": "https://www.pexels.com/photo/screen-with-code-10816120/"
       },
       {
         "url": "https://images.pexels.com/photos/2061168/pexels-photo-2061168.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -108,24 +113,14 @@
         "page": "https://www.pexels.com/photo/text-2061168/"
       },
       {
+        "url": "https://images.pexels.com/photos/1102797/pexels-photo-1102797.png?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Myburgh Roux",
+        "page": "https://www.pexels.com/photo/programming-codes-screengrab-1102797/"
+      },
+      {
         "url": "https://images.pexels.com/photos/4976710/pexels-photo-4976710.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Godfrey  Atima",
         "page": "https://www.pexels.com/photo/close-up-of-codes-on-a-computer-screen-4976710/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/10816120/pexels-photo-10816120.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Stanislav Kondratiev",
-        "page": "https://www.pexels.com/photo/screen-with-code-10816120/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/2764993/pexels-photo-2764993.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Markus Spiske",
-        "page": "https://www.pexels.com/photo/codes-on-a-computer-monitor-2764993/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/34803999/pexels-photo-34803999.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Daniil Komov",
-        "page": "https://www.pexels.com/photo/close-up-of-computer-screen-with-code-display-34803999/"
       },
       {
         "url": "https://images.pexels.com/photos/31177054/pexels-photo-31177054.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -133,19 +128,24 @@
         "page": "https://www.pexels.com/photo/colorful-javascript-code-on-monitor-screen-31177054/"
       },
       {
+        "url": "https://images.pexels.com/photos/34803979/pexels-photo-34803979.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Daniil Komov",
+        "page": "https://www.pexels.com/photo/modern-workspace-with-coding-laptop-and-coffee-34803979/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/2764993/pexels-photo-2764993.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Markus Spiske",
+        "page": "https://www.pexels.com/photo/codes-on-a-computer-monitor-2764993/"
+      },
+      {
         "url": "https://images.pexels.com/photos/5380603/pexels-photo-5380603.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Tima Miroshnichenko",
         "page": "https://www.pexels.com/photo/person-using-computer-5380603/"
       },
       {
-        "url": "https://images.pexels.com/photos/1921326/pexels-photo-1921326.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Markus Spiske",
-        "page": "https://www.pexels.com/photo/display-coding-programming-development-1921326/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/34803979/pexels-photo-34803979.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "url": "https://images.pexels.com/photos/34803999/pexels-photo-34803999.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Daniil Komov",
-        "page": "https://www.pexels.com/photo/modern-workspace-with-coding-laptop-and-coffee-34803979/"
+        "page": "https://www.pexels.com/photo/close-up-of-computer-screen-with-code-display-34803999/"
       },
       {
         "url": "https://images.pexels.com/photos/270632/pexels-photo-270632.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -155,7 +155,7 @@
     ]
   },
   "mobile phone hands": {
-    "at": "2026-11-22T20:04:49.349Z",
+    "at": "2026-11-30T00:35:02.760Z",
     "photos": [
       {
         "url": "https://images.pexels.com/photos/18160079/pexels-photo-18160079.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -213,6 +213,11 @@
         "page": "https://www.pexels.com/photo/hands-holding-cellphone-11354240/"
       },
       {
+        "url": "https://images.pexels.com/photos/5356640/pexels-photo-5356640.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Roberto Hund",
+        "page": "https://www.pexels.com/photo/close-up-of-a-woman-using-a-phone-5356640/"
+      },
+      {
         "url": "https://images.pexels.com/photos/215367/pexels-photo-215367.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "thomas vanhaecht",
         "page": "https://www.pexels.com/photo/person-using-smartphone-shallow-focus-photography-215367/"
@@ -223,19 +228,9 @@
         "page": "https://www.pexels.com/photo/close-up-photo-of-a-person-holding-cellphone-8554617/"
       },
       {
-        "url": "https://images.pexels.com/photos/5356640/pexels-photo-5356640.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Roberto Hund",
-        "page": "https://www.pexels.com/photo/close-up-of-a-woman-using-a-phone-5356640/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/5835330/pexels-photo-5835330.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Tim  Samuel",
-        "page": "https://www.pexels.com/photo/man-touching-screen-of-smartphone-on-street-5835330/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/1283371/pexels-photo-1283371.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Katrien Grevendonck",
-        "page": "https://www.pexels.com/photo/man-holding-iphone-1283371/"
+        "url": "https://images.pexels.com/photos/11633570/pexels-photo-11633570.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Alexey Demidov",
+        "page": "https://www.pexels.com/photo/person-holding-a-mobile-phone-11633570/"
       },
       {
         "url": "https://images.pexels.com/photos/11391948/pexels-photo-11391948.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -243,19 +238,14 @@
         "page": "https://www.pexels.com/photo/person-using-a-smartphone-11391948/"
       },
       {
-        "url": "https://images.pexels.com/photos/11633570/pexels-photo-11633570.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Alexey Demidov",
-        "page": "https://www.pexels.com/photo/person-holding-a-mobile-phone-11633570/"
+        "url": "https://images.pexels.com/photos/1283371/pexels-photo-1283371.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Katrien Grevendonck",
+        "page": "https://www.pexels.com/photo/man-holding-iphone-1283371/"
       },
       {
-        "url": "https://images.pexels.com/photos/9970966/pexels-photo-9970966.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Alexey Demidov",
-        "page": "https://www.pexels.com/photo/close-up-photo-a-person-holding-white-cellphone-9970966/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/15627242/pexels-photo-15627242.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Chikkku Thekkekara",
-        "page": "https://www.pexels.com/photo/close-up-of-a-man-using-a-smartphone-15627242/"
+        "url": "https://images.pexels.com/photos/5835330/pexels-photo-5835330.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Tim  Samuel",
+        "page": "https://www.pexels.com/photo/man-touching-screen-of-smartphone-on-street-5835330/"
       },
       {
         "url": "https://images.pexels.com/photos/7495198/pexels-photo-7495198.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -263,14 +253,39 @@
         "page": "https://www.pexels.com/photo/close-up-shot-of-a-person-holding-a-smartphone-7495198/"
       },
       {
-        "url": "https://images.pexels.com/photos/12829/pexels-photo-12829.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "freestocks.org",
-        "page": "https://www.pexels.com/photo/person-using-nexus-smartphone-12829/"
+        "url": "https://images.pexels.com/photos/15627242/pexels-photo-15627242.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Chikkku Thekkekara",
+        "page": "https://www.pexels.com/photo/close-up-of-a-man-using-a-smartphone-15627242/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/3605/person-woman-apple-iphone.jpg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "JÉSHOOTS",
+        "page": "https://www.pexels.com/photo/apple-communication-digital-iphone-3605/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/32742131/pexels-photo-32742131.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Zulfugar Karimov",
+        "page": "https://www.pexels.com/photo/woman-texting-outdoors-in-casual-outfit-32742131/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/9970966/pexels-photo-9970966.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Alexey Demidov",
+        "page": "https://www.pexels.com/photo/close-up-photo-a-person-holding-white-cellphone-9970966/"
       },
       {
         "url": "https://images.pexels.com/photos/8121691/pexels-photo-8121691.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "MART  PRODUCTION",
         "page": "https://www.pexels.com/photo/a-person-using-a-cellphone-8121691/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/12829/pexels-photo-12829.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "freestocks.org",
+        "page": "https://www.pexels.com/photo/person-using-nexus-smartphone-12829/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/15451076/pexels-photo-15451076.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Suki Lee",
+        "page": "https://www.pexels.com/photo/close-up-photo-of-person-holding-a-smartphone-15451076/"
       },
       {
         "url": "https://images.pexels.com/photos/1458283/pexels-photo-1458283.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -283,29 +298,14 @@
         "page": "https://www.pexels.com/photo/a-person-holding-a-smartphone-8989465/"
       },
       {
-        "url": "https://images.pexels.com/photos/14551/pexels-photo-14551.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "freestocks.org",
-        "page": "https://www.pexels.com/photo/person-holding-sony-android-smartphone-14551/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/15451076/pexels-photo-15451076.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Suki Lee",
-        "page": "https://www.pexels.com/photo/close-up-photo-of-person-holding-a-smartphone-15451076/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/3605/person-woman-apple-iphone.jpg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "JÉSHOOTS",
-        "page": "https://www.pexels.com/photo/apple-communication-digital-iphone-3605/"
-      },
-      {
         "url": "https://images.pexels.com/photos/7411941/pexels-photo-7411941.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Monstera Production",
         "page": "https://www.pexels.com/photo/person-holding-a-black-smartphone-7411941/"
       },
       {
-        "url": "https://images.pexels.com/photos/9558258/pexels-photo-9558258.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "MART  PRODUCTION",
-        "page": "https://www.pexels.com/photo/person-holding-blue-and-black-smartphone-9558258/"
+        "url": "https://images.pexels.com/photos/14551/pexels-photo-14551.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "freestocks.org",
+        "page": "https://www.pexels.com/photo/person-holding-sony-android-smartphone-14551/"
       }
     ]
   },
@@ -465,7 +465,7 @@
     ]
   },
   "robot technology": {
-    "at": "2026-11-22T20:04:48.103Z",
+    "at": "2026-11-30T00:35:03.588Z",
     "photos": [
       {
         "url": "https://images.pexels.com/photos/8566470/pexels-photo-8566470.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -483,24 +483,29 @@
         "page": "https://www.pexels.com/photo/close-up-shot-of-white-toy-robot-8294620/"
       },
       {
-        "url": "https://images.pexels.com/photos/8566536/pexels-photo-8566536.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Kindel Media",
-        "page": "https://www.pexels.com/photo/close-up-photo-of-toy-robot-8566536/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/8294792/pexels-photo-8294792.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Pavel Danilyuk",
-        "page": "https://www.pexels.com/photo/a-white-and-black-robot-with-illuminated-blue-eyes-8294792/"
-      },
-      {
         "url": "https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Alex Knight",
         "page": "https://www.pexels.com/photo/high-angle-photo-of-robot-2599244/"
       },
       {
+        "url": "https://images.pexels.com/photos/8566536/pexels-photo-8566536.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Kindel Media",
+        "page": "https://www.pexels.com/photo/close-up-photo-of-toy-robot-8566536/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8294660/pexels-photo-8294660.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pavel Danilyuk",
+        "page": "https://www.pexels.com/photo/white-toy-robot-on-blue-background-8294660/"
+      },
+      {
         "url": "https://images.pexels.com/photos/8294654/pexels-photo-8294654.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Pavel Danilyuk",
         "page": "https://www.pexels.com/photo/white-toy-robot-of-pink-and-purple-background-8294654/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8294792/pexels-photo-8294792.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pavel Danilyuk",
+        "page": "https://www.pexels.com/photo/a-white-and-black-robot-with-illuminated-blue-eyes-8294792/"
       },
       {
         "url": "https://images.pexels.com/photos/8439093/pexels-photo-8439093.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -513,11 +518,6 @@
         "page": "https://www.pexels.com/photo/a-man-and-a-woman-wearing-white-coats-and-protective-goggles-8439008/"
       },
       {
-        "url": "https://images.pexels.com/photos/8294660/pexels-photo-8294660.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Pavel Danilyuk",
-        "page": "https://www.pexels.com/photo/white-toy-robot-on-blue-background-8294660/"
-      },
-      {
         "url": "https://images.pexels.com/photos/8438976/pexels-photo-8438976.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Pavel Danilyuk",
         "page": "https://www.pexels.com/photo/a-video-camera-on-a-stand-8438976/"
@@ -528,9 +528,19 @@
         "page": "https://www.pexels.com/photo/robot-in-corridor-of-goethe-institut-nigeria-16544931/"
       },
       {
+        "url": "https://images.pexels.com/photos/8438983/pexels-photo-8438983.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pavel Danilyuk",
+        "page": "https://www.pexels.com/photo/a-robot-holding-a-flower-8438983/"
+      },
+      {
         "url": "https://images.pexels.com/photos/8566467/pexels-photo-8566467.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Kindel Media",
         "page": "https://www.pexels.com/photo/white-and-blue-robot-toy-on-blue-string-lights-8566467/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/34207369/pexels-photo-34207369.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Freek Wolsink",
+        "page": "https://www.pexels.com/photo/blue-yaskawa-industrial-robot-in-showcase-display-34207369/"
       },
       {
         "url": "https://images.pexels.com/photos/8294616/pexels-photo-8294616.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -543,14 +553,9 @@
         "page": "https://www.pexels.com/photo/white-robot-on-black-surface-8294601/"
       },
       {
-        "url": "https://images.pexels.com/photos/34207369/pexels-photo-34207369.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Freek Wolsink",
-        "page": "https://www.pexels.com/photo/blue-yaskawa-industrial-robot-in-showcase-display-34207369/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/8294552/pexels-photo-8294552.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "url": "https://images.pexels.com/photos/8294605/pexels-photo-8294605.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Pavel Danilyuk",
-        "page": "https://www.pexels.com/photo/robot-standing-on-black-surface-8294552/"
+        "page": "https://www.pexels.com/photo/close-up-shot-of-a-white-robot-8294605/"
       },
       {
         "url": "https://images.pexels.com/photos/8439083/pexels-photo-8439083.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -558,19 +563,19 @@
         "page": "https://www.pexels.com/photo/a-robot-holding-a-wine-8439083/"
       },
       {
-        "url": "https://images.pexels.com/photos/8294605/pexels-photo-8294605.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Pavel Danilyuk",
-        "page": "https://www.pexels.com/photo/close-up-shot-of-a-white-robot-8294605/"
-      },
-      {
         "url": "https://images.pexels.com/photos/8294626/pexels-photo-8294626.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Pavel Danilyuk",
         "page": "https://www.pexels.com/photo/close-up-shot-of-white-toy-robot-on-black-surface-8294626/"
       },
       {
-        "url": "https://images.pexels.com/photos/8294595/pexels-photo-8294595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "url": "https://images.pexels.com/photos/8438994/pexels-photo-8438994.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Pavel Danilyuk",
-        "page": "https://www.pexels.com/photo/white-robot-in-gray-background-8294595/"
+        "page": "https://www.pexels.com/photo/scientists-testing-a-device-8438994/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8294552/pexels-photo-8294552.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pavel Danilyuk",
+        "page": "https://www.pexels.com/photo/robot-standing-on-black-surface-8294552/"
       },
       {
         "url": "https://images.pexels.com/photos/8566526/pexels-photo-8566526.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -578,19 +583,14 @@
         "page": "https://www.pexels.com/photo/low-angle-shot-of-robot-8566526/"
       },
       {
-        "url": "https://images.pexels.com/photos/8438983/pexels-photo-8438983.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Pavel Danilyuk",
-        "page": "https://www.pexels.com/photo/a-robot-holding-a-flower-8438983/"
-      },
-      {
         "url": "https://images.pexels.com/photos/8566540/pexels-photo-8566540.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Kindel Media",
         "page": "https://www.pexels.com/photo/close-up-photo-of-toy-robot-8566540/"
       },
       {
-        "url": "https://images.pexels.com/photos/8294658/pexels-photo-8294658.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "url": "https://images.pexels.com/photos/8294595/pexels-photo-8294595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Pavel Danilyuk",
-        "page": "https://www.pexels.com/photo/close-up-shot-of-white-toy-robot-in-blue-background-8294658/"
+        "page": "https://www.pexels.com/photo/white-robot-in-gray-background-8294595/"
       },
       {
         "url": "https://images.pexels.com/photos/8294662/pexels-photo-8294662.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -603,14 +603,14 @@
         "page": "https://www.pexels.com/photo/close-up-shot-of-white-toy-robot-on-blue-background-8294665/"
       },
       {
-        "url": "https://images.pexels.com/photos/8294609/pexels-photo-8294609.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "url": "https://images.pexels.com/photos/8438921/pexels-photo-8438921.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Pavel Danilyuk",
-        "page": "https://www.pexels.com/photo/close-up-shot-of-a-toy-8294609/"
+        "page": "https://www.pexels.com/photo/a-bearded-man-playing-chess-8438921/"
       },
       {
-        "url": "https://images.pexels.com/photos/8294591/pexels-photo-8294591.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "url": "https://images.pexels.com/photos/8294658/pexels-photo-8294658.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Pavel Danilyuk",
-        "page": "https://www.pexels.com/photo/close-up-shot-of-a-toy-8294591/"
+        "page": "https://www.pexels.com/photo/close-up-shot-of-white-toy-robot-in-blue-background-8294658/"
       },
       {
         "url": "https://images.pexels.com/photos/8294611/pexels-photo-8294611.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -620,7 +620,7 @@
     ]
   },
   "smartphone": {
-    "at": "2026-11-22T20:04:47.836Z",
+    "at": "2026-11-30T00:35:03.877Z",
     "photos": [
       {
         "url": "https://images.pexels.com/photos/47261/pexels-photo-47261.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -648,11 +648,6 @@
         "page": "https://www.pexels.com/photo/various-smartphones-displaying-app-icons-on-wooden-surface-36680543/"
       },
       {
-        "url": "https://images.pexels.com/photos/41179675/pexels-photo-41179675.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Andrey Matveev",
-        "page": "https://www.pexels.com/photo/colorful-smartphones-arrangement-on-yellow-background-41179675/"
-      },
-      {
         "url": "https://images.pexels.com/photos/27350774/pexels-photo-27350774.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Andrey Matveev",
         "page": "https://www.pexels.com/photo/the-different-types-of-smartphones-that-are-on-display-27350774/"
@@ -663,14 +658,19 @@
         "page": "https://www.pexels.com/photo/lineup-of-modern-smartphones-on-display-39903142/"
       },
       {
+        "url": "https://images.pexels.com/photos/40576001/pexels-photo-40576001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Larysa Stratiichuk",
+        "page": "https://www.pexels.com/photo/energetic-party-scene-with-crowd-and-lights-40576001/"
+      },
+      {
         "url": "https://images.pexels.com/photos/33797540/pexels-photo-33797540.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Andrey Matveev",
         "page": "https://www.pexels.com/photo/comparison-of-two-modern-smartphones-on-a-surface-33797540/"
       },
       {
-        "url": "https://images.pexels.com/photos/40576001/pexels-photo-40576001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Larysa Stratiichuk",
-        "page": "https://www.pexels.com/photo/energetic-party-scene-with-crowd-and-lights-40576001/"
+        "url": "https://images.pexels.com/photos/33274220/pexels-photo-33274220.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Kader Azra Namuslu",
+        "page": "https://www.pexels.com/photo/exciting-concert-captured-with-smartphones-33274220/"
       },
       {
         "url": "https://images.pexels.com/photos/33915434/pexels-photo-33915434.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -683,19 +683,9 @@
         "page": "https://www.pexels.com/photo/iphone-smartphone-app-i-os-5417844/"
       },
       {
-        "url": "https://images.pexels.com/photos/33274220/pexels-photo-33274220.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Kader Azra Namuslu",
-        "page": "https://www.pexels.com/photo/exciting-concert-captured-with-smartphones-33274220/"
-      },
-      {
         "url": "https://images.pexels.com/photos/10883732/pexels-photo-10883732.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Animesh Srivastava",
         "page": "https://www.pexels.com/photo/close-up-photography-of-a-blue-iphone-10883732/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/18117276/pexels-photo-18117276.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Julia Kolchigina",
-        "page": "https://www.pexels.com/photo/man-taking-a-photo-of-a-tower-18117276/"
       },
       {
         "url": "https://images.pexels.com/photos/5243203/pexels-photo-5243203.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -703,14 +693,14 @@
         "page": "https://www.pexels.com/photo/close-up-of-modern-smartphone-camera-on-black-background-5243203/"
       },
       {
+        "url": "https://images.pexels.com/photos/18117276/pexels-photo-18117276.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Julia Kolchigina",
+        "page": "https://www.pexels.com/photo/man-taking-a-photo-of-a-tower-18117276/"
+      },
+      {
         "url": "https://images.pexels.com/photos/969462/pexels-photo-969462.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "FOX ^.ᆽ.^= ∫",
         "page": "https://www.pexels.com/photo/person-holding-black-android-smartphone-with-black-case-969462/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/40575975/pexels-photo-40575975.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Larysa Stratiichuk",
-        "page": "https://www.pexels.com/photo/outdoor-concert-with-audience-enjoying-live-performance-40575975/"
       },
       {
         "url": "https://images.pexels.com/photos/16840499/pexels-photo-16840499.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -718,14 +708,14 @@
         "page": "https://www.pexels.com/photo/couple-using-instagram-in-car-16840499/"
       },
       {
+        "url": "https://images.pexels.com/photos/40575975/pexels-photo-40575975.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Larysa Stratiichuk",
+        "page": "https://www.pexels.com/photo/outdoor-concert-with-audience-enjoying-live-performance-40575975/"
+      },
+      {
         "url": "https://images.pexels.com/photos/20509343/pexels-photo-20509343.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Görkem Cetinkaya",
         "page": "https://www.pexels.com/photo/close-up-of-a-man-photographing-a-mosque-with-a-smartphone-20509343/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/17467837/pexels-photo-17467837.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Soundarapandian MS",
-        "page": "https://www.pexels.com/photo/close-up-of-a-smartphone-17467837/"
       },
       {
         "url": "https://images.pexels.com/photos/4114779/pexels-photo-4114779.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -733,14 +723,24 @@
         "page": "https://www.pexels.com/photo/humorous-slogan-on-smartphone-4114779/"
       },
       {
-        "url": "https://images.pexels.com/photos/4341198/pexels-photo-4341198.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Burkay Canatar",
-        "page": "https://www.pexels.com/photo/close-up-photo-of-person-taking-photo-with-a-smartphone-4341198/"
+        "url": "https://images.pexels.com/photos/17467837/pexels-photo-17467837.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Soundarapandian MS",
+        "page": "https://www.pexels.com/photo/close-up-of-a-smartphone-17467837/"
       },
       {
         "url": "https://images.pexels.com/photos/3999587/pexels-photo-3999587.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Gantas Vaičiulėnas",
         "page": "https://www.pexels.com/photo/smartphone-on-white-table-3999587/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/4341198/pexels-photo-4341198.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Burkay Canatar",
+        "page": "https://www.pexels.com/photo/close-up-photo-of-person-taking-photo-with-a-smartphone-4341198/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/270283/pexels-photo-270283.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pixabay",
+        "page": "https://www.pexels.com/photo/space-gray-iphone-5s-270283/"
       },
       {
         "url": "https://images.pexels.com/photos/28243791/pexels-photo-28243791.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -768,9 +768,9 @@
         "page": "https://www.pexels.com/photo/closeup-view-of-white-smart-phone-connectors-details-6388/"
       },
       {
-        "url": "https://images.pexels.com/photos/6901037/pexels-photo-6901037.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Zain Ali",
-        "page": "https://www.pexels.com/photo/person-holding-black-mobile-phone-6901037/"
+        "url": "https://images.pexels.com/photos/347696/pexels-photo-347696.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Torsten Dettlaff",
+        "page": "https://www.pexels.com/photo/closeup-photo-of-black-iphone-7-347696/"
       }
     ]
   },
@@ -1395,7 +1395,7 @@
     ]
   },
   "phone screen technology": {
-    "at": "2026-11-22T20:04:47.468Z",
+    "at": "2026-11-30T00:35:03.315Z",
     "photos": [
       {
         "url": "https://images.pexels.com/photos/9783836/pexels-photo-9783836.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -1473,29 +1473,19 @@
         "page": "https://www.pexels.com/photo/a-smartphone-in-close-up-photography-7662059/"
       },
       {
-        "url": "https://images.pexels.com/photos/5437583/pexels-photo-5437583.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Brett Jordan",
-        "page": "https://www.pexels.com/photo/iphone-smartphone-app-i-os-5437583/"
-      },
-      {
         "url": "https://images.pexels.com/photos/9558936/pexels-photo-9558936.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "MART  PRODUCTION",
         "page": "https://www.pexels.com/photo/person-holding-black-iphone-5-with-green-case-9558936/"
       },
       {
+        "url": "https://images.pexels.com/photos/5437583/pexels-photo-5437583.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Brett Jordan",
+        "page": "https://www.pexels.com/photo/iphone-smartphone-app-i-os-5437583/"
+      },
+      {
         "url": "https://images.pexels.com/photos/97899/pexels-photo-97899.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Kaique Rocha",
         "page": "https://www.pexels.com/photo/person-holding-iphone-6-outdoor-97899/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/16195406/pexels-photo-16195406.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Erik Mclean",
-        "page": "https://www.pexels.com/photo/unlocked-phone-lying-on-lichen-covered-rock-16195406/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/6377/man-hand-smartphone-lake.jpg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Karolina Grabowska www.kaboompics.com",
-        "page": "https://www.pexels.com/photo/man-taking-photo-of-a-lake-with-mobile-phone-6377/"
       },
       {
         "url": "https://images.pexels.com/photos/4114806/pexels-photo-4114806.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -1508,9 +1498,19 @@
         "page": "https://www.pexels.com/photo/person-holding-a-smartphone-5337378/"
       },
       {
-        "url": "https://images.pexels.com/photos/971325/pexels-photo-971325.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Zain Ali",
-        "page": "https://www.pexels.com/photo/android-smartphone-971325/"
+        "url": "https://images.pexels.com/photos/16195406/pexels-photo-16195406.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Erik Mclean",
+        "page": "https://www.pexels.com/photo/unlocked-phone-lying-on-lichen-covered-rock-16195406/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/6377/man-hand-smartphone-lake.jpg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Karolina Grabowska www.kaboompics.com",
+        "page": "https://www.pexels.com/photo/man-taking-photo-of-a-lake-with-mobile-phone-6377/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/270283/pexels-photo-270283.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pixabay",
+        "page": "https://www.pexels.com/photo/space-gray-iphone-5s-270283/"
       },
       {
         "url": "https://images.pexels.com/photos/36136699/pexels-photo-36136699.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -1518,9 +1518,9 @@
         "page": "https://www.pexels.com/photo/smartphone-on-dark-surface-with-app-screen-36136699/"
       },
       {
-        "url": "https://images.pexels.com/photos/1188750/pexels-photo-1188750.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Alex Fu",
-        "page": "https://www.pexels.com/photo/black-android-smartphone-1188750/"
+        "url": "https://images.pexels.com/photos/971325/pexels-photo-971325.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Zain Ali",
+        "page": "https://www.pexels.com/photo/android-smartphone-971325/"
       },
       {
         "url": "https://images.pexels.com/photos/6406691/pexels-photo-6406691.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -1528,24 +1528,24 @@
         "page": "https://www.pexels.com/photo/digital-wallet-app-on-smartphone-6406691/"
       },
       {
+        "url": "https://images.pexels.com/photos/1188750/pexels-photo-1188750.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Alex Fu",
+        "page": "https://www.pexels.com/photo/black-android-smartphone-1188750/"
+      },
+      {
         "url": "https://images.pexels.com/photos/16658257/pexels-photo-16658257.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "상덕 박",
         "page": "https://www.pexels.com/photo/damaged-cellphone-lying-down-on-sunlit-asphalt-16658257/"
       },
       {
-        "url": "https://images.pexels.com/photos/1042143/pexels-photo-1042143.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Essow K",
-        "page": "https://www.pexels.com/photo/turned-on-iphone-x-with-yellow-case-1042143/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/279218/pexels-photo-279218.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Pixabay",
-        "page": "https://www.pexels.com/photo/space-gray-iphone-6-displaying-black-screen-279218/"
-      },
-      {
         "url": "https://images.pexels.com/photos/424299/pexels-photo-424299.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Mateusz Dach",
         "page": "https://www.pexels.com/photo/black-android-smartphone-424299/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/1042143/pexels-photo-1042143.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Essow K",
+        "page": "https://www.pexels.com/photo/turned-on-iphone-x-with-yellow-case-1042143/"
       }
     ]
   },
@@ -27091,6 +27091,726 @@
         "url": "https://images.pexels.com/photos/29873585/pexels-photo-29873585.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Laura Chouette",
         "page": "https://www.pexels.com/photo/decorative-gift-boxes-with-elegant-wrapping-29873585/"
+      }
+    ]
+  },
+  "reusable rocket launch": {
+    "at": "2026-11-30T00:34:59.463Z",
+    "photos": [
+      {
+        "url": "https://images.pexels.com/photos/7327336/pexels-photo-7327336.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Forest Katsch",
+        "page": "https://www.pexels.com/photo/a-rocket-launching-in-the-sky-7327336/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/18015296/pexels-photo-18015296.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "john mckenna",
+        "page": "https://www.pexels.com/photo/modern-space-rocket-18015296/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/36782610/pexels-photo-36782610.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Léa Claisse",
+        "page": "https://www.pexels.com/photo/two-large-space-rockets-at-le-bourget-air-show-36782610/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/6289027/pexels-photo-6289027.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Monstera Production",
+        "page": "https://www.pexels.com/photo/vector-illustration-of-cheerful-man-in-flying-rocket-6289027/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/796206/pexels-photo-796206.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Edvin Richardson",
+        "page": "https://www.pexels.com/photo/space-shuttle-launch-during-nighttime-796206/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/30739687/pexels-photo-30739687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Алексей Антонов",
+        "page": "https://www.pexels.com/photo/soyuz-rocket-on-display-at-vdnkh-in-moscow-30739687/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/15061966/pexels-photo-15061966.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Jeswin  Thomas",
+        "page": "https://www.pexels.com/photo/spacex-rocket-facility-starbase-15061966/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/11913241/pexels-photo-11913241.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Daniel Dzejak",
+        "page": "https://www.pexels.com/photo/a-rocket-on-the-nasa-launch-pad-11913241/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/12861275/pexels-photo-12861275.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "iCliff Agendia",
+        "page": "https://www.pexels.com/photo/space-x-rocket-and-building-exterior-against-blue-sky-12861275/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/7106020/pexels-photo-7106020.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Kindel Media",
+        "page": "https://www.pexels.com/photo/a-boy-playing-a-rocket-7106020/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/26051347/pexels-photo-26051347.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Eclipse Chasers",
+        "page": "https://www.pexels.com/photo/rocket-launch-over-abandoned-pool-26051347/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/10639547/pexels-photo-10639547.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Ocean Camera Space Corp.",
+        "page": "https://www.pexels.com/photo/the-bn2-1-tank-in-texas-10639547/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/38847777/pexels-photo-38847777.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Nikita Kulikov",
+        "page": "https://www.pexels.com/photo/vostok-rocket-at-outdoor-launch-pad-38847777/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/7197580/pexels-photo-7197580.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Javier  Mendoza",
+        "page": "https://www.pexels.com/photo/close-up-of-a-space-rocket-7197580/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/13228960/pexels-photo-13228960.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "john mckenna",
+        "page": "https://www.pexels.com/photo/spaceship-in-space-center-in-florida-usa-13228960/"
+      }
+    ]
+  },
+  "smart contact lens": {
+    "at": "2026-11-30T00:34:59.696Z",
+    "photos": [
+      {
+        "url": "https://images.pexels.com/photos/5843363/pexels-photo-5843363.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Nataliya Vaitkevich",
+        "page": "https://www.pexels.com/photo/woman-putting-on-her-contact-lens-5843363/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/39677819/pexels-photo-39677819.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Quyet Nguyen",
+        "page": "https://www.pexels.com/photo/close-up-of-eye-with-glasses-and-blue-contact-lens-39677819/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5842847/pexels-photo-5842847.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Nataliya Vaitkevich",
+        "page": "https://www.pexels.com/photo/putting-of-contact-lens-on-fingers-5842847/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5843416/pexels-photo-5843416.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Nataliya Vaitkevich",
+        "page": "https://www.pexels.com/photo/blue-bottle-on-blue-background-5843416/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5842842/pexels-photo-5842842.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Nataliya Vaitkevich",
+        "page": "https://www.pexels.com/photo/close-up-photo-of-contact-lens-on-finger-5842842/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/30878230/pexels-photo-30878230.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "iilushk0",
+        "page": "https://www.pexels.com/photo/close-up-of-a-human-eye-with-detailed-iris-pattern-30878230/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/36569539/pexels-photo-36569539.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Marta Branco",
+        "page": "https://www.pexels.com/photo/eye-care-essentials-contact-lenses-and-eyeglasses-36569539/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5843447/pexels-photo-5843447.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Nataliya Vaitkevich",
+        "page": "https://www.pexels.com/photo/white-tweezers-beside-gray-laptop-5843447/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5843446/pexels-photo-5843446.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Nataliya Vaitkevich",
+        "page": "https://www.pexels.com/photo/black-framed-eyeglasses-on-blue-table-5843446/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/33975157/pexels-photo-33975157.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Michał Robak",
+        "page": "https://www.pexels.com/photo/close-up-of-a-vibrant-blue-human-eye-33975157/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5843432/pexels-photo-5843432.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Nataliya Vaitkevich",
+        "page": "https://www.pexels.com/photo/white-and-blue-contact-lens-container-on-blue-table-5843432/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5842850/pexels-photo-5842850.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Nataliya Vaitkevich",
+        "page": "https://www.pexels.com/photo/putting-of-contact-lens-on-hands-5842850/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5996701/pexels-photo-5996701.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pavel Danilyuk",
+        "page": "https://www.pexels.com/photo/blue-and-white-plastic-bottle-cap-on-eye-chart-5996701/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5546474/pexels-photo-5546474.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "cottonbro studio",
+        "page": "https://www.pexels.com/photo/close-up-shot-of-a-person-wearing-creepy-contact-lens-5546474/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5843362/pexels-photo-5843362.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Nataliya Vaitkevich",
+        "page": "https://www.pexels.com/photo/a-woman-looking-at-the-mirror-5843362/"
+      }
+    ]
+  },
+  "hidden microphone recording device": {
+    "at": "2026-11-30T00:35:00.178Z",
+    "photos": [
+      {
+        "url": "https://images.pexels.com/photos/5638738/pexels-photo-5638738.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Nothing Ahead",
+        "page": "https://www.pexels.com/photo/person-showing-microphone-against-green-plant-5638738/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/11901224/pexels-photo-11901224.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "dlxmedia.hu",
+        "page": "https://www.pexels.com/photo/close-up-shot-of-a-voice-recorder-11901224/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/39934693/pexels-photo-39934693.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Sinan KRIYA",
+        "page": "https://www.pexels.com/photo/hands-holding-windshields-for-microphones-against-sky-39934693/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5083610/pexels-photo-5083610.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Jeremy Enns",
+        "page": "https://www.pexels.com/photo/electronic-devices-in-close-up-5083610/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/11713445/pexels-photo-11713445.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Vladislav Šmigelski",
+        "page": "https://www.pexels.com/photo/electronic-device-on-a-backpack-11713445/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8382617/pexels-photo-8382617.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "cottonbro studio",
+        "page": "https://www.pexels.com/photo/close-up-of-a-reel-to-reel-audio-tape-recorder-8382617/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/9308591/pexels-photo-9308591.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Caleb Oquendo",
+        "page": "https://www.pexels.com/photo/black-cassette-player-on-wooden-surface-9308591/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/39934713/pexels-photo-39934713.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Sinan KRIYA",
+        "page": "https://www.pexels.com/photo/close-up-of-a-furry-microphone-wind-cover-39934713/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/1770/technology-music-sound-audio.jpg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Little Visuals",
+        "page": "https://www.pexels.com/photo/technology-music-sound-audio-1770/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/682082/pexels-photo-682082.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Jean Balzan",
+        "page": "https://www.pexels.com/photo/close-up-photo-of-gold-colored-and-black-condenser-microphone-682082/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/194985/pexels-photo-194985.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "revac film's&photography",
+        "page": "https://www.pexels.com/photo/silver-condenser-microphone-194985/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/7658200/pexels-photo-7658200.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pavel Danilyuk",
+        "page": "https://www.pexels.com/photo/black-microphones-on-blue-and-yellow-clipboards-7658200/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/13466995/pexels-photo-13466995.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Hassan OUAJBIR",
+        "page": "https://www.pexels.com/photo/a-person-in-black-shirt-using-an-audio-equipment-13466995/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/20802525/pexels-photo-20802525.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Khang Nguyễn",
+        "page": "https://www.pexels.com/photo/close-up-of-two-wireless-microphones-20802525/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/39934704/pexels-photo-39934704.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Sinan KRIYA",
+        "page": "https://www.pexels.com/photo/microphone-windshields-on-vintage-car-window-39934704/"
+      }
+    ]
+  },
+  "humanoid robot hand manufacturing": {
+    "at": "2026-11-30T00:35:00.493Z",
+    "photos": [
+      {
+        "url": "https://images.pexels.com/photos/8438983/pexels-photo-8438983.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pavel Danilyuk",
+        "page": "https://www.pexels.com/photo/a-robot-holding-a-flower-8438983/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8294608/pexels-photo-8294608.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pavel Danilyuk",
+        "page": "https://www.pexels.com/photo/grayscale-photo-of-a-futuristic-robot-8294608/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8294654/pexels-photo-8294654.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pavel Danilyuk",
+        "page": "https://www.pexels.com/photo/white-toy-robot-of-pink-and-purple-background-8294654/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8566470/pexels-photo-8566470.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Kindel Media",
+        "page": "https://www.pexels.com/photo/white-robot-action-figure-on-blue-string-lights-8566470/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/16544054/pexels-photo-16544054.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "KJ Brix",
+        "page": "https://www.pexels.com/photo/close-up-of-modern-robotic-mechanism-16544054/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/6153356/pexels-photo-6153356.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "cottonbro studio",
+        "page": "https://www.pexels.com/photo/person-with-a-prosthetic-hand-6153356/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8294792/pexels-photo-8294792.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pavel Danilyuk",
+        "page": "https://www.pexels.com/photo/a-white-and-black-robot-with-illuminated-blue-eyes-8294792/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/12499181/pexels-photo-12499181.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Rui Dias",
+        "page": "https://www.pexels.com/photo/men-fixing-the-robot-12499181/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/6019019/pexels-photo-6019019.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Laura Musikanski",
+        "page": "https://www.pexels.com/photo/close-up-shot-of-a-white-robot-6019019/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8294652/pexels-photo-8294652.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pavel Danilyuk",
+        "page": "https://www.pexels.com/photo/white-toy-robot-on-black-surface-8294652/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8294625/pexels-photo-8294625.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pavel Danilyuk",
+        "page": "https://www.pexels.com/photo/a-white-robot-toy-with-knees-bent-8294625/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8294609/pexels-photo-8294609.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pavel Danilyuk",
+        "page": "https://www.pexels.com/photo/close-up-shot-of-a-toy-8294609/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8438976/pexels-photo-8438976.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pavel Danilyuk",
+        "page": "https://www.pexels.com/photo/a-video-camera-on-a-stand-8438976/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8294665/pexels-photo-8294665.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pavel Danilyuk",
+        "page": "https://www.pexels.com/photo/close-up-shot-of-white-toy-robot-on-blue-background-8294665/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8294592/pexels-photo-8294592.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pavel Danilyuk",
+        "page": "https://www.pexels.com/photo/white-robot-toy-on-black-surface-8294592/"
+      }
+    ]
+  },
+  "computer screen inbox": {
+    "at": "2026-11-30T00:35:00.766Z",
+    "photos": [
+      {
+        "url": "https://images.pexels.com/photos/326512/pexels-photo-326512.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Tranmautritam",
+        "page": "https://www.pexels.com/photo/silver-imac-turned-on-326512/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/326505/pexels-photo-326505.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Tranmautritam",
+        "page": "https://www.pexels.com/photo/silver-imac-on-gray-table-326505/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8217305/pexels-photo-8217305.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "MART  PRODUCTION",
+        "page": "https://www.pexels.com/photo/blank-screen-of-a-laptop-8217305/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5474295/pexels-photo-5474295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "cottonbro studio",
+        "page": "https://www.pexels.com/photo/hands-on-a-laptop-keyboard-5474295/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/30530406/pexels-photo-30530406.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Matheus Bertelli",
+        "page": "https://www.pexels.com/photo/ai-chat-interface-display-on-laptop-30530406/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/113850/pexels-photo-113850.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Markus Spiske",
+        "page": "https://www.pexels.com/photo/technology-computer-desktop-programming-113850/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/1034650/pexels-photo-1034650.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Tom Swinnen",
+        "page": "https://www.pexels.com/photo/close-up-photography-of-imac-turned-on-1034650/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/326509/pexels-photo-326509.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Tranmautritam",
+        "page": "https://www.pexels.com/photo/silver-and-black-imacs-on-top-of-brown-wooden-table-326509/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/7325498/pexels-photo-7325498.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Al Nahian",
+        "page": "https://www.pexels.com/photo/computer-program-on-computer-screen-7325498/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/326511/pexels-photo-326511.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Tranmautritam",
+        "page": "https://www.pexels.com/photo/turned-on-flat-screen-monitor-326511/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/326502/pexels-photo-326502.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Tranmautritam",
+        "page": "https://www.pexels.com/photo/silver-imac-on-top-of-brown-wooden-table-326502/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/326501/pexels-photo-326501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Tranmautritam",
+        "page": "https://www.pexels.com/photo/silver-and-black-imac-s-326501/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/34804024/pexels-photo-34804024.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Daniil Komov",
+        "page": "https://www.pexels.com/photo/close-up-of-computer-screen-with-code-34804024/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/326518/pexels-photo-326518.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Tranmautritam",
+        "page": "https://www.pexels.com/photo/apple-monitors-326518/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/251225/pexels-photo-251225.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Tranmautritam",
+        "page": "https://www.pexels.com/photo/information-sign-on-shelf-251225/"
+      }
+    ]
+  },
+  "smartphone close up": {
+    "at": "2026-11-30T00:35:01.097Z",
+    "photos": [
+      {
+        "url": "https://images.pexels.com/photos/694424/pexels-photo-694424.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Mustafa ezz",
+        "page": "https://www.pexels.com/photo/close-up-photography-of-iphone-6-694424/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/13844013/pexels-photo-13844013.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Rickie-Tom Schünemann",
+        "page": "https://www.pexels.com/photo/two-smartphones-on-the-laptop-13844013/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/1581634/pexels-photo-1581634.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Muffin Creatives",
+        "page": "https://www.pexels.com/photo/two-turned-on-smartphone-displaying-pexels-application-1581634/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5243203/pexels-photo-5243203.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Jatin Jangid",
+        "page": "https://www.pexels.com/photo/close-up-of-modern-smartphone-camera-on-black-background-5243203/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/1130643/pexels-photo-1130643.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Rahul Pandit",
+        "page": "https://www.pexels.com/photo/bokeh-light-photography-1130643/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/347696/pexels-photo-347696.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Torsten Dettlaff",
+        "page": "https://www.pexels.com/photo/closeup-photo-of-black-iphone-7-347696/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/7568298/pexels-photo-7568298.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Brett Jordan",
+        "page": "https://www.pexels.com/photo/close-up-photo-of-a-mail-application-7568298/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5253002/pexels-photo-5253002.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Amarnath Radhakrishnan",
+        "page": "https://www.pexels.com/photo/a-phone-s-user-interface-with-applications-5253002/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/16229745/pexels-photo-16229745.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Sanket  Mishra",
+        "page": "https://www.pexels.com/photo/social-media-apps-on-smartphone-16229745/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5417844/pexels-photo-5417844.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Brett Jordan",
+        "page": "https://www.pexels.com/photo/iphone-smartphone-app-i-os-5417844/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/7662059/pexels-photo-7662059.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Szabó Viktor",
+        "page": "https://www.pexels.com/photo/a-smartphone-in-close-up-photography-7662059/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/6183904/pexels-photo-6183904.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "cottonbro studio",
+        "page": "https://www.pexels.com/photo/close-up-shot-of-a-person-holding-a-smartphone-6183904/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/6388/apple-iphone-smartphone-technology.jpg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Karolina Grabowska www.kaboompics.com",
+        "page": "https://www.pexels.com/photo/closeup-view-of-white-smart-phone-connectors-details-6388/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/16195406/pexels-photo-16195406.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Erik Mclean",
+        "page": "https://www.pexels.com/photo/unlocked-phone-lying-on-lichen-covered-rock-16195406/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8829442/pexels-photo-8829442.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Brett Jordan",
+        "page": "https://www.pexels.com/photo/close-up-photo-of-cellphone-s-screen-8829442/"
+      }
+    ]
+  },
+  "futuristic computer screen": {
+    "at": "2026-11-30T00:35:01.571Z",
+    "photos": [
+      {
+        "url": "https://images.pexels.com/photos/32026165/pexels-photo-32026165.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Keysi Estrada",
+        "page": "https://www.pexels.com/photo/futuristic-command-station-with-digital-displays-32026165/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5198392/pexels-photo-5198392.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Mohammad Yasir",
+        "page": "https://www.pexels.com/photo/man-between-screens-5198392/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/4383380/pexels-photo-4383380.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Darlene Alderson",
+        "page": "https://www.pexels.com/photo/women-and-man-standing-by-large-screens-4383380/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/17279851/pexels-photo-17279851.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Egor Komarov",
+        "page": "https://www.pexels.com/photo/graphics-on-a-screen-17279851/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/16027821/pexels-photo-16027821.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Matheus Bertelli",
+        "page": "https://www.pexels.com/photo/text-on-dark-screen-16027821/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/9783346/pexels-photo-9783346.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Ron Lach",
+        "page": "https://www.pexels.com/photo/person-facing-a-big-screen-with-numbers-9783346/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/38117127/pexels-photo-38117127.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Rafael Minguet Delgado",
+        "page": "https://www.pexels.com/photo/futuristic-interface-on-laptop-with-neon-keyboard-38117127/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/27141316/pexels-photo-27141316.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Egor Komarov",
+        "page": "https://www.pexels.com/photo/options-on-device-screen-27141316/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/18085153/pexels-photo-18085153.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Deepak Rai",
+        "page": "https://www.pexels.com/photo/a-tablet-with-a-keyboard-18085153/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/33158875/pexels-photo-33158875.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "The Six",
+        "page": "https://www.pexels.com/photo/glowing-blue-digital-code-matrix-background-33158875/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/30530406/pexels-photo-30530406.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Matheus Bertelli",
+        "page": "https://www.pexels.com/photo/ai-chat-interface-display-on-laptop-30530406/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8720597/pexels-photo-8720597.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "cottonbro studio",
+        "page": "https://www.pexels.com/photo/woman-in-black-jacket-sitting-on-the-floor-8720597/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/2569997/pexels-photo-2569997.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Lenin Estrada",
+        "page": "https://www.pexels.com/photo/laptop-2569997/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/32026177/pexels-photo-32026177.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Keysi Estrada",
+        "page": "https://www.pexels.com/photo/futuristic-command-center-control-panels-32026177/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/1089438/pexels-photo-1089438.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Markus Spiske",
+        "page": "https://www.pexels.com/photo/close-up-photo-of-matrix-background-1089438/"
+      }
+    ]
+  },
+  "cryptocurrency chart decline": {
+    "at": "2026-11-30T00:35:01.949Z",
+    "photos": [
+      {
+        "url": "https://images.pexels.com/photos/38375327/pexels-photo-38375327.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Rafael Minguet Delgado",
+        "page": "https://www.pexels.com/photo/close-up-of-cryptocurrency-trading-charts-38375327/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/38343510/pexels-photo-38343510.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Rafael Minguet Delgado",
+        "page": "https://www.pexels.com/photo/cryptocurrency-trading-charts-with-bearish-trend-38343510/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/6770775/pexels-photo-6770775.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Alesia  Kozik",
+        "page": "https://www.pexels.com/photo/graph-of-the-movement-of-the-value-of-bitcoin-6770775/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/39368611/pexels-photo-39368611.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Rafael Minguet Delgado",
+        "page": "https://www.pexels.com/photo/stock-market-chart-with-red-and-green-data-visualization-39368611/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5831266/pexels-photo-5831266.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "AlphaTradeZone",
+        "page": "https://www.pexels.com/photo/computer-screen-displaying-a-graph-5831266/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/39733704/pexels-photo-39733704.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Rafael Minguet Delgado",
+        "page": "https://www.pexels.com/photo/cryptocurrency-trading-screen-showing-bnbusdt-chart-39733704/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/27288569/pexels-photo-27288569.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Arturo A",
+        "page": "https://www.pexels.com/photo/a-stock-chart-with-green-and-red-lines-27288569/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/38933569/pexels-photo-38933569.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Rafael Minguet Delgado",
+        "page": "https://www.pexels.com/photo/cryptocurrency-market-graph-on-digital-display-38933569/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/39262367/pexels-photo-39262367.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Rafael Minguet Delgado",
+        "page": "https://www.pexels.com/photo/crypto-trading-chart-with-bnbusdt-data-visualization-39262367/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/39121207/pexels-photo-39121207.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Rafael Minguet Delgado",
+        "page": "https://www.pexels.com/photo/bitcoin-price-chart-on-trading-interface-39121207/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/38877606/pexels-photo-38877606.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Rafael Minguet Delgado",
+        "page": "https://www.pexels.com/photo/financial-market-trading-chart-with-indicators-38877606/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/39052111/pexels-photo-39052111.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Rafael Minguet Delgado",
+        "page": "https://www.pexels.com/photo/cryptocurrency-market-graph-with-technical-analysis-39052111/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/38796151/pexels-photo-38796151.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Rafael Minguet Delgado",
+        "page": "https://www.pexels.com/photo/cryptocurrency-market-graph-showing-bnb-trends-38796151/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/39398846/pexels-photo-39398846.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Rafael Minguet Delgado",
+        "page": "https://www.pexels.com/photo/digital-cryptocurrency-market-chart-display-39398846/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/38905596/pexels-photo-38905596.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Rafael Minguet Delgado",
+        "page": "https://www.pexels.com/photo/stock-market-candlestick-chart-analysis-38905596/"
+      }
+    ]
+  },
+  "computer screen malware warning": {
+    "at": "2026-11-30T00:35:02.425Z",
+    "photos": [
+      {
+        "url": "https://images.pexels.com/photos/5483248/pexels-photo-5483248.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "cottonbro studio",
+        "page": "https://www.pexels.com/photo/laptop-in-close-up-shot-5483248/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5935787/pexels-photo-5935787.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Sora Shimazaki",
+        "page": "https://www.pexels.com/photo/crop-hacker-typing-on-laptop-with-information-on-screen-5935787/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5240547/pexels-photo-5240547.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Anete Lusina",
+        "page": "https://www.pexels.com/photo/crop-hacker-silhouette-typing-on-computer-keyboard-while-hacking-system-5240547/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/38486957/pexels-photo-38486957.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Ann Hannes",
+        "page": "https://www.pexels.com/photo/cyber-attack-concept-image-with-textured-background-38486957/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/38486961/pexels-photo-38486961.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Ann Hannes",
+        "page": "https://www.pexels.com/photo/bold-text-spyware-on-abstract-background-38486961/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/38482452/pexels-photo-38482452.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Ann Hannes",
+        "page": "https://www.pexels.com/photo/phishing-concept-on-textured-background-38482452/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/38486967/pexels-photo-38486967.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Ann Hannes",
+        "page": "https://www.pexels.com/photo/cyber-threats-text-on-dark-background-38486967/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/9830816/pexels-photo-9830816.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Ron Lach",
+        "page": "https://www.pexels.com/photo/computer-tied-with-a-black-and-yellow-tape-9830816/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/6963098/pexels-photo-6963098.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Mikhail Nilov",
+        "page": "https://www.pexels.com/photo/man-in-blue-crew-neck-shirt-wearing-black-framed-eyeglasses-6963098/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/14066351/pexels-photo-14066351.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Lucas Andrade",
+        "page": "https://www.pexels.com/photo/a-person-holding-a-tablet-device-with-skull-image-near-blackboard-14066351/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/38482454/pexels-photo-38482454.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Ann Hannes",
+        "page": "https://www.pexels.com/photo/ethical-hacking-conceptual-image-on-abstract-background-38482454/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/38482455/pexels-photo-38482455.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Ann Hannes",
+        "page": "https://www.pexels.com/photo/cyber-security-concept-on-grunge-background-38482455/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/113850/pexels-photo-113850.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Markus Spiske",
+        "page": "https://www.pexels.com/photo/technology-computer-desktop-programming-113850/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5380603/pexels-photo-5380603.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Tima Miroshnichenko",
+        "page": "https://www.pexels.com/photo/person-using-computer-5380603/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/7325498/pexels-photo-7325498.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Al Nahian",
+        "page": "https://www.pexels.com/photo/computer-program-on-computer-screen-7325498/"
       }
     ]
   }
