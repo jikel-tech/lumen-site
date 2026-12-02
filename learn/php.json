@@ -1,0 +1,505 @@
+{
+ "id": "php",
+ "title": "PHP",
+ "emoji": "🐘",
+ "tagline": "Le langage du serveur : formulaires, sessions, base de données et sécurité.",
+ "passScore": 0.6,
+ "chapters": [
+  {
+   "id": "c1",
+   "title": "PHP : les bases",
+   "minutes": 10,
+   "badge": {
+    "name": "Premier écho PHP",
+    "emoji": "🐘"
+   },
+   "lesson": [
+    {
+     "h": "PHP, le langage du serveur",
+     "p": "JavaScript tourne dans ton navigateur ; PHP tourne sur le serveur. Il prépare la page avant de l'envoyer : lire une base de données, vérifier un mot de passe, afficher le profil d'un utilisateur. Le visiteur ne voit jamais le code PHP, seulement son résultat."
+    },
+    {
+     "h": "Écrire du PHP",
+     "p": "Le code est entre <?php et ?>. echo affiche du texte. Chaque instruction se termine par un point-virgule ;.",
+     "code": "<?php\necho \"Bonjour Kribi\";\n?>",
+     "out": "Bonjour Kribi"
+    },
+    {
+     "h": "Les variables",
+     "p": "Une variable commence toujours par $. Pour coller du texte, PHP utilise le point (.) et non le +.",
+     "code": "<?php\n$prenom = \"Jikel\";\necho \"Salut \" . $prenom;\n?>",
+     "out": "Salut Jikel"
+    },
+    {
+     "h": "Où est le piège ?",
+     "p": "Un point-virgule oublié ou un $ manquant provoque une erreur (parse error ou variable non définie). Le serveur écrit l'erreur dans son journal : apprends à le lire."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "e1",
+     "type": "choice",
+     "q": "Où s'exécute le code PHP ?",
+     "options": [
+      "Sur le serveur",
+      "Dans ton navigateur",
+      "Sur ta carte SIM",
+      "Dans ton écran"
+     ],
+     "answer": 0,
+     "hint": "Le visiteur ne le voit jamais.",
+     "why": "PHP est exécuté côté serveur, puis le résultat est envoyé."
+    },
+    {
+     "id": "e2",
+     "type": "choice",
+     "q": "Comment commence le nom d'une variable PHP ?",
+     "options": [
+      "$",
+      "#",
+      "@",
+      "&"
+     ],
+     "answer": 0,
+     "hint": "Un symbole monétaire.",
+     "why": "Toutes les variables PHP commencent par $."
+    },
+    {
+     "id": "e3",
+     "type": "choice",
+     "q": "Quel opérateur colle deux textes en PHP ?",
+     "options": [
+      "Le point (.)",
+      "+",
+      "&",
+      "*"
+     ],
+     "answer": 0,
+     "hint": "Pas le +.",
+     "why": "En PHP, la concaténation se fait avec le point."
+    },
+    {
+     "id": "e4",
+     "type": "fill",
+     "q": "Quelle instruction affiche du texte ? (un mot)",
+     "answer": [
+      "echo"
+     ],
+     "hint": "Comme un écho.",
+     "why": "echo affiche du texte."
+    },
+    {
+     "id": "e5",
+     "type": "choice",
+     "q": "Que se passe-t-il si tu oublies le ; à la fin d'une instruction ?",
+     "options": [
+      "Erreur de syntaxe (parse error)",
+      "Rien du tout",
+      "Le site devient plus rapide",
+      "PHP corrige tout seul"
+     ],
+     "answer": 0,
+     "hint": "Le point-virgule termine l'instruction.",
+     "why": "Sans ;, PHP ne comprend plus où finit l'instruction."
+    },
+    {
+     "id": "e6",
+     "type": "order",
+     "q": "Remets dans l'ordre.",
+     "lines": [
+      "<?php",
+      "$prenom = \"Jikel\";",
+      "echo \"Salut \" . $prenom;",
+      "?>"
+     ],
+     "hint": "On ouvre, on crée, on affiche, on ferme.",
+     "why": "Balise ouvrante, variable, echo, balise fermante."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "title": "Formulaires et sécurité",
+   "minutes": 12,
+   "badge": {
+    "name": "Gardien du formulaire",
+    "emoji": "📝"
+   },
+   "lesson": [
+    {
+     "h": "Recevoir un formulaire",
+     "p": "Quand un visiteur envoie un formulaire (method=\"post\"), PHP reçoit les valeurs dans $_POST : $_POST[\"nom\"]. Vérifie toujours qu'elles existent avec isset().",
+     "code": "<?php\nif (isset($_POST[\"nom\"])) {\n  echo \"Bonjour \" . $_POST[\"nom\"];\n}\n?>"
+    },
+    {
+     "h": "Ne jamais faire confiance à l'utilisateur",
+     "p": "Un visiteur malveillant peut écrire du code dans un champ (attaque XSS). Avant d'afficher une saisie, protège-la avec htmlspecialchars().",
+     "code": "echo htmlspecialchars($_POST[\"nom\"]);"
+    },
+    {
+     "h": "Les conditions",
+     "p": "if / elseif / else fonctionnent comme en JavaScript. Pour comparer, utilise === (valeur et type)."
+    },
+    {
+     "h": "Sessions : se souvenir de l'utilisateur",
+     "p": "HTTP oublie tout entre deux pages. session_start() (tout en haut de la page) permet de garder des infos dans $_SESSION, par exemple pour rester connecté."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "e1",
+     "type": "choice",
+     "q": "Où PHP reçoit-il les valeurs d'un formulaire en POST ?",
+     "options": [
+      "$_POST",
+      "$_FORM",
+      "$INPUT",
+      "$_GO"
+     ],
+     "answer": 0,
+     "hint": "Le nom dit la méthode.",
+     "why": "$_POST contient les champs envoyés."
+    },
+    {
+     "id": "e2",
+     "type": "choice",
+     "q": "Quelle fonction protège l'affichage d'une saisie contre le XSS ?",
+     "options": [
+      "htmlspecialchars()",
+      "strlen()",
+      "echo()",
+      "die()"
+     ],
+     "answer": 0,
+     "hint": "Caractères spéciaux HTML.",
+     "why": "htmlspecialchars() transforme < et > en texte inoffensif."
+    },
+    {
+     "id": "e3",
+     "type": "choice",
+     "q": "Quelle fonction faut-il appeler tout en haut pour utiliser $_SESSION ?",
+     "options": [
+      "session_start()",
+      "session_open()",
+      "start()",
+      "login()"
+     ],
+     "answer": 0,
+     "hint": "Démarrer la session.",
+     "why": "Sans session_start(), $_SESSION reste vide."
+    },
+    {
+     "id": "e4",
+     "type": "fill",
+     "q": "Quelle fonction vérifie qu'une valeur existe ? (isset ou empty : écris le bon mot)",
+     "answer": [
+      "isset"
+     ],
+     "hint": "« Est défini ? »",
+     "why": "isset() renvoie vrai si la valeur existe."
+    },
+    {
+     "id": "e5",
+     "type": "choice",
+     "q": "Un visiteur tape <script>alert(1)</script> dans ton champ nom. Que faire avant de l'afficher ?",
+     "options": [
+      "L'échapper avec htmlspecialchars()",
+      "L'afficher tel quel",
+      "Le mettre en gras",
+      "L'envoyer à tous"
+     ],
+     "answer": 0,
+     "hint": "Ne fais jamais confiance à une saisie.",
+     "why": "Échapper empêche l'exécution du code injecté."
+    },
+    {
+     "id": "e6",
+     "type": "order",
+     "q": "Remets dans l'ordre pour traiter un formulaire.",
+     "lines": [
+      "Vérifier que les champs existent (isset)",
+      "Nettoyer la saisie (htmlspecialchars)",
+      "Traiter la demande",
+      "Afficher le résultat"
+     ],
+     "hint": "D'abord s'assurer que ça existe.",
+     "why": "On vérifie, on nettoie, on traite, puis on affiche."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "title": "Tableaux, boucles et base de données",
+   "minutes": 14,
+   "badge": {
+    "name": "Architecte de données",
+    "emoji": "🗄️"
+   },
+   "lesson": [
+    {
+     "h": "Les tableaux",
+     "p": "$noms = [\"Awa\", \"Paul\"]; Pour les parcourir : foreach ($noms as $nom) { echo $nom; }",
+     "code": "<?php\n$noms = [\"Awa\", \"Paul\"];\nforeach ($noms as $nom) {\n  echo $nom . \"\\n\";\n}\n?>"
+    },
+    {
+     "h": "La base de données",
+     "p": "Un site garde ses informations (utilisateurs, commandes) dans une base de données, souvent MySQL. PHP s'y connecte avec PDO."
+    },
+    {
+     "h": "Requêtes préparées",
+     "p": "N'écris jamais une saisie directement dans une requête SQL : c'est l'injection SQL, l'une des attaques les plus courantes. Utilise une requête préparée avec ? ou :nom.",
+     "code": "$st = $pdo->prepare(\"SELECT * FROM users WHERE email = ?\");\n$st->execute([$email]);"
+    },
+    {
+     "h": "Mots de passe",
+     "p": "Ne stocke jamais un mot de passe en clair. Utilise password_hash() pour l'enregistrer et password_verify() pour le comparer."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "e1",
+     "type": "choice",
+     "q": "Quelle boucle parcourt un tableau en PHP ?",
+     "options": [
+      "foreach",
+      "walk",
+      "each()",
+      "forall"
+     ],
+     "answer": 0,
+     "hint": "Pour chaque élément.",
+     "why": "foreach répète pour chaque élément du tableau."
+    },
+    {
+     "id": "e2",
+     "type": "choice",
+     "q": "Quelle technique évite l'injection SQL ?",
+     "options": [
+      "Les requêtes préparées",
+      "Les couleurs",
+      "Les images",
+      "Les cookies"
+     ],
+     "answer": 0,
+     "hint": "On sépare la requête des données.",
+     "why": "Les valeurs sont envoyées à part, sans pouvoir modifier la requête."
+    },
+    {
+     "id": "e3",
+     "type": "choice",
+     "q": "Comment enregistrer un mot de passe ?",
+     "options": [
+      "Avec password_hash()",
+      "En clair dans la base",
+      "Dans un fichier public",
+      "Dans l'URL"
+     ],
+     "answer": 0,
+     "hint": "Jamais en clair.",
+     "why": "Le hash ne permet pas de retrouver le mot de passe."
+    },
+    {
+     "id": "e4",
+     "type": "fill",
+     "q": "Quelle extension PHP sert à se connecter à une base de données ? (3 lettres)",
+     "answer": [
+      "pdo"
+     ],
+     "hint": "P…O.",
+     "why": "PDO est l'interface standard de base de données."
+    },
+    {
+     "id": "e5",
+     "type": "choice",
+     "q": "Que fait SELECT * FROM users ?",
+     "options": [
+      "Lit toutes les lignes de la table users",
+      "Supprime la table",
+      "Crée un utilisateur",
+      "Change un mot de passe"
+     ],
+     "answer": 0,
+     "hint": "SELECT = lire.",
+     "why": "SELECT lit des données, * veut dire toutes les colonnes."
+    },
+    {
+     "id": "e6",
+     "type": "order",
+     "q": "Remets dans l'ordre pour lire un utilisateur en sécurité.",
+     "lines": [
+      "Préparer la requête avec ?",
+      "Exécuter avec la valeur de l'utilisateur",
+      "Récupérer la ligne",
+      "Afficher avec htmlspecialchars"
+     ],
+     "hint": "Préparer avant d'exécuter.",
+     "why": "On prépare, on exécute, on récupère, puis on affiche en sécurité."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "title": "Atelier : 8 pages PHP à réparer",
+   "minutes": 15,
+   "badge": {
+    "name": "Dépanneur PHP",
+    "emoji": "🛡️"
+   },
+   "lesson": [
+    {
+     "h": "Ton agence PHP",
+     "p": "8 pages PHP de clients t'attendent. 4 ont un vrai bug ou une faille. À toi de les trouver : ouvre la page, lis le code, consulte le journal d'erreurs et teste avec une saisie piégée."
+    },
+    {
+     "h": "La méthode",
+     "p": "Le journal d'erreurs indique la ligne du problème. La saisie piégée révèle les failles de sécurité. Ensuite, choisis la bonne correction."
+    },
+    {
+     "h": "Pas de fausse piste",
+     "p": "Changer d'hébergeur ou réinstaller PHP règle rarement un bug de code. Cherche la cause précise."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "lab1",
+     "type": "lab",
+     "obs": true,
+     "q": "4 pages ont un problème (en rouge). Touche une page, fais les tests, puis corrige-la.",
+     "hint": "Compare la page, le code, le journal et la saisie piégée.",
+     "why": "Quatre causes : point-virgule oublié, $ manquant, session_start oublié, saisie non protégée.",
+     "pcs": [
+      {
+       "id": "m1",
+       "name": "accueil.php",
+       "icon": "🏠"
+      },
+      {
+       "id": "m2",
+       "name": "contact.php",
+       "icon": "📞",
+       "fault": "semi"
+      },
+      {
+       "id": "m3",
+       "name": "blog.php",
+       "icon": "📰"
+      },
+      {
+       "id": "m4",
+       "name": "profil.php",
+       "icon": "👤",
+       "fault": "dollar"
+      },
+      {
+       "id": "m5",
+       "name": "galerie.php",
+       "icon": "🖼️"
+      },
+      {
+       "id": "m6",
+       "name": "panier.php",
+       "icon": "🛒",
+       "fault": "session"
+      },
+      {
+       "id": "m7",
+       "name": "merci.php",
+       "icon": "💌",
+       "fault": "xss"
+      },
+      {
+       "id": "m8",
+       "name": "faq.php",
+       "icon": "❓"
+      }
+     ],
+     "cmds": [
+      "Ouvrir la page",
+      "Lire le code",
+      "Voir le journal d'erreurs",
+      "Tester avec une saisie piégée"
+     ],
+     "out": {
+      "ok": [
+       "La page s'affiche correctement.",
+       "Code propre.",
+       "Journal : aucune erreur.",
+       "Saisie piégée : affichée comme du texte, sans danger."
+      ],
+      "semi": [
+       "Page blanche, erreur 500.",
+       "echo \"Merci\" puis une nouvelle ligne : il manque le ; à la fin.",
+       "Journal : PHP Parse error: syntax error, unexpected token.",
+       "Même erreur quelle que soit la saisie."
+      ],
+      "dollar": [
+       "Le nom du client n'apparaît pas.",
+       "$prenom = \"Awa\"; echo prenom;  (le $ manque devant prenom)",
+       "Journal : Warning: Undefined constant « prenom ».",
+       "Même résultat avec d'autres noms."
+      ],
+      "session": [
+       "Le panier se vide à chaque page.",
+       "On utilise $_SESSION mais session_start() n'est jamais appelé.",
+       "Journal : Warning: Undefined variable $_SESSION.",
+       "Après un ajout, le panier est vide à la page suivante."
+      ],
+      "xss": [
+       "Affiche « Merci » avec le nom saisi.",
+       "echo \"Merci \" . $_POST[\"nom\"]; : la saisie est affichée telle quelle.",
+       "Journal : aucune erreur.",
+       "Saisie <script>alert(1)</script> : le script s'exécute dans le navigateur !"
+      ]
+     },
+     "repairs": [
+      {
+       "id": "semi",
+       "label": "Ajouter le point-virgule manquant"
+      },
+      {
+       "id": "dollar",
+       "label": "Ajouter $ devant prenom"
+      },
+      {
+       "id": "session",
+       "label": "Ajouter session_start() en haut de la page"
+      },
+      {
+       "id": "xss",
+       "label": "Protéger avec htmlspecialchars()"
+      },
+      {
+       "id": "host",
+       "label": "Changer d'hébergeur"
+      },
+      {
+       "id": "reinstall",
+       "label": "Réinstaller PHP"
+      }
+     ],
+     "fixes": {
+      "semi": "semi",
+      "dollar": "dollar",
+      "session": "session",
+      "xss": "xss"
+     },
+     "txt": {
+      "tap": "Touche une page pour commencer.",
+      "ok": "Cette page n'a aucun problème : rien à corriger.",
+      "wrong": "Ça ne règle pas ce problème. Relis les observations.",
+      "fixed": "✅ Corrigé ! La page est saine.",
+      "allfixed": "Bravo, les 4 pages sont réparées !",
+      "need": "Fais d'abord quelques tests pour comprendre le problème.",
+      "run": "Tests",
+      "fix": "Corriger",
+      "reported": "Problème",
+      "good": "OK",
+      "progress": "{n}/4 pages réparées"
+     }
+    }
+   ],
+   "passScore": 0,
+   "bonus": 50
+  }
+ ]
+}

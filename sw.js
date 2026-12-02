@@ -1,7 +1,7 @@
 /* Service worker JikelTech : site installable (PWA) + lecture hors ligne de la dernière version vue.
    Il inclut aussi le worker OneSignal pour les notifications push (sans effet tant que OneSignal n'est pas configuré).
    Pense à changer VERSION quand tu modifies index.html, app.js ou style.css pour forcer la mise à jour du cache. */
-const VERSION = 'lumen-v22';
+const VERSION = 'lumen-v25';
 const SHELL = [
   './', 'index.html', 'manifest.json',
   'assets/style.css', 'assets/shell.css', 'assets/i18n.js', 'assets/lang-en.js', 'assets/app.js', 'assets/config.js', 'assets/shell.js', 'assets/learn.js', 'assets/rank.js',
@@ -35,22 +35,15 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET' || url.origin !== self.location.origin) return; // GitHub, Google, etc. : on ne touche pas
   if (url.pathname.startsWith('/.netlify/')) return; // fonctions serveur : jamais en cache
 
-  // Pages : réseau d'abord, cache en secours
-  if (req.mode === 'navigate') {
+  // Pages et code du site (JS, CSS, JSON) : cache immédiat + mise à jour en arrière-plan (ouverture rapide)
+  if (req.mode === 'navigate' || /\.(js|css|json)$/.test(url.pathname)) {
     event.respondWith(
-      fetch(req)
-        .then((res) => { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); return res; })
-        .catch(() => caches.match(req).then((r) => r || caches.match('index.html')))
-    );
-    return;
-  }
-
-  // Code du site (JS, CSS, JSON) : réseau d'abord, pour que l'application installée soit toujours à jour
-  if (/\.(js|css|json)$/.test(url.pathname)) {
-    event.respondWith(
-      fetch(req)
-        .then((res) => { if (res.ok) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); } return res; })
-        .catch(() => caches.match(req))
+      caches.match(req, { ignoreSearch: req.mode === 'navigate' }).then((cached) => {
+        const network = fetch(req)
+          .then((res) => { if (res.ok) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); } return res; })
+          .catch(() => cached || caches.match('index.html'));
+        return cached || network;
+      })
     );
     return;
   }

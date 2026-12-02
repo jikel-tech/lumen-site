@@ -19,15 +19,17 @@
     "id": "js",
     "title": "JavaScript",
     "emoji": "⚡",
-    "status": "soon",
-    "desc": "Le langage des pages web : rends un site vivant, avec des boutons qui réagissent."
+    "status": "open",
+    "desc": "Écris du vrai JavaScript dans ton navigateur, puis débogue 8 scripts comme un pro.",
+    "course": "js"
   },
   {
     "id": "php",
     "title": "PHP",
     "emoji": "🐘",
-    "status": "soon",
-    "desc": "Le langage qui fait tourner une grande partie du web : formulaires, bases de données, sites dynamiques."
+    "status": "open",
+    "desc": "Le langage du serveur : formulaires, sessions, base de données, sécurité, et un atelier de 8 pages.",
+    "course": "php"
   },
   {
     "id": "reseau",

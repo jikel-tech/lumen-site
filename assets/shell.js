@@ -43,6 +43,14 @@
     { id: 'web:c2', name: T('Styliste web'), e: '🎨' },
     { id: 'web:c3', name: T('Publieur'), e: '🚀' },
     { id: 'web:c4', name: T('Dépanneur web'), e: '🧰' },
+    { id: 'js:c1', name: T('Première ligne de JS'), e: '🟨' },
+    { id: 'js:c2', name: T('Maître de la logique'), e: '🔀' },
+    { id: 'js:c3', name: T('Faiseur de fonctions'), e: '🧩' },
+    { id: 'js:c4', name: T('Chasseur de bugs JS'), e: '🐛' },
+    { id: 'php:c1', name: T('Premier écho PHP'), e: '🐘' },
+    { id: 'php:c2', name: T('Gardien du formulaire'), e: '📝' },
+    { id: 'php:c3', name: T('Architecte de données'), e: '🗄️' },
+    { id: 'php:c4', name: T('Dépanneur PHP'), e: '🛡️' },
     { id: 'pylab:c1', name: T('Codeur débutant'), e: '🖥️' },
     { id: 'pylab:c2', name: T('Logicien'), e: '🔁' },
     { id: 'pylab:c3', name: T('Esprit fonction'), e: '🧩' },
@@ -169,20 +177,18 @@
     const sum = window.JT.courseSummary ? window.JT.courseSummary() : null;
     const mods = window.JT.coursesProgress ? window.JT.coursesProgress() : [];
     const lv = level(g.xp), st = streakNow(g);
-    const pct = sum ? sum.pct : 0, cdone = sum ? sum.done : 0;
-    const title = sum ? `${sum.name} · ${sum.nextTitle}` : T('Python · Chapitre 1');
-    const sub = !sum ? T('Commence ton parcours : 10 minutes suffisent.') : sum.waiting ? T('Bravo ! Tu as validé tous les chapitres et l\'examen.') : cdone === 0 ? T('Commence ce module : 10 minutes suffisent.') : T(cdone > 1 ? '{n} étapes validées sur {t}' : '{n} étape validée sur {t}', { n: cdone, t: sum.total });
-    const cta = !sum || cdone === 0 ? T('Commencer') : sum.waiting ? T('Voir le parcours') : T('Continuer');
-    const rows = mods.map((m) => `<button type="button" class="mod${m.finished ? ' fin' : ''}" data-mod="${esc(m.id)}"><span class="me">${m.emoji}</span><span class="mt"><b>${esc(m.name)}</b><i class="mbar"><u style="width:${m.pct}%"></u></i></span><small>${m.done}/${m.total}</small></button>`).join('');
-    return `<div class="parcours">
-      <div class="parcours-row">
-        <div class="ring" style="--p:${pct}"><i>${pct}%</i></div>
-        <div><h3>${esc(title)}</h3><p>${esc(sub)}</p></div>
-      </div>
-      <div class="pstats"><span class="pill xp">⭐ ${g.xp} XP</span><span class="pill">${T('Niveau')} ${lv.lvl}</span>${st ? `<span class="pill">🔥 ${T(st > 1 ? '{n} jours' : '{n} jour', { n: st })}</span>` : ''}</div>
-      <button type="button" class="btn-main" data-act="to-mod" data-mod="${sum ? esc(sum.id) : 'python'}">${cta} →</button>
-      ${rows ? `<h4 class="mods-t">${T('Tous mes modules')}</h4><div class="mods">${rows}</div>` : ''}
-    </div>`;
+    const pills = `<div class="pstats"><span class="pill xp">⭐ ${g.xp} XP</span><span class="pill">${T('Niveau')} ${lv.lvl}</span>${st ? `<span class="pill">🔥 ${T(st > 1 ? '{n} jours' : '{n} jour', { n: st })}</span>` : ''}</div>`;
+    if (!mods.length) return `<div class="parcours"><div class="parcours-row"><div class="ring" style="--p:0"><i>0%</i></div><div><h3>${T('Python · Chapitre 1')}</h3><p>${T('Commence ton parcours : 10 minutes suffisent.')}</p></div></div>${pills}<button type="button" class="btn-main" data-mod="python">${T('Commencer')} →</button></div>`;
+    const order = sum ? [mods.find((m) => m.id === sum.id), ...mods.filter((m) => m.id !== sum.id)] : mods;
+    const slide = (m) => {
+      const finished = m.finished, started = m.done > 0;
+      const sub = finished ? T('Bravo ! Tu as validé tous les chapitres et l\'examen.') : !started ? T('Commence ce module : 10 minutes suffisent.') : T(m.done > 1 ? '{n} étapes validées sur {t}' : '{n} étape validée sur {t}', { n: m.done, t: m.total });
+      const cta = finished ? T('Revoir le module') : started ? T('Continuer') : T('Commencer');
+      return `<article class="parcours pc-slide"><div class="parcours-row"><div class="ring" style="--p:${m.pct}"><i>${m.pct}%</i></div><div><h3>${m.emoji} ${esc(m.name)}${m.nextTitle && !finished ? ' · ' + esc(m.nextTitle) : ''}</h3><p>${esc(sub)}</p></div></div>
+        ${pills}<i class="mbar big"><u style="width:${m.pct}%"></u></i>
+        <button type="button" class="btn-main" data-mod="${esc(m.id)}">${cta} →</button></article>`;
+    };
+    return `<div class="pcar" id="pcar" role="region" aria-label="${T('Tes modules')}">${order.map(slide).join('')}</div><div class="pdots" id="pdots" aria-hidden="true">${order.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div>`;
   }
 
   function extractHtml() {
@@ -361,10 +367,11 @@
       } else html += historyHtml(g);
     } else if (meView === 'settings') {
       const light = document.documentElement.getAttribute('data-theme') === 'light';
-      const pushOn = typeof Notification !== 'undefined' && Notification.permission === 'granted';
+      const pushOn = !!(window.JT_PUSH && window.JT_PUSH.status() === 'on');
+      const pushDenied = !!(window.JT_PUSH && window.JT_PUSH.status() === 'denied');
       const sub = store.get('lumen_sub') === '1';
       html = head(T('Paramètres'), '⚙️') + `<div class="rowlist set">
-          <div class="srow"><span>🔔</span><div><b>Notifications</b><small>${T('Recevoir les alertes et mises à jour')}</small></div><button type="button" class="sw${pushOn ? ' on' : ''}" data-me="push" aria-label="Notifications"><i></i></button></div>
+          <div class="srow"><span>🔔</span><div><b>Notifications</b><small>${pushDenied ? T('Bloquées par ton navigateur') : pushOn ? T('Activées sur ce téléphone') : T('Désactivées : touche pour activer')}</small></div><button type="button" class="sw${pushOn ? ' on' : ''}" data-me="push" role="switch" aria-checked="${pushOn}" aria-label="Notifications"><i></i></button></div>
           <div class="srow"><span>🌙</span><div><b>${T('Thème')}</b><small>${T('Choisir le mode d\'affichage')}</small></div><span class="seg mini"><button type="button" class="${light ? '' : 'on'}" data-theme-set="dark">${T('Sombre')}</button><button type="button" class="${light ? 'on' : ''}" data-theme-set="light">${T('Clair')}</button></span></div>
           <div class="srow"><span>✉️</span><div><b>Newsletter</b><small>${T('Recevoir la newsletter JikelTech')}</small></div><button type="button" class="${sub ? 'btn-line' : 'btn-main'} mini-btn" data-sub-btn>${sub ? T('Abonné ✔') : T('S\'abonner')}</button></div>
           <div class="srow"><span>🌐</span><div><b>${T('Langue')}</b><small>${T('Choisir votre langue')}</small></div><span class="seg mini"><button type="button" class="${I18N.lang === 'fr' ? 'on' : ''}" data-lang="fr">FR</button><button type="button" class="${I18N.lang === 'en' ? 'on' : ''}" data-lang="en">EN</button></span></div>
@@ -385,6 +392,12 @@
   }
 
   document.addEventListener('jt:rank-change', () => renderMe());
+  document.addEventListener('scroll', (e) => {
+    const c = e.target;
+    if (!c || !c.id || c.id !== 'pcar') return;
+    const i = Math.round(c.scrollLeft / (c.firstElementChild ? c.firstElementChild.getBoundingClientRect().width + 10 : 1));
+    $$('#pdots i').forEach((d, k) => d.classList.toggle('on', k === i));
+  }, true);
   $('#view-me').addEventListener('change', (e) => {
     if (e.target.id !== 'photoInput') return;
     const f = e.target.files && e.target.files[0];
@@ -431,8 +444,9 @@
     else if (act === 'editname') { $('.hero-name').hidden = true; const fm = $('#meNameForm'); fm.hidden = false; $('#meName').focus(); $('#meName').select(); }
     else if (act === 'theme') { $('#themeToggle').click(); renderMe(); }
     else if (act === 'push') {
-      const pb = $('#pushBtn');
-      if (pb && !pb.hidden) pb.click(); else toast(T('Les notifications ne sont pas disponibles sur ce navigateur.'));
+      const P = window.JT_PUSH;
+      if (!P) toast(T('Les notifications ne sont pas disponibles sur ce navigateur.'));
+      else { toast(T('Un instant…')); P.toggle().then((r) => { toast(r.msg); renderMe(); }); }
     }
     else if (act === 'photo-del') { setProfile({ photo: '' }); renderMe(); toast(T('Photo retirée')); }
     else if (act === 'about') $('#footerAbout').click();

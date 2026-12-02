@@ -1,29 +1,5 @@
 {
   "ids": [
-    "e274cfcc4565",
-    "997c3ae70886",
-    "d714810be1dc",
-    "a753a22a8455",
-    "cbf2bdbe2aad",
-    "6fdc97afa352",
-    "314bffeeccf2",
-    "53f9b899944f",
-    "b410f6349d63",
-    "e2f1bda7c4de",
-    "0bd132b176b6",
-    "bbaf6332f2bf",
-    "17c6314b2cdb",
-    "4f6c4dc91146",
-    "97d42488e5cc",
-    "f5dbd18d7493",
-    "7ff1fe0e460c",
-    "a4365912c482",
-    "efa7124e3b06",
-    "07f78809b956",
-    "16162b1dd9a1",
-    "268a4ca1d7ff",
-    "4342a9d35c37",
-    "c44e96306d31",
     "be255dab6566",
     "39fdab3e4594",
     "64cd462428c2",
@@ -77,224 +53,8 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "afrique",
+  "lastCategory": "ia",
   "log": [
-    {
-      "at": "2026-12-02T05:15:20.247Z",
-      "id": "e274cfcc4565",
-      "title": "This startup wants small South African publishers to cash in on AI advertising",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-30T20:40:03.990Z",
-      "id": "997c3ae70886",
-      "title": "Cyber Monday Dyson : l’aspirateur balai V16 Piston Animal perd 250 euros, le haut de gamme enfin accessible [Sponso]",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-29T23:33:30.311Z",
-      "id": "d714810be1dc",
-      "title": "Quels sont les meilleurs airfryers ? Notre comparatif des friteuses à air",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-29T16:38:22.603Z",
-      "id": "a753a22a8455",
-      "title": "Les femmes occupent 63 % des postes les plus exposés à l’IA",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-28T23:09:50.973Z",
-      "id": "cbf2bdbe2aad",
-      "title": "« Dans un supermarché, on n’accepterait jamais de tels écarts pour un même produit » : l’Europe doit mettre fin au chaos des prix aux bornes de charge",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-28T16:30:26.575Z",
-      "id": "6fdc97afa352",
-      "title": "Black Friday : les meilleures offres du week-end, avant le Cyber Monday (EN DIRECT)",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-28T00:53:54.349Z",
-      "id": "314bffeeccf2",
-      "title": "Darty brade le kit Starlink V4 Lite pour le Black Friday : 100 euros de moins pour avoir Internet partout",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-27T17:44:47.676Z",
-      "id": "53f9b899944f",
-      "title": "Samsung Messages : l’IA pourrait bientôt prendre le contrôle de vos conversations",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-27T01:34:25.283Z",
-      "id": "b410f6349d63",
-      "title": "LG brade son OLED55C6 pour le Black Friday : 920 € de remise sur un téléviseur noté 8/10",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-26T17:59:27.654Z",
-      "id": "e2f1bda7c4de",
-      "title": "J’ai testé la vision guidée de Gemini Live sur iPhone : super pour décrire, mais bridé par iOS pour la photo",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-25T18:18:26.128Z",
-      "id": "0bd132b176b6",
-      "title": "Apple préparerait le retour des éditions (PRODUCT)RED avec la HomePod mini 2 et les AirPods Max 2",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-24T19:14:24.259Z",
-      "id": "bbaf6332f2bf",
-      "title": "Pinterest will now let parents limit the AI-generated content their teens see",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-24T12:29:26.616Z",
-      "id": "17c6314b2cdb",
-      "title": "Pensée pour les pros et les créatifs, cette tablette Lenovo boostée à l’IA avec Snapdragon 8 Gen 3 est à moitié prix pendant le Black Friday, mais ça ne va pas durer",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-23T19:40:53.772Z",
-      "id": "4f6c4dc91146",
-      "title": "Les scènes de sexe de GTA 6 ont représenté un gros défi pour Rockstar",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-22T23:00:41.633Z",
-      "id": "97d42488e5cc",
-      "title": "Test de la Krups Coffee Crush Experience : compacte et élégante, mais un café assez basique",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-22T15:48:42.181Z",
-      "id": "f5dbd18d7493",
-      "title": "« Internet cessera de fonctionner sans explication » : attention, le service Quad9 coupe en France ce mardi, vérifiez si vous l’utilisez",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-21T22:38:18.540Z",
-      "id": "7ff1fe0e460c",
-      "title": "NPU des PC portables : à quoi sert vraiment cette puce IA avec ses TOPS, et comment s’en servir ?",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-21T15:49:52.047Z",
-      "id": "a4365912c482",
-      "title": "Black Friday : les meilleures offres à ne pas manquer ce samedi en DIRECT",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-20T23:31:15.878Z",
-      "id": "efa7124e3b06",
-      "title": "Nvidia : et maintenant la SEC enquête sur ses comptes, l’action a perdu 46 % en six semaines",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-20T16:33:55.448Z",
-      "id": "07f78809b956",
-      "title": "Si vous êtes chez Mullvad, pensez à vérifier votre DNS",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-20T00:03:36.850Z",
-      "id": "16162b1dd9a1",
-      "title": "Cette astuce transforme votre iPhone Duo en véritable liseuse Kindle dès que vous l’ouvrez",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-19T16:57:51.084Z",
-      "id": "268a4ca1d7ff",
-      "title": "GTA 6 : les 5 réglages TV à faire sur PS5 et Xbox Series pour en profiter au maximum",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-18T23:44:23.217Z",
-      "id": "4342a9d35c37",
-      "title": "Disney a créé des robots Star Wars qui décident seuls quoi vous dire, grâce à l'IA d'AWS",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-18T16:50:36.191Z",
-      "id": "c44e96306d31",
-      "title": "Sortie de GTA 6 : suivez toutes les infos en direct",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
     {
       "at": "2026-11-18T00:16:50.585Z",
       "id": "be255dab6566",
@@ -524,6 +284,222 @@
       "at": "2026-11-04T23:02:02.386Z",
       "id": "64604a41a681",
       "title": "Comment des alarmes ont sauvé le plasma de l’EFS d’une cyberattaque en pleine nuit",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-11-04T15:52:29.136Z",
+      "id": "1a49b8183bb8",
+      "title": "Black Friday : voici les offres à ne pas rater ce mercredi (EN DIRECT)",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-11-03T22:43:44.022Z",
+      "id": "f7b02949050d",
+      "title": "Ted Schlein’s Ballistic Ventures seeks $490M for new funds amid AI-driven cybersecurity boom",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-11-03T15:39:21.384Z",
+      "id": "0407086e4e06",
+      "title": "African-owned game Rise of Fearless raises $1 million for expansion",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-11-03T00:14:22.950Z",
+      "id": "60a2f0712c33",
+      "title": "Web host Squarespace lays off 19% of its employees",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-11-02T17:37:11.637Z",
+      "id": "f8a8f428d56a",
+      "title": "Yann LeCun tient peut-être la preuve que la taille d’un LLM ne fait pas sa qualité",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-11-01T21:31:13.107Z",
+      "id": "9872f59c8039",
+      "title": "Quel smartphone Samsung Galaxy choisir en 2026 ? Nos recommandations par budget",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-11-01T14:38:06.282Z",
+      "id": "765ccb3efabb",
+      "title": "Elon Musk promet de rendre la vue aux aveugles et de faire remarcher les paralysés grâce à Neuralink",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-31T20:49:21.111Z",
+      "id": "0191020af1d4",
+      "title": "Mini LED, 144 Hz, 75″ : ce TV 4K XXL signé Samsung profite du Black Friday pour perdre 200 €",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-31T14:07:07.671Z",
+      "id": "9cd0974a7de6",
+      "title": "Google envoie un prompt à ses puces d’IA dans l’espace (elles ont répondu)",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-30T21:49:23.326Z",
+      "id": "102cad4ffe0e",
+      "title": "Inoxtag dévoile The Blood Island pour Halloween, 48 heures de survie et d’horreur, avec une vidéo de 2 heures !",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-30T14:43:05.359Z",
+      "id": "e52e71f525cf",
+      "title": "Le Tunisien Yahya Hmida crée une IA pour libérer les entreprises du travail répétitif",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-29T22:14:09.559Z",
+      "id": "0bd1d573ceee",
+      "title": "Google autorise l’installation d’apps Android en un seul clic depuis Chrome",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-29T14:50:08.408Z",
+      "id": "d2712e7e1681",
+      "title": "\"Un véritable génie\" : Poutine encense Elon Musk, et c’est tout sauf anodin",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-28T22:02:30.918Z",
+      "id": "ca05a2c72f8d",
+      "title": "Apple lance un Mac à plus de 16 000 euros",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-28T14:43:29.440Z",
+      "id": "2fc56a1692fa",
+      "title": "OpenAI prévoit d'acheter des puces TPU de Google, un affront à NVIDIA ?",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-27T21:39:07.005Z",
+      "id": "485d190c3a3e",
+      "title": "Re:Build, which spun out Slate Auto, raises $2.1B",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-27T13:48:45.381Z",
+      "id": "03213d1924dc",
+      "title": "Amazon baisse le prix de l’humidificateur connecté Dreo au moment où les radiateurs se rallument",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-26T22:08:02.284Z",
+      "id": "ecc95cef60a3",
+      "title": "Uh oh, it sounds like the iPhone Duo keeps cracking and users aren’t happy about it",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-26T14:42:53.146Z",
+      "id": "2dc6fbaa04aa",
+      "title": "Le budget du film Elden Ring serait immense, et c’est une excellente nouvelle",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-25T20:11:48.153Z",
+      "id": "2bc6d868814e",
+      "title": "Panne géante chez Orange, failles PHP et test de l’iPhone Duo – le récap’ tech de la semaine",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-25T12:52:26.838Z",
+      "id": "52e4aa2e5df8",
+      "title": "On a testé le Mac Studio M5 Ultra à 14 000 € : une puissance monstrueuse, mais pour qui ?",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-24T20:01:06.604Z",
+      "id": "dbe76530e989",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-24T12:22:19.718Z",
+      "id": "e51d73487cb5",
+      "title": "Tempête Austen : plus de 400 antennes mobiles en panne dans l’Ouest, comment vérifier la vôtre et ce que vous pouvez réclamer",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-23T20:50:14.066Z",
+      "id": "6cb61be1659d",
+      "title": "SpaceX prépare la retraite de Falcon 9, un problème pour l'armée américaine",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"

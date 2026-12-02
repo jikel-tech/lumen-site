@@ -1,0 +1,551 @@
+{
+ "id": "js",
+ "title": "JavaScript",
+ "emoji": "🟨",
+ "tagline": "Variables, conditions, loops, functions: write real JavaScript in your browser.",
+ "passScore": 0.6,
+ "chapters": [
+  {
+   "id": "c1",
+   "title": "Variables and output",
+   "minutes": 10,
+   "badge": {
+    "name": "First line of JS",
+    "emoji": "🟨"
+   },
+   "lesson": [
+    {
+     "h": "JavaScript, the language of the web",
+     "p": "HTML builds the page, CSS styles it, JavaScript brings it to life: buttons, menus, games, calculations. It runs right in your browser."
+    },
+    {
+     "h": "Showing a message",
+     "p": "console.log() prints text or a value. Text goes between quotes.",
+     "code": "console.log(\"Bonjour Kribi\");",
+     "out": "Bonjour Kribi"
+    },
+    {
+     "h": "Variables",
+     "p": "A variable stores a value. let can change, const can't. You can join text with +.",
+     "code": "const prenom = \"Jikel\";\nlet age = 20;\nconsole.log(\"Salut \" + prenom);",
+     "out": "Salut Jikel"
+    },
+    {
+     "h": "Types",
+     "p": "There are numbers (5), text (\"5\"), booleans (true / false). Careful: \"5\" + \"3\" gives \"53\" while 5 + 3 gives 8."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "e1",
+     "type": "choice",
+     "q": "Which statement prints a message to the console?",
+     "options": [
+      "console.log()",
+      "print()",
+      "echo",
+      "say()"
+     ],
+     "answer": 0,
+     "hint": "A console object.",
+     "why": "console.log() prints to the console."
+    },
+    {
+     "id": "e2",
+     "type": "choice",
+     "q": "Which keyword creates a variable that cannot be reassigned?",
+     "options": [
+      "const",
+      "let",
+      "var x",
+      "change"
+     ],
+     "answer": 0,
+     "hint": "Constant.",
+     "why": "const keeps the same value."
+    },
+    {
+     "id": "e3",
+     "type": "code",
+     "lang": "js",
+     "q": "Print exactly: Bonjour Kribi",
+     "starter": "// Affiche Bonjour Kribi\n",
+     "expect": "Bonjour Kribi",
+     "solution": "console.log(\"Bonjour Kribi\");",
+     "must": [
+      {
+       "re": "console\\.log",
+       "msg": "Use console.log()."
+      }
+     ],
+     "hint": "console.log with the text in quotes.",
+     "why": "console.log prints the text."
+    },
+    {
+     "id": "e4",
+     "type": "choice",
+     "q": "What does \"5\" + \"3\" give in JavaScript?",
+     "options": [
+      "\"53\"",
+      "8",
+      "\"8\"",
+      "an error"
+     ],
+     "answer": 0,
+     "hint": "Those are two strings.",
+     "why": "+ joins two strings: \"53\"."
+    },
+    {
+     "id": "e5",
+     "type": "code",
+     "lang": "js",
+     "q": "Create const prenom = \"Jikel\" and print: Salut Jikel",
+     "starter": "const prenom = \"Jikel\";\n// affiche Salut Jikel\n",
+     "expect": "Salut Jikel",
+     "solution": "const prenom = \"Jikel\";\nconsole.log(\"Salut \" + prenom);",
+     "must": [
+      {
+       "re": "console\\.log",
+       "msg": "Use console.log()."
+      },
+      {
+       "re": "prenom",
+       "msg": "Use the prenom variable."
+      }
+     ],
+     "hint": "\"Salut \" + prenom.",
+     "why": "Join the text and the variable with +."
+    },
+    {
+     "id": "e6",
+     "type": "order",
+     "q": "Put in order.",
+     "lines": [
+      "const prenom = \"Jikel\";",
+      "let points = 10;",
+      "points = points + 5;",
+      "console.log(prenom, points);"
+     ],
+     "hint": "Declare before using.",
+     "why": "Create variables, change, then print."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "title": "Conditions and loops",
+   "minutes": 12,
+   "badge": {
+    "name": "Logic master",
+    "emoji": "🔀"
+   },
+   "lesson": [
+    {
+     "h": "if / else",
+     "p": "if tests a condition. If true the block runs, otherwise else does.",
+     "code": "const note = 12;\nif (note >= 10) {\n  console.log(\"Admis\");\n} else {\n  console.log(\"Refusé\");\n}",
+     "out": "Admis"
+    },
+    {
+     "h": "Comparing",
+     "p": "=== compares value AND type (prefer it to ==). > < >= <= ! (not) && (and) || (or)."
+    },
+    {
+     "h": "for loops",
+     "p": "for repeats a block: start, condition, step. Useful to walk a list or count.",
+     "code": "for (let i = 1; i <= 3; i++) {\n  console.log(i);\n}",
+     "out": "1\n2\n3"
+    },
+    {
+     "h": "Beware of infinite loops",
+     "p": "If the condition stays true forever the loop never stops and freezes the page. Always make sure the counter moves."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "e1",
+     "type": "choice",
+     "q": "Which operator compares value AND type?",
+     "options": [
+      "===",
+      "=",
+      "==>",
+      "!="
+     ],
+     "answer": 0,
+     "hint": "Three signs.",
+     "why": "=== is the strict comparison."
+    },
+    {
+     "id": "e2",
+     "type": "choice",
+     "q": "if (note >= 10) { … } else { … }: if note is 8, which block runs?",
+     "options": [
+      "else",
+      "if",
+      "both",
+      "none"
+     ],
+     "answer": 0,
+     "hint": "Is 8 ≥ 10?",
+     "why": "The condition is false: else runs."
+    },
+    {
+     "id": "e3",
+     "type": "code",
+     "lang": "js",
+     "q": "Print 1, 2 then 3 (one per line) with a for loop",
+     "starter": "// utilise for\n",
+     "expect": "1\n2\n3",
+     "solution": "for (let i = 1; i <= 3; i++) {\n  console.log(i);\n}",
+     "must": [
+      {
+       "re": "for\\s*\\(",
+       "msg": "Use a for loop."
+      }
+     ],
+     "hint": "for (let i = 1; i <= 3; i++)",
+     "why": "The loop repeats console.log(i) for 1, 2 and 3."
+    },
+    {
+     "id": "e4",
+     "type": "code",
+     "lang": "js",
+     "q": "If age is 20, print Majeur otherwise Mineur",
+     "starter": "const age = 20;\n",
+     "expect": "Majeur",
+     "solution": "const age = 20;\nif (age >= 18) {\n  console.log(\"Majeur\");\n} else {\n  console.log(\"Mineur\");\n}",
+     "must": [
+      {
+       "re": "if",
+       "msg": "Use if."
+      }
+     ],
+     "hint": "if (age >= 18)",
+     "why": "20 is ≥ 18: Majeur."
+    },
+    {
+     "id": "e5",
+     "type": "choice",
+     "q": "Why does this loop freeze the page? for (let i = 0; i < 5; i--)",
+     "options": [
+      "i decreases so i < 5 stays true",
+      "A semicolon is missing",
+      "5 is too big",
+      "let is forbidden"
+     ],
+     "answer": 0,
+     "hint": "Look at i--.",
+     "why": "The counter goes backwards: the condition never becomes false."
+    },
+    {
+     "id": "e6",
+     "type": "order",
+     "q": "Put in order to count to 3.",
+     "lines": [
+      "for (let i = 1; i <= 3; i++) {",
+      "  console.log(i);",
+      "}"
+     ],
+     "hint": "Start, content, end.",
+     "why": "for opens the block, console.log goes inside, } closes it."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "title": "Functions, arrays and the web page",
+   "minutes": 14,
+   "badge": {
+    "name": "Function maker",
+    "emoji": "🧩"
+   },
+   "lesson": [
+    {
+     "h": "Functions",
+     "p": "A function is a reusable recipe: it takes values (parameters) and can give back a result with return.",
+     "code": "function carre(n) {\n  return n * n;\n}\nconsole.log(carre(7));",
+     "out": "49"
+    },
+    {
+     "h": "Arrays",
+     "p": "An array holds a list: [\"Awa\", \"Paul\"]. Read with tab[0] (the first), add with push, and get the size with length.",
+     "code": "const noms = [\"Awa\", \"Paul\"];\nnoms.push(\"Salomé\");\nconsole.log(noms.length);",
+     "out": "3"
+    },
+    {
+     "h": "Talking to the page (DOM)",
+     "p": "document.getElementById(\"id\") gets an element, .textContent changes its text, addEventListener(\"click\", …) reacts to a click. That's how JavaScript makes a page interactive."
+    },
+    {
+     "h": "Debugging",
+     "p": "Open the browser console: it shows the error and the line. Classic errors: a misspelled variable name, a forgotten parenthesis, a missing return."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "e1",
+     "type": "choice",
+     "q": "Which keyword gives back a function's result?",
+     "options": [
+      "return",
+      "print",
+      "exit",
+      "back"
+     ],
+     "answer": 0,
+     "hint": "Return.",
+     "why": "return sends the value back to the caller."
+    },
+    {
+     "id": "e2",
+     "type": "choice",
+     "q": "What is the index of an array's first element?",
+     "options": [
+      "0",
+      "1",
+      "-1",
+      "first"
+     ],
+     "answer": 0,
+     "hint": "We count from zero.",
+     "why": "tab[0] is the first element."
+    },
+    {
+     "id": "e3",
+     "type": "code",
+     "lang": "js",
+     "q": "Write a function carre(n) returning n × n, then print carre(7)",
+     "starter": "// écris la fonction carre\n",
+     "expect": "49",
+     "solution": "function carre(n) {\n  return n * n;\n}\nconsole.log(carre(7));",
+     "must": [
+      {
+       "re": "function|=>",
+       "msg": "Write a function."
+      },
+      {
+       "re": "return|=>",
+       "msg": "The function must return the result."
+      }
+     ],
+     "hint": "function carre(n) { return … }",
+     "why": "carre(7) returns 49."
+    },
+    {
+     "id": "e4",
+     "type": "code",
+     "lang": "js",
+     "q": "Create the array noms with Awa and Paul, push Salomé, print its length",
+     "starter": "const noms = [\"Awa\", \"Paul\"];\n",
+     "expect": "3",
+     "solution": "const noms = [\"Awa\", \"Paul\"];\nnoms.push(\"Salomé\");\nconsole.log(noms.length);",
+     "must": [
+      {
+       "re": "push",
+       "msg": "Use push."
+      },
+      {
+       "re": "length",
+       "msg": "Print noms.length."
+      }
+     ],
+     "hint": "noms.push(...) then noms.length",
+     "why": "Three names: length is 3."
+    },
+    {
+     "id": "e5",
+     "type": "choice",
+     "q": "What does addEventListener(\"click\", …) do?",
+     "options": [
+      "Reacts when the element is clicked",
+      "Deletes the element",
+      "Changes the colour",
+      "Opens a new tab"
+     ],
+     "answer": 0,
+     "hint": "Listening to an event.",
+     "why": "It runs your function on every click."
+    },
+    {
+     "id": "e6",
+     "type": "choice",
+     "q": "Where do you read JavaScript errors?",
+     "options": [
+      "In the browser console",
+      "In the address bar",
+      "In the photo gallery",
+      "In the data plan"
+     ],
+     "answer": 0,
+     "hint": "Press F12 on a computer.",
+     "why": "The console shows the error and its line."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "title": "Workshop: 8 scripts to debug",
+   "minutes": 15,
+   "badge": {
+    "name": "JS bug hunter",
+    "emoji": "🐛"
+   },
+   "lesson": [
+    {
+     "h": "Your JavaScript agency",
+     "p": "Clients send you 8 scripts. 4 have a bug. Run, read the code, check the console and try other values to find the cause."
+    },
+    {
+     "h": "The method",
+     "p": "Run the script, read the error in the console, spot the line, then pick the right fix."
+    },
+    {
+     "h": "No false leads",
+     "p": "Deleting everything or changing browser never fixes a precise bug. Find the real cause."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "lab1",
+     "type": "lab",
+     "obs": true,
+     "q": "4 scripts have a bug (in red). Tap a script, run the tests, then fix it.",
+     "hint": "Compare the run, the code, the console and other values.",
+     "why": "Four bugs: misspelled variable, loop going too far, forgotten return, text joined instead of added.",
+     "pcs": [
+      {
+       "id": "m1",
+       "name": "panier.js",
+       "icon": "🛒"
+      },
+      {
+       "id": "m2",
+       "name": "score.js",
+       "icon": "🎮",
+       "fault": "typo"
+      },
+      {
+       "id": "m3",
+       "name": "menu.js",
+       "icon": "🍽️"
+      },
+      {
+       "id": "m4",
+       "name": "liste.js",
+       "icon": "📋",
+       "fault": "loop"
+      },
+      {
+       "id": "m5",
+       "name": "timer.js",
+       "icon": "⏱️"
+      },
+      {
+       "id": "m6",
+       "name": "taxe.js",
+       "icon": "🧾",
+       "fault": "ret"
+      },
+      {
+       "id": "m7",
+       "name": "total.js",
+       "icon": "➕",
+       "fault": "type"
+      },
+      {
+       "id": "m8",
+       "name": "salut.js",
+       "icon": "👋"
+      }
+     ],
+     "cmds": [
+      "Run the script",
+      "Read the code",
+      "Open the console",
+      "Try other values"
+     ],
+     "out": {
+      "ok": [
+       "The script prints the right result.",
+       "Clean code, nothing odd.",
+       "Console: no errors.",
+       "Other values: everything works."
+      ],
+      "typo": [
+       "Nothing is printed.",
+       "let scoree = 10; then console.log(score);",
+       "Console: ReferenceError: score is not defined.",
+       "Same error with other values."
+      ],
+      "loop": [
+       "Prints the names then “undefined” at the end.",
+       "for (let i = 0; i <= noms.length; i++): <= goes one step too far.",
+       "Console: no error (just undefined).",
+       "With 3 names, 4 lines: the last is undefined."
+      ],
+      "ret": [
+       "The result printed is undefined.",
+       "function taxe(p) { p * 0.19; }: no return.",
+       "Console: no errors.",
+       "taxe(100) gives undefined instead of 19."
+      ],
+      "type": [
+       "The total shows 53 instead of 8.",
+       "const a = \"5\"; const b = \"3\"; console.log(a + b);",
+       "Console: no errors.",
+       "With 10 and 20: prints 1020 instead of 30."
+      ]
+     },
+     "repairs": [
+      {
+       "id": "typo",
+       "label": "Fix the name: score instead of scoree"
+      },
+      {
+       "id": "loop",
+       "label": "Replace <= with < in the loop"
+      },
+      {
+       "id": "ret",
+       "label": "Add return before the calculation"
+      },
+      {
+       "id": "type",
+       "label": "Convert with Number() before adding"
+      },
+      {
+       "id": "del",
+       "label": "Delete everything and start over"
+      },
+      {
+       "id": "browser",
+       "label": "Change browser"
+      }
+     ],
+     "fixes": {
+      "typo": "typo",
+      "loop": "loop",
+      "ret": "ret",
+      "type": "type"
+     },
+     "txt": {
+      "tap": "Tap a script to start.",
+      "ok": "This script has no bug: nothing to fix.",
+      "wrong": "That doesn't fix this bug. Re-read the observations.",
+      "fixed": "✅ Fixed! The script works.",
+      "allfixed": "Well done, all 4 scripts are fixed!",
+      "need": "Run a few tests first to understand the bug.",
+      "run": "Tests",
+      "fix": "Fix",
+      "reported": "Bug",
+      "good": "OK",
+      "progress": "{n}/4 scripts fixed"
+     }
+    }
+   ],
+   "passScore": 0,
+   "bonus": 50
+  }
+ ]
+}

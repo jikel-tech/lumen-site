@@ -6,7 +6,7 @@
   if (!JT) return;
   const { $, $$, esc, getProg, saveProg, logHist, touchStreak, level, toast, dayKey, track } = JT;
   const C = window.LUMEN || {};
-  const BASES = [C.LEARN_URL || 'learn/', C.LEARN_FALLBACK_URL || 'learn/'];
+  const BASES = [C.LEARN_FALLBACK_URL || 'learn/', C.LEARN_URL || 'learn/'];
 
   /* ---------- Chargement du contenu ---------- */
   const cache = {};
@@ -16,7 +16,7 @@
     for (const nm of names) {
       for (const base of BASES) {
         try {
-          const r = await fetch(base + nm, { cache: 'no-cache' });
+          const r = await fetch(base + nm);
           if (!r.ok) continue;
           const d = await r.json();
           if (d) { cache[name] = d; return d; }
@@ -67,7 +67,7 @@
   };
 
   // Progression de tous les modules (accueil) et résumé du parcours à reprendre.
-  const COURSE_IDS = ['python', 'pylab', 'reseau', 'maintenance', 'cyber', 'linux', 'web'];
+  const COURSE_IDS = ['python', 'pylab', 'reseau', 'maintenance', 'cyber', 'linux', 'web', 'js', 'php'];
   JT.coursesProgress = () => {
     const g = getProg();
     return COURSE_IDS.map((id) => cache[id + '.json']).filter(Boolean).map((c) => {
@@ -128,7 +128,7 @@
       <h2 class="sect-title">Domaines</h2>
       ${domains ? `<div class="dom-grid">${domains.map((d) => `<button type="button" class="dom ${d.status === 'open' ? 'open' : 'soon'}" ${d.status === 'open' ? `data-open="${esc(d.course)}"` : 'disabled'}>
         <span class="tag ${d.status === 'open' ? 'go' : ''}">${d.status === 'open' ? 'Ouvert' : 'Bientôt'}</span><span class="ic">${esc(d.emoji)}</span><b>${esc(d.title)}</b><small>${esc(d.desc)}</small></button>`).join('')}</div>
-      <p class="soon-note">De nouveaux domaines arrivent régulièrement : JavaScript, PHP, comptes en ligne…</p>`
+      <p class="soon-note">De nouveaux domaines arrivent régulièrement : Python avancé, Android, bases de données…</p>`
       : '<p class="av-sub">Impossible de charger les cours. Vérifie ta connexion et réessaie.</p>'}`;
   }
 
@@ -194,9 +194,9 @@
       <div class="cmds">${e.cmds.map((m, i) => `<button type="button" class="tile cmd ${st.log.includes(i) ? 'used2' : ''}" data-cmd="${i}" ${st.done ? 'disabled' : ''}>${esc(m.c)}</button>`).join('')}</div>` : '';
     if (e.type === 'code') {
       const code = st.code == null ? (e.starter || '') : st.code;
-      const keys = ['⇥', '"', "'", '(', ')', ':', '[', ']', '{', '}', '=', '#', '+', '-', '*', '/', '%', '_', ',', '.'];
+      const keys = e.lang === 'js' ? ['⇥', '"', "'", '(', ')', ';', '[', ']', '{', '}', '=', '+', '-', '*', '/', '<', '>', '`', ',', '.'] : ['⇥', '"', "'", '(', ')', ':', '[', ']', '{', '}', '=', '#', '+', '-', '*', '/', '%', '_', ',', '.'];
       body = `<div class="codeblock out"><span class="lbl">${esc(T('Sortie attendue'))}</span>${esc(e.expect)}</div>
-        <textarea id="codeEd" class="code-ed" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="${esc(T('Éditeur de code Python'))}" rows="${Math.min(14, Math.max(6, code.split('\n').length + 1))}" ${st.done ? 'disabled' : ''}>${esc(code)}</textarea>
+        <textarea id="codeEd" class="code-ed" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="${esc(e.lang === 'js' ? T('Éditeur de code JavaScript') : T('Éditeur de code Python'))}" rows="${Math.min(14, Math.max(6, code.split('\n').length + 1))}" ${st.done ? 'disabled' : ''}>${esc(code)}</textarea>
         <div class="keybar" aria-hidden="true">${keys.map((k) => `<button type="button" tabindex="-1" data-ins="${k === '⇥' ? '    ' : esc(k)}">${k}</button>`).join('')}</div>
         <div class="exbar"><button type="button" class="btn-line" data-run ${st.done ? 'disabled' : ''}>▶ ${T('Lancer')}</button><button type="button" class="btn-main" data-codecheck ${st.done ? 'disabled' : ''}>✓ ${T('Vérifier')}</button></div>
         <div class="term" id="codeOut" role="log" aria-live="polite">${st.out || `<span class="dim">${esc(T('Écris ton code, puis touche ▶ Lancer pour voir le résultat.'))}</span>`}</div>
@@ -277,6 +277,25 @@ catch(e){self.postMessage({type:'done',id:m.id,out:out,err:String(e&&e.message||
       });
     },
   };
+  const JS_WORKER = `onmessage=(ev)=>{const {code,id}=ev.data,out=[];const fmt=(a)=>typeof a==='string'?a:(a!==null&&typeof a==='object'?JSON.stringify(a):String(a));const con={log:(...a)=>out.push(a.map(fmt).join(' ')),error:(...a)=>out.push(a.map(fmt).join(' ')),warn:(...a)=>out.push(a.map(fmt).join(' '))};try{new Function('console',code)(con);postMessage({id,out:out.join('\\n'),err:''});}catch(e){postMessage({id,out:out.join('\\n'),err:(e&&e.name?e.name+': ':'')+((e&&e.message)||e)});}};`;
+  const JsRunner = {
+    w: null, ready: true, seq: 0, waiting: {},
+    reset() { try { if (this.w) this.w.terminate(); } catch { /* ignore */ } this.w = null; Object.values(this.waiting).forEach((f) => f({ out: '', err: '', timeout: true })); this.waiting = {}; },
+    run(code) {
+      return new Promise((resolve, reject) => {
+        try {
+          if (!this.w) {
+            this.w = new Worker(URL.createObjectURL(new Blob([JS_WORKER], { type: 'text/javascript' })));
+            this.w.onmessage = (ev) => { const m = ev.data; const f = this.waiting[m.id]; if (f) { delete this.waiting[m.id]; f({ out: m.out, err: m.err }); } };
+          }
+        } catch (e) { reject(e); return; }
+        const id = ++this.seq;
+        const timer = setTimeout(() => { if (this.waiting[id]) this.reset(); }, 4000);
+        this.waiting[id] = (r) => { clearTimeout(timer); resolve(r); };
+        this.w.postMessage({ code, id });
+      });
+    },
+  };
   const cleanCode = (s) => String(s).replace(/[\u201C\u201D]/g, '"').replace(/[\u2018\u2019]/g, "'").replace(/\u00A0/g, ' ').replace(/\r/g, '');
   const normOut = (s) => String(s).replace(/\r/g, '').split('\n').map((l) => l.replace(/\s+$/, '')).join('\n').trim();
   const friendlyErr = (err) => {
@@ -301,13 +320,14 @@ catch(e){self.postMessage({type:'done',id:m.id,out:out,err:String(e&&e.message||
     $$('[data-run],[data-codecheck]').forEach((b) => { b.disabled = true; });
     let loadTimer = null;
     try {
-      if (!PyRunner.ready) {
+      const RUN = e.lang === 'js' ? JsRunner : PyRunner;
+      if (!RUN.ready) {
         let s = 0;
         setOut(`<span class="dim">${esc(T('Chargement de l\'éditeur Python (≈ 10 Mo, une seule fois)…'))}</span>`);
         loadTimer = setInterval(() => { s++; if ($('#codeOut')) $('#codeOut').innerHTML = `<span class="dim">${esc(T('Chargement de l\'éditeur Python (≈ 10 Mo, une seule fois)…'))} ${s} s</span>`; }, 1000);
       }
       let r;
-      try { r = await PyRunner.run(code); }
+      try { r = await RUN.run(code); }
       catch { clearInterval(loadTimer); setOut(`<span class="err">${esc(T('Impossible de charger l\'éditeur Python. Vérifie ta connexion puis réessaie.'))}</span>`); return; }
       clearInterval(loadTimer);
       if (r.timeout) { setOut(`<span class="err">${esc(T('Ton programme tourne trop longtemps (boucle infinie ?). Il a été arrêté.'))}</span>`); if (check) failC(e, st, T('Ton programme ne se termine pas.')); return; }
@@ -613,7 +633,8 @@ catch(e){self.postMessage({type:'done',id:m.id,out:out,err:String(e&&e.message||
   });
 
   // Charge les cours en arrière-plan pour que « Ton parcours » affiche le bon chapitre.
-  Promise.all([loadJson('python.json'), loadJson('reseau.json'), loadJson('pylab.json'), loadJson('maintenance.json'), loadJson('cyber.json'), loadJson('linux.json'), loadJson('web.json'), loadJson('domains.json')]).then(() => document.dispatchEvent(new CustomEvent('jt:ready')));
+  const preload = () => Promise.all([loadJson('python.json'), loadJson('reseau.json'), loadJson('pylab.json'), loadJson('maintenance.json'), loadJson('cyber.json'), loadJson('linux.json'), loadJson('web.json'), loadJson('js.json'), loadJson('php.json'), loadJson('domains.json')]).then(() => document.dispatchEvent(new CustomEvent('jt:ready')));
+  (window.requestIdleCallback || ((f) => setTimeout(f, 800)))(preload, { timeout: 1500 });
 
   if (document.body.classList.contains('tab-learn')) renderLearn();
   if (document.body.classList.contains('tab-sos')) renderSos();

@@ -19,15 +19,17 @@
     "id": "js",
     "title": "JavaScript",
     "emoji": "⚡",
-    "status": "soon",
-    "desc": "The language of web pages: bring a site to life with buttons that react."
+    "status": "open",
+    "desc": "Write real JavaScript in your browser, then debug 8 scripts like a pro.",
+    "course": "js"
   },
   {
     "id": "php",
     "title": "PHP",
     "emoji": "🐘",
-    "status": "soon",
-    "desc": "The language that powers a large part of the web: forms, databases and dynamic sites."
+    "status": "open",
+    "desc": "The server's language: forms, sessions, databases, security, and an 8-page workshop.",
+    "course": "php"
   },
   {
     "id": "reseau",

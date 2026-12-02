@@ -361,3 +361,9 @@ body.tab-learn .popup{display:none !important;}
 .myrank{display:flex;gap:12px;align-items:center;padding:12px;border:1px solid var(--phosphor);border-radius:14px;margin-bottom:12px}.btn-main.wide{width:100%;margin-top:12px}
 .hero .me-photo{display:block;width:112px;margin:0 auto}.hero .me-photo .cam{right:-4px;bottom:2px}
 .tile2 .ch{display:none}.tile2{gap:10px;padding:12px}.tile2 b{font-size:.86rem;line-height:1.2}
+
+/* Carrousel de modules (accueil) */
+.pcar{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -2px;padding:2px}
+.pcar::-webkit-scrollbar{display:none}.pc-slide{flex:0 0 100%;scroll-snap-align:center;margin:0;min-width:0;box-sizing:border-box}
+.pc-slide h3{overflow-wrap:anywhere}.mbar.big{height:8px;margin:12px 0}
+.pdots{display:flex;justify-content:center;gap:6px;margin-top:10px}.pdots i{width:7px;height:7px;border-radius:50%;background:rgba(127,127,127,.4);transition:all .2s}.pdots i.on{width:20px;border-radius:6px;background:var(--phosphor)}

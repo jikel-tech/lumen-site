@@ -574,14 +574,29 @@
       s.onerror = reject;
       document.head.appendChild(s);
     }));
-    pushBtn.addEventListener('click', async () => {
+    const status = () => {
+      if (!('Notification' in window)) return 'unsupported';
+      if (Notification.permission === 'denied') return 'denied';
+      return Notification.permission === 'granted' && store.get('jt_push') !== '0' ? 'on' : 'off';
+    };
+    // Interrupteur du Profil : active ou coupe vraiment les notifications et dit ce qui s'est passé.
+    const toggle = async () => {
+      const st = status();
+      if (st === 'unsupported') return { ok: false, msg: T('Les notifications ne sont pas disponibles sur ce navigateur.') };
+      if (st === 'denied') return { ok: false, msg: T('Notifications bloquées : touche le cadenas à côté de l\'adresse, puis Notifications, puis Autoriser.') };
       try {
-        const OS = await loadOS();
+        const OS = await Promise.race([loadOS(), new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 15000))]);
+        if (st === 'on') { await OS.User.PushSubscription.optOut(); store.set('jt_push', '0'); return { ok: true, msg: T('Notifications désactivées.') }; }
         await OS.Notifications.requestPermission();
-        pushBtn.title = T('Notifications activées');
+        if (Notification.permission !== 'granted') return { ok: false, msg: Notification.permission === 'denied' ? T('Notifications refusées. Tu peux les autoriser dans les réglages du navigateur.') : T('Autorisation non donnée.') };
+        await OS.User.PushSubscription.optIn();
+        store.set('jt_push', '1');
         track('push_prompt');
-      } catch { pushBtn.title = T('Notifications indisponibles sur ce navigateur'); }
-    });
+        return { ok: true, msg: T('Notifications activées ✔ Tu recevras les nouvelles actus (pas la nuit).') };
+      } catch { return { ok: false, msg: T('Impossible d\'activer les notifications maintenant (connexion ou navigateur). Réessaie.') }; }
+    };
+    window.JT_PUSH = { status, toggle };
+    pushBtn.addEventListener('click', async () => { const r = await toggle(); pushBtn.title = r.msg; });
   }
 
   /* ---------- Google Analytics 4 (seulement si un vrai ID est configuré et « Ne pas suivre » absent) ---------- */
@@ -656,12 +671,16 @@
   updateSubButtons();
 
   async function refresh(first) {
-    const [arts, weekly, meta, wanda] = await Promise.all([
+    // Ouverture rapide : on affiche d'abord la dernière copie gardée sur le téléphone, puis on met à jour.
+    let cached = null;
+    if (first) { try { cached = JSON.parse(localStorage.getItem('jt_cache') || 'null'); } catch { cached = null; } }
+    const [arts, weekly, meta, wanda] = cached ? [cached.a, cached.w, cached.m, cached.d] : await Promise.all([
       loadJson(C.ARTICLES_URL, C.ARTICLES_FALLBACK_URL),
       loadJson(C.WEEKLY_URL, C.WEEKLY_FALLBACK_URL),
       loadJson(C.ARTICLES_URL && C.ARTICLES_URL.replace('articles.json', 'meta.json'), 'data/meta.json'),
       loadJson(C.ARTICLES_URL && C.ARTICLES_URL.replace('articles.json', 'wanda.json'), 'data/wanda.json'),
     ]);
+    if (!cached) { try { localStorage.setItem('jt_cache', JSON.stringify({ a: arts, w: weekly, m: meta, d: wanda })); } catch { /* espace plein : sans conséquence */ } }
     const wlist = cleanArticles(wanda).map((a) => ({ ...a, category: 'wanda' }));
     // Interface anglaise : titre et résumé en anglais quand le collecteur les a produits (sinon le français).
     const loc = (a) => (I18N.lang === 'en' && a.summaryEn ? { ...a, title: a.titleEn || a.title, summary: a.summaryEn, enOk: true } : a);
@@ -686,7 +705,7 @@
     lastRefresh = Date.now();
     refresh(false).catch(() => {});
   };
-  refresh(true);
+  refresh(true).then(() => refresh(false)).catch(() => {});
   setInterval(() => softRefresh(0), 5 * 60 * 1000);
   // L'application installée reste en mémoire : on actualise dès qu'on y revient.
   document.addEventListener('visibilitychange', () => { if (!document.hidden) { softRefresh(60 * 1000); navigator.serviceWorker?.getRegistration().then((r) => r && r.update()).catch(() => {}); } });

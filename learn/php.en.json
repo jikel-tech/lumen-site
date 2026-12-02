@@ -1,0 +1,505 @@
+{
+ "id": "php",
+ "title": "PHP",
+ "emoji": "🐘",
+ "tagline": "The server's language: forms, sessions, databases and security.",
+ "passScore": 0.6,
+ "chapters": [
+  {
+   "id": "c1",
+   "title": "PHP: the basics",
+   "minutes": 10,
+   "badge": {
+    "name": "First PHP echo",
+    "emoji": "🐘"
+   },
+   "lesson": [
+    {
+     "h": "PHP, the server's language",
+     "p": "JavaScript runs in your browser; PHP runs on the server. It prepares the page before sending it: reading a database, checking a password, showing a user's profile. The visitor never sees the PHP code, only its result."
+    },
+    {
+     "h": "Writing PHP",
+     "p": "Code goes between <?php and ?>. echo prints text. Each statement ends with a semicolon ;.",
+     "code": "<?php\necho \"Bonjour Kribi\";\n?>",
+     "out": "Bonjour Kribi"
+    },
+    {
+     "h": "Variables",
+     "p": "A variable always starts with $. To join text, PHP uses the dot (.) not +.",
+     "code": "<?php\n$prenom = \"Jikel\";\necho \"Salut \" . $prenom;\n?>",
+     "out": "Salut Jikel"
+    },
+    {
+     "h": "Where's the catch?",
+     "p": "A forgotten semicolon or missing $ causes an error (parse error or undefined variable). The server writes the error to its log: learn to read it."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "e1",
+     "type": "choice",
+     "q": "Where does PHP code run?",
+     "options": [
+      "On the server",
+      "In your browser",
+      "On your SIM card",
+      "In your screen"
+     ],
+     "answer": 0,
+     "hint": "The visitor never sees it.",
+     "why": "PHP runs server-side, then the result is sent."
+    },
+    {
+     "id": "e2",
+     "type": "choice",
+     "q": "How does a PHP variable name start?",
+     "options": [
+      "$",
+      "#",
+      "@",
+      "&"
+     ],
+     "answer": 0,
+     "hint": "A currency symbol.",
+     "why": "All PHP variables start with $."
+    },
+    {
+     "id": "e3",
+     "type": "choice",
+     "q": "Which operator joins two strings in PHP?",
+     "options": [
+      "The dot (.)",
+      "+",
+      "&",
+      "*"
+     ],
+     "answer": 0,
+     "hint": "Not +.",
+     "why": "In PHP, concatenation uses the dot."
+    },
+    {
+     "id": "e4",
+     "type": "fill",
+     "q": "Which statement prints text? (one word)",
+     "answer": [
+      "echo"
+     ],
+     "hint": "Like an echo.",
+     "why": "echo prints text."
+    },
+    {
+     "id": "e5",
+     "type": "choice",
+     "q": "What happens if you forget the ; at the end of a statement?",
+     "options": [
+      "Syntax error (parse error)",
+      "Nothing at all",
+      "The site gets faster",
+      "PHP fixes it by itself"
+     ],
+     "answer": 0,
+     "hint": "The semicolon ends the statement.",
+     "why": "Without ;, PHP can't tell where the statement ends."
+    },
+    {
+     "id": "e6",
+     "type": "order",
+     "q": "Put in order.",
+     "lines": [
+      "<?php",
+      "$prenom = \"Jikel\";",
+      "echo \"Salut \" . $prenom;",
+      "?>"
+     ],
+     "hint": "Open, create, print, close.",
+     "why": "Opening tag, variable, echo, closing tag."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "title": "Forms and security",
+   "minutes": 12,
+   "badge": {
+    "name": "Form guardian",
+    "emoji": "📝"
+   },
+   "lesson": [
+    {
+     "h": "Receiving a form",
+     "p": "When a visitor sends a form (method=\"post\"), PHP receives the values in $_POST: $_POST[\"nom\"]. Always check they exist with isset().",
+     "code": "<?php\nif (isset($_POST[\"nom\"])) {\n  echo \"Bonjour \" . $_POST[\"nom\"];\n}\n?>"
+    },
+    {
+     "h": "Never trust the user",
+     "p": "A malicious visitor can type code into a field (XSS attack). Before printing an input, protect it with htmlspecialchars().",
+     "code": "echo htmlspecialchars($_POST[\"nom\"]);"
+    },
+    {
+     "h": "Conditions",
+     "p": "if / elseif / else work like in JavaScript. To compare, use === (value and type)."
+    },
+    {
+     "h": "Sessions: remembering the user",
+     "p": "HTTP forgets everything between two pages. session_start() (at the very top of the page) lets you keep info in $_SESSION, for example to stay logged in."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "e1",
+     "type": "choice",
+     "q": "Where does PHP receive the values of a POST form?",
+     "options": [
+      "$_POST",
+      "$_FORM",
+      "$INPUT",
+      "$_GO"
+     ],
+     "answer": 0,
+     "hint": "The name says the method.",
+     "why": "$_POST holds the submitted fields."
+    },
+    {
+     "id": "e2",
+     "type": "choice",
+     "q": "Which function protects printing an input against XSS?",
+     "options": [
+      "htmlspecialchars()",
+      "strlen()",
+      "echo()",
+      "die()"
+     ],
+     "answer": 0,
+     "hint": "HTML special characters.",
+     "why": "htmlspecialchars() turns < and > into harmless text."
+    },
+    {
+     "id": "e3",
+     "type": "choice",
+     "q": "Which function must you call at the very top to use $_SESSION?",
+     "options": [
+      "session_start()",
+      "session_open()",
+      "start()",
+      "login()"
+     ],
+     "answer": 0,
+     "hint": "Start the session.",
+     "why": "Without session_start(), $_SESSION stays empty."
+    },
+    {
+     "id": "e4",
+     "type": "fill",
+     "q": "Which function checks a value exists? (isset or empty: write the right word)",
+     "answer": [
+      "isset"
+     ],
+     "hint": "“Is set?”",
+     "why": "isset() returns true if the value exists."
+    },
+    {
+     "id": "e5",
+     "type": "choice",
+     "q": "A visitor types <script>alert(1)</script> in your name field. What do you do before printing it?",
+     "options": [
+      "Escape it with htmlspecialchars()",
+      "Print it as is",
+      "Make it bold",
+      "Send it to everyone"
+     ],
+     "answer": 0,
+     "hint": "Never trust an input.",
+     "why": "Escaping stops the injected code from running."
+    },
+    {
+     "id": "e6",
+     "type": "order",
+     "q": "Put in order to handle a form.",
+     "lines": [
+      "Check the fields exist (isset)",
+      "Clean the input (htmlspecialchars)",
+      "Handle the request",
+      "Show the result"
+     ],
+     "hint": "First make sure it exists.",
+     "why": "Check, clean, handle, then show."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "title": "Arrays, loops and databases",
+   "minutes": 14,
+   "badge": {
+    "name": "Data architect",
+    "emoji": "🗄️"
+   },
+   "lesson": [
+    {
+     "h": "Arrays",
+     "p": "$noms = [\"Awa\", \"Paul\"]; To walk through them: foreach ($noms as $nom) { echo $nom; }",
+     "code": "<?php\n$noms = [\"Awa\", \"Paul\"];\nforeach ($noms as $nom) {\n  echo $nom . \"\\n\";\n}\n?>"
+    },
+    {
+     "h": "The database",
+     "p": "A site keeps its information (users, orders) in a database, often MySQL. PHP connects to it with PDO."
+    },
+    {
+     "h": "Prepared statements",
+     "p": "Never put an input straight into an SQL query: that's SQL injection, one of the most common attacks. Use a prepared statement with ? or :name.",
+     "code": "$st = $pdo->prepare(\"SELECT * FROM users WHERE email = ?\");\n$st->execute([$email]);"
+    },
+    {
+     "h": "Passwords",
+     "p": "Never store a password in plain text. Use password_hash() to save it and password_verify() to compare it."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "e1",
+     "type": "choice",
+     "q": "Which loop walks through an array in PHP?",
+     "options": [
+      "foreach",
+      "walk",
+      "each()",
+      "forall"
+     ],
+     "answer": 0,
+     "hint": "For each element.",
+     "why": "foreach repeats for each element of the array."
+    },
+    {
+     "id": "e2",
+     "type": "choice",
+     "q": "Which technique prevents SQL injection?",
+     "options": [
+      "Prepared statements",
+      "Colours",
+      "Images",
+      "Cookies"
+     ],
+     "answer": 0,
+     "hint": "Keep the query separate from the data.",
+     "why": "Values are sent separately and can't alter the query."
+    },
+    {
+     "id": "e3",
+     "type": "choice",
+     "q": "How do you store a password?",
+     "options": [
+      "With password_hash()",
+      "In plain text in the database",
+      "In a public file",
+      "In the URL"
+     ],
+     "answer": 0,
+     "hint": "Never in plain text.",
+     "why": "The hash doesn't reveal the password."
+    },
+    {
+     "id": "e4",
+     "type": "fill",
+     "q": "Which PHP extension connects to a database? (3 letters)",
+     "answer": [
+      "pdo"
+     ],
+     "hint": "P…O.",
+     "why": "PDO is the standard database interface."
+    },
+    {
+     "id": "e5",
+     "type": "choice",
+     "q": "What does SELECT * FROM users do?",
+     "options": [
+      "Reads every row of the users table",
+      "Deletes the table",
+      "Creates a user",
+      "Changes a password"
+     ],
+     "answer": 0,
+     "hint": "SELECT = read.",
+     "why": "SELECT reads data, * means all columns."
+    },
+    {
+     "id": "e6",
+     "type": "order",
+     "q": "Put in order to read a user safely.",
+     "lines": [
+      "Prepare the query with ?",
+      "Execute with the user's value",
+      "Fetch the row",
+      "Show with htmlspecialchars"
+     ],
+     "hint": "Prepare before executing.",
+     "why": "Prepare, execute, fetch, then show safely."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "title": "Workshop: 8 PHP pages to fix",
+   "minutes": 15,
+   "badge": {
+    "name": "PHP fixer",
+    "emoji": "🛡️"
+   },
+   "lesson": [
+    {
+     "h": "Your PHP agency",
+     "p": "8 clients' PHP pages are waiting. 4 have a real bug or a security hole. Find them: open the page, read the code, check the error log and test with a tricky input."
+    },
+    {
+     "h": "The method",
+     "p": "The error log shows the faulty line. The tricky input reveals security holes. Then pick the right fix."
+    },
+    {
+     "h": "No false leads",
+     "p": "Changing host or reinstalling PHP rarely fixes a code bug. Find the precise cause."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "lab1",
+     "type": "lab",
+     "obs": true,
+     "q": "4 pages have a problem (in red). Tap a page, run the tests, then fix it.",
+     "hint": "Compare the page, the code, the log and the tricky input.",
+     "why": "Four causes: forgotten semicolon, missing $, forgotten session_start, unprotected input.",
+     "pcs": [
+      {
+       "id": "m1",
+       "name": "accueil.php",
+       "icon": "🏠"
+      },
+      {
+       "id": "m2",
+       "name": "contact.php",
+       "icon": "📞",
+       "fault": "semi"
+      },
+      {
+       "id": "m3",
+       "name": "blog.php",
+       "icon": "📰"
+      },
+      {
+       "id": "m4",
+       "name": "profil.php",
+       "icon": "👤",
+       "fault": "dollar"
+      },
+      {
+       "id": "m5",
+       "name": "galerie.php",
+       "icon": "🖼️"
+      },
+      {
+       "id": "m6",
+       "name": "panier.php",
+       "icon": "🛒",
+       "fault": "session"
+      },
+      {
+       "id": "m7",
+       "name": "merci.php",
+       "icon": "💌",
+       "fault": "xss"
+      },
+      {
+       "id": "m8",
+       "name": "faq.php",
+       "icon": "❓"
+      }
+     ],
+     "cmds": [
+      "Open the page",
+      "Read the code",
+      "View the error log",
+      "Test with a tricky input"
+     ],
+     "out": {
+      "ok": [
+       "The page displays correctly.",
+       "Clean code.",
+       "Log: no errors.",
+       "Tricky input: shown as text, harmless."
+      ],
+      "semi": [
+       "Blank page, error 500.",
+       "echo \"Merci\" then a new line: the ; at the end is missing.",
+       "Log: PHP Parse error: syntax error, unexpected token.",
+       "Same error whatever the input."
+      ],
+      "dollar": [
+       "The customer's name doesn't appear.",
+       "$prenom = \"Awa\"; echo prenom;  (the $ is missing before prenom)",
+       "Log: Warning: Undefined constant “prenom”.",
+       "Same result with other names."
+      ],
+      "session": [
+       "The cart empties on every page.",
+       "$_SESSION is used but session_start() is never called.",
+       "Log: Warning: Undefined variable $_SESSION.",
+       "After adding an item, the cart is empty on the next page."
+      ],
+      "xss": [
+       "Shows “Thanks” with the typed name.",
+       "echo \"Thanks \" . $_POST[\"nom\"]; : the input is printed as is.",
+       "Log: no errors.",
+       "Input <script>alert(1)</script>: the script runs in the browser!"
+      ]
+     },
+     "repairs": [
+      {
+       "id": "semi",
+       "label": "Add the missing semicolon"
+      },
+      {
+       "id": "dollar",
+       "label": "Add $ before prenom"
+      },
+      {
+       "id": "session",
+       "label": "Add session_start() at the top of the page"
+      },
+      {
+       "id": "xss",
+       "label": "Protect with htmlspecialchars()"
+      },
+      {
+       "id": "host",
+       "label": "Change host"
+      },
+      {
+       "id": "reinstall",
+       "label": "Reinstall PHP"
+      }
+     ],
+     "fixes": {
+      "semi": "semi",
+      "dollar": "dollar",
+      "session": "session",
+      "xss": "xss"
+     },
+     "txt": {
+      "tap": "Tap a page to start.",
+      "ok": "This page has no problem: nothing to fix.",
+      "wrong": "That doesn't fix this problem. Re-read the observations.",
+      "fixed": "✅ Fixed! The page is healthy.",
+      "allfixed": "Well done, all 4 pages are fixed!",
+      "need": "Run a few tests first to understand the problem.",
+      "run": "Tests",
+      "fix": "Fix",
+      "reported": "Problem",
+      "good": "OK",
+      "progress": "{n}/4 pages fixed"
+     }
+    }
+   ],
+   "passScore": 0,
+   "bonus": 50
+  }
+ ]
+}
