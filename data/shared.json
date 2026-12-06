@@ -1,5 +1,6 @@
 {
   "ids": [
+    "fb4113b48043",
     "fc086ccf3aca",
     "8f760403f745",
     "6f046ac2f228",
@@ -58,8 +59,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "smartphones",
+  "lastCategory": "ia",
   "log": [
+    {
+      "at": "2026-12-06T23:46:51.261Z",
+      "id": "fb4113b48043",
+      "title": "J’ai testé le ViewSonic LX720-4K RGB : un triple laser lumineux et très coloré, mais des réglages d’usine à revoir",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-06T16:43:51.808Z",
       "id": "fc086ccf3aca",
@@ -496,15 +506,6 @@
       "at": "2026-10-26T22:08:02.284Z",
       "id": "ecc95cef60a3",
       "title": "Uh oh, it sounds like the iPhone Duo keeps cracking and users aren’t happy about it",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-26T14:42:53.146Z",
-      "id": "2dc6fbaa04aa",
-      "title": "Le budget du film Elden Ring serait immense, et c’est une excellente nouvelle",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
