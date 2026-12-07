@@ -1,5 +1,6 @@
 {
   "ids": [
+    "5df8dd030d7b",
     "fb4113b48043",
     "fc086ccf3aca",
     "8f760403f745",
@@ -59,8 +60,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "ia",
+  "lastCategory": "culture",
   "log": [
+    {
+      "at": "2026-12-07T21:13:10.988Z",
+      "id": "5df8dd030d7b",
+      "title": "General Motors veut chauffer ses voitures électriques en utilisant des freins presque inutiles",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-06T23:46:51.261Z",
       "id": "fb4113b48043",
@@ -497,15 +507,6 @@
       "at": "2026-10-27T13:48:45.381Z",
       "id": "03213d1924dc",
       "title": "Amazon baisse le prix de l’humidificateur connecté Dreo au moment où les radiateurs se rallument",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-26T22:08:02.284Z",
-      "id": "ecc95cef60a3",
-      "title": "Uh oh, it sounds like the iPhone Duo keeps cracking and users aren’t happy about it",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
