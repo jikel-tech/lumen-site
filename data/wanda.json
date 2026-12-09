@@ -1,5 +1,41 @@
 [
   {
+    "id": "f9a695de65e7",
+    "title": "Législatives : Le Mrc en lice pour 79 sièges sur 180 avant l’étape du contentieux",
+    "source": "ActuCameroun",
+    "category": "wanda",
+    "sub": "actus",
+    "url": "https://actucameroun.com/2026/12/09/legislatives-le-mrc-en-lice-pour-79-sieges-sur-180-avant-letape-du-contentieux/",
+    "pubDate": "2026-12-09T06:52:51.000Z",
+    "summary": "Avec environ 44 % des circonscriptions validées à ce stade du processus électoral, le Mouvement pour la Renaissance du Cameroun (MRC) prépare déjà sa riposte […]",
+    "coverage": 1,
+    "also": []
+  },
+  {
+    "id": "a41695bebc07",
+    "title": "Législatives 2027 au Cameroun : le Rdpc en couverture intégrale, l’opposition en ordre dispersé",
+    "source": "ActuCameroun",
+    "category": "wanda",
+    "sub": "actus",
+    "url": "https://actucameroun.com/2026/12/09/legislatives-2027-au-cameroun-le-rdpc-en-couverture-integrale-lopposition-en-ordre-disperse/",
+    "pubDate": "2026-12-09T00:16:32.000Z",
+    "summary": "À la suite de la publication officielle par Elections Cameroon (Elecam) des listes de candidatures retenues pour le scrutin législatif du 7 février 2027, la […]",
+    "coverage": 1,
+    "also": []
+  },
+  {
+    "id": "7e88ebf6a35b",
+    "title": "Double scrutin du 7 février 2027 : les premiers enseignements après la publication des listes",
+    "source": "ActuCameroun",
+    "category": "wanda",
+    "sub": "actus",
+    "url": "https://actucameroun.com/2026/12/09/double-scrutin-du-7-fevrier-2027-les-premiers-enseignements-apres-la-publication-des-listes/",
+    "pubDate": "2026-12-09T00:05:10.000Z",
+    "summary": "À moins de deux mois du double scrutin législatif et municipal prévu le 7 février 2027, le Conseil électoral d’Elections Cameroon (Elecam) a rendu publiques, […]",
+    "coverage": 1,
+    "also": []
+  },
+  {
     "id": "52a31e4f789c",
     "title": "Tournoi UNIFFAC U20 : Les Lionnes U20 rugissent d’entrée, le Gabon balayé 7-0 !",
     "source": "ActuCameroun",
@@ -1760,42 +1796,6 @@
     "url": "https://actucameroun.com/2026/12/03/ce-reve-se-realise-lemouvant-message-de-valentine-nguele-apres-son-sacre/",
     "pubDate": "2026-12-03T15:05:20.000Z",
     "summary": "Élue meilleure entraîneure de l’année aux CAF Awards 2026, Valentine Nguele a livré un message empreint d’émotion et de reconnaissance. Absente de la cérémonie, la […]",
-    "coverage": 1,
-    "also": []
-  },
-  {
-    "id": "109242dcc920",
-    "title": "Michaely Bihina, meilleure gardienne africaine : « Ce prix est pour toutes les jeunes filles qui ont un rêve »",
-    "source": "ActuCameroun",
-    "category": "wanda",
-    "sub": "actus",
-    "url": "https://actucameroun.com/2026/12/03/michaely-bihina-meilleure-gardienne-africaine-ce-prix-est-pour-toutes-les-jeunes-filles-qui-ont-un-reve/",
-    "pubDate": "2026-12-03T14:50:37.000Z",
-    "summary": "La consécration est belle et le message, encore plus fort. Élue meilleure gardienne africaine de l’année aux CAF Awards, la Camerounaise Michaely Bihina a tenu […]",
-    "coverage": 1,
-    "also": []
-  },
-  {
-    "id": "a8e2a18671cb",
-    "title": "Alexandre Song croit au renouveau des Lions indomptables : « Le Cameroun est en train de revenir »",
-    "source": "ActuCameroun",
-    "category": "wanda",
-    "sub": "sport",
-    "url": "https://actucameroun.com/2026/12/03/alexandre-song-croit-au-renouveau-des-lions-indomptables-le-cameroun-est-en-train-de-revenir/",
-    "pubDate": "2026-12-03T11:58:52.000Z",
-    "summary": "L’espoir renaît autour de la sélection camerounaise. Présent aux CAF Awards 2026, Alexandre Song s’est montré particulièrement optimiste quant à l’avenir des Lions indomptables. L’ancien […]",
-    "coverage": 1,
-    "also": []
-  },
-  {
-    "id": "dadd2b403ad1",
-    "title": "Christian Kofane buteur, mais Leverkusen tombe au bout du suspense face à Leipzig",
-    "source": "ActuCameroun",
-    "category": "wanda",
-    "sub": "actus",
-    "url": "https://actucameroun.com/2026/12/03/christian-kofane-buteur-mais-leverkusen-tombe-au-bout-du-suspense-face-a-leipzig/",
-    "pubDate": "2026-12-03T11:34:25.000Z",
-    "summary": "Christian Kofane a retrouvé le chemin des filets, mais son but n’aura pas suffi à sauver le Bayer Leverkusen. Au terme d’un match complètement fou, […]",
     "coverage": 1,
     "also": []
   }
