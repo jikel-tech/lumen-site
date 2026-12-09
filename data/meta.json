@@ -3,39 +3,37 @@
     "https://techcrunch.com/feed/": {
       "source": "TechCrunch",
       "ok": true,
-      "lastSuccess": "2026-12-09T06:00:48.645Z",
+      "lastSuccess": "2026-12-09T21:28:07.306Z",
       "lastCount": 15,
       "consecutiveFailures": 0
     },
     "https://www.numerama.com/feed/": {
       "source": "Numerama",
       "ok": true,
-      "lastSuccess": "2026-12-09T06:00:48.645Z",
+      "lastSuccess": "2026-12-09T21:28:07.306Z",
       "lastCount": 15,
       "consecutiveFailures": 0
     },
     "https://www.frandroid.com/feed": {
       "source": "Frandroid",
       "ok": true,
-      "lastSuccess": "2026-12-09T06:00:48.645Z",
+      "lastSuccess": "2026-12-09T21:28:07.306Z",
       "lastCount": 15,
       "consecutiveFailures": 0
     },
     "https://www.clubic.com/feed/news.rss": {
       "source": "Clubic",
       "ok": true,
-      "lastSuccess": "2026-12-09T06:00:48.645Z",
+      "lastSuccess": "2026-12-09T21:28:07.306Z",
       "lastCount": 15,
       "consecutiveFailures": 0
     },
     "https://techcabal.com/feed/": {
       "source": "TechCabal",
-      "ok": false,
-      "lastSuccess": "2026-12-08T21:29:02.814Z",
+      "ok": true,
+      "lastSuccess": "2026-12-09T21:28:07.306Z",
       "lastCount": 10,
-      "consecutiveFailures": 1,
-      "lastError": "The operation was aborted due to timeout",
-      "lastErrorAt": "2026-12-09T06:00:48.645Z"
+      "consecutiveFailures": 0
     },
     "https://www.wearetech.africa/feed": {
       "source": "We Are Tech Africa",
@@ -54,20 +52,20 @@
     "https://www.agenceecofin.com/rss": {
       "source": "Agence Ecofin",
       "ok": true,
-      "lastSuccess": "2026-12-09T06:00:48.645Z",
+      "lastSuccess": "2026-12-09T21:28:07.306Z",
       "lastCount": 0,
       "consecutiveFailures": 0
     },
     "https://wearetech.africa/component/obrss/fluxrss": {
       "source": "We Are Tech Africa",
       "ok": true,
-      "lastSuccess": "2026-12-09T06:00:48.645Z",
+      "lastSuccess": "2026-12-09T21:28:07.306Z",
       "lastCount": 15,
       "consecutiveFailures": 0
     }
   },
-  "feedsOk": 6,
+  "feedsOk": 7,
   "feedsTotal": 7,
-  "updatedAt": "2026-12-09T06:00:48.645Z",
+  "updatedAt": "2026-12-09T21:28:07.306Z",
   "articles": 80
 }
