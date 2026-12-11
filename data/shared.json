@@ -1,5 +1,6 @@
 {
   "ids": [
+    "c9dc045700ff",
     "1eb0fd16f6a8",
     "38678cc994de",
     "5df8dd030d7b",
@@ -62,8 +63,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "logiciels",
+  "lastCategory": "wanda",
   "log": [
+    {
+      "at": "2026-12-11T00:55:04.778Z",
+      "id": "c9dc045700ff",
+      "title": "Georges Bassalang Bolemen est le nouveau directeur de Tradex",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-09T22:58:05.281Z",
       "id": "1eb0fd16f6a8",
@@ -500,15 +510,6 @@
       "at": "2026-10-28T22:02:30.918Z",
       "id": "ca05a2c72f8d",
       "title": "Apple lance un Mac à plus de 16 000 euros",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-28T14:43:29.440Z",
-      "id": "2fc56a1692fa",
-      "title": "OpenAI prévoit d'acheter des puces TPU de Google, un affront à NVIDIA ?",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
