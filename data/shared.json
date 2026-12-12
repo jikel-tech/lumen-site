@@ -1,5 +1,6 @@
 {
   "ids": [
+    "c2e965cd3fbb",
     "c9dc045700ff",
     "1eb0fd16f6a8",
     "38678cc994de",
@@ -63,8 +64,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "wanda",
+  "lastCategory": "afrique",
   "log": [
+    {
+      "at": "2026-12-12T01:00:31.497Z",
+      "id": "c2e965cd3fbb",
+      "title": "Top NMG executives bow out as over 90 staff take voluntary retirement offer",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-11T00:55:04.778Z",
       "id": "c9dc045700ff",
@@ -501,15 +511,6 @@
       "at": "2026-10-29T14:50:08.408Z",
       "id": "d2712e7e1681",
       "title": "\"Un véritable génie\" : Poutine encense Elon Musk, et c’est tout sauf anodin",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-28T22:02:30.918Z",
-      "id": "ca05a2c72f8d",
-      "title": "Apple lance un Mac à plus de 16 000 euros",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
