@@ -1,5 +1,6 @@
 {
   "ids": [
+    "e0a2cc35b7f2",
     "4ea4df9869bf",
     "c2e965cd3fbb",
     "c9dc045700ff",
@@ -65,8 +66,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "smartphones",
+  "lastCategory": "logiciels",
   "log": [
+    {
+      "at": "2026-12-13T23:21:39.149Z",
+      "id": "e0a2cc35b7f2",
+      "title": "Les Géminides ont leur pic cette nuit et la Lune se couche dès 21 heures",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-12T23:32:29.144Z",
       "id": "4ea4df9869bf",
@@ -503,15 +513,6 @@
       "at": "2026-10-30T14:43:05.359Z",
       "id": "e52e71f525cf",
       "title": "Le Tunisien Yahya Hmida crée une IA pour libérer les entreprises du travail répétitif",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-29T22:14:09.559Z",
-      "id": "0bd1d573ceee",
-      "title": "Google autorise l’installation d’apps Android en un seul clic depuis Chrome",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
