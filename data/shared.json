@@ -1,5 +1,6 @@
 {
   "ids": [
+    "bad145d60db3",
     "5c54926d42b3",
     "375bba7ee0e5",
     "e0a2cc35b7f2",
@@ -68,8 +69,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "culture",
+  "lastCategory": "smartphones",
   "log": [
+    {
+      "at": "2026-12-16T18:33:08.062Z",
+      "id": "bad145d60db3",
+      "title": "Seulement 2 étoiles au crash-test pour la Renault Twingo électrique : est-elle vraiment dangereuse ?",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-16T03:21:36.636Z",
       "id": "5c54926d42b3",
@@ -506,15 +516,6 @@
       "at": "2026-10-31T20:49:21.111Z",
       "id": "0191020af1d4",
       "title": "Mini LED, 144 Hz, 75″ : ce TV 4K XXL signé Samsung profite du Black Friday pour perdre 200 €",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-31T14:07:07.671Z",
-      "id": "9cd0974a7de6",
-      "title": "Google envoie un prompt à ses puces d’IA dans l’espace (elles ont répondu)",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
