@@ -1,5 +1,6 @@
 {
   "ids": [
+    "5c54926d42b3",
     "375bba7ee0e5",
     "e0a2cc35b7f2",
     "4ea4df9869bf",
@@ -67,8 +68,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "ia",
+  "lastCategory": "culture",
   "log": [
+    {
+      "at": "2026-12-16T03:21:36.636Z",
+      "id": "5c54926d42b3",
+      "title": "On a vu Avengers Doomsday : le meilleur Marvel depuis Endgame est quand même un désastre (critique sans spoilers)",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-15T04:17:30.276Z",
       "id": "375bba7ee0e5",
@@ -505,15 +515,6 @@
       "at": "2026-10-31T14:07:07.671Z",
       "id": "9cd0974a7de6",
       "title": "Google envoie un prompt à ses puces d’IA dans l’espace (elles ont répondu)",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-30T21:49:23.326Z",
-      "id": "102cad4ffe0e",
-      "title": "Inoxtag dévoile The Blood Island pour Halloween, 48 heures de survie et d’horreur, avec une vidéo de 2 heures !",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
