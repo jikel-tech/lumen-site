@@ -1,5 +1,6 @@
 {
   "ids": [
+    "047ca2b7b205",
     "be255dab6566",
     "39fdab3e4594",
     "64cd462428c2",
@@ -53,8 +54,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "ia",
+  "lastCategory": "logiciels",
   "log": [
+    {
+      "at": "2026-12-17T21:38:56.562Z",
+      "id": "047ca2b7b205",
+      "title": "Hackintosh, la résurrection : comment macOS 27 a fini par faire son retour sur des PC",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-11-18T00:16:50.585Z",
       "id": "be255dab6566",
@@ -491,15 +501,6 @@
       "at": "2026-10-24T12:22:19.718Z",
       "id": "e51d73487cb5",
       "title": "Tempête Austen : plus de 400 antennes mobiles en panne dans l’Ouest, comment vérifier la vôtre et ce que vous pouvez réclamer",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-23T20:50:14.066Z",
-      "id": "6cb61be1659d",
-      "title": "SpaceX prépare la retraite de Falcon 9, un problème pour l'armée américaine",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
