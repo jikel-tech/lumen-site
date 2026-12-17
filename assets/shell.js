@@ -217,11 +217,13 @@
         <button type="button" class="hcard learn" data-act="to-learn"><span class="ic">🎓</span><b>Apprendre</b><small>Cours, jeux et badges.</small></button>
         <button type="button" class="hcard" data-act="to-news"><span class="ic">📰</span><b>Actualités</b><small>Tech et Cameroun, en bref.</small></button>
       </div>
+      <div id="homeMore"></div>
       <h2 class="sect-title">Ton parcours</h2>
       <div id="homeParcours">${parcoursHtml()}</div>
       <h2 class="sect-title">À la une <button type="button" data-act="to-news">Toutes les actus →</button></h2>
       <div id="homeExtract">${extractHtml()}</div>`;
     I18N.apply($('#view-home'));
+    if (window.JTX) window.JTX.home();
   }
 
   $('#view-home').addEventListener('click', (e) => {

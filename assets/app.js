@@ -648,6 +648,7 @@
     get wanda() { return WANDA; },
     baseUrl,
     timeAgo, catLabel, catKey, score, track, validCat,
+    get cats() { return CATS; },
     // Lance une recherche globale dans la vue Actualités.
     search(q) {
       const text = String(q || '').trim();
