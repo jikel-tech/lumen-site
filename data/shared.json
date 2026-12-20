@@ -1,5 +1,6 @@
 {
   "ids": [
+    "9a9a2be8a85b",
     "a947cfb9dd5f",
     "3591e4b52252",
     "6b7080175fa8",
@@ -58,8 +59,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "logiciels",
+  "lastCategory": "smartphones",
   "log": [
+    {
+      "at": "2026-12-20T13:57:29.013Z",
+      "id": "9a9a2be8a85b",
+      "title": "Son successeur 100U7S Pro est arrivé, le Hisense 100U7Q de 100 pouces passe sous les 2 000 €",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-19T20:44:42.205Z",
       "id": "a947cfb9dd5f",
@@ -496,15 +506,6 @@
       "at": "2026-10-26T22:08:02.284Z",
       "id": "ecc95cef60a3",
       "title": "Uh oh, it sounds like the iPhone Duo keeps cracking and users aren’t happy about it",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-26T14:42:53.146Z",
-      "id": "2dc6fbaa04aa",
-      "title": "Le budget du film Elden Ring serait immense, et c’est une excellente nouvelle",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
