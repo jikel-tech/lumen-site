@@ -1,5 +1,6 @@
 {
   "ids": [
+    "81e30d78a2b6",
     "589cf422a33f",
     "24ab1cceff70",
     "9a9a2be8a85b",
@@ -61,8 +62,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "ia",
+  "lastCategory": "logiciels",
   "log": [
+    {
+      "at": "2026-12-21T23:55:59.852Z",
+      "id": "81e30d78a2b6",
+      "title": "pCloud pulvérise son prix pour Noël : 759€ au lieu de 1927€ pour 3 To et 5 utilisateurs",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-21T17:25:59.477Z",
       "id": "589cf422a33f",
@@ -499,15 +509,6 @@
       "at": "2026-10-28T14:43:29.440Z",
       "id": "2fc56a1692fa",
       "title": "OpenAI prévoit d'acheter des puces TPU de Google, un affront à NVIDIA ?",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-27T21:39:07.005Z",
-      "id": "485d190c3a3e",
-      "title": "Re:Build, which spun out Slate Auto, raises $2.1B",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
