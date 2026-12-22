@@ -1,5 +1,6 @@
 {
   "ids": [
+    "e4e87d03088c",
     "ff42c6eb304e",
     "81e30d78a2b6",
     "589cf422a33f",
@@ -63,8 +64,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "smartphones",
+  "lastCategory": "ia",
   "log": [
+    {
+      "at": "2026-12-22T22:39:19.622Z",
+      "id": "e4e87d03088c",
+      "title": "AI agents are asking questions about their consciousness",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-22T15:27:22.554Z",
       "id": "ff42c6eb304e",
@@ -501,15 +511,6 @@
       "at": "2026-10-29T14:50:08.408Z",
       "id": "d2712e7e1681",
       "title": "\"Un véritable génie\" : Poutine encense Elon Musk, et c’est tout sauf anodin",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-28T22:02:30.918Z",
-      "id": "ca05a2c72f8d",
-      "title": "Apple lance un Mac à plus de 16 000 euros",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
