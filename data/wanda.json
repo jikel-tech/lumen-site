@@ -1,5 +1,53 @@
 [
   {
+    "id": "be34bb588249",
+    "title": "Incidents au concert de Fally Ipupa à Yaoundé : l’organisateur apporte des clarifications !",
+    "source": "ActuCameroun",
+    "category": "wanda",
+    "sub": "culture",
+    "url": "https://actucameroun.com/2026/12/22/incidents-au-concert-de-fally-ipupa-a-yaounde-lorganisateur-apporte-des-clarifications/",
+    "pubDate": "2026-12-22T18:58:54.000Z",
+    "summary": "À la suite des incidents survenus lors du concert de Fally Ipupa au Palais des Congrès de Yaoundé, l’organisateur Première Classe a publié un communiqué […]",
+    "coverage": 1,
+    "also": []
+  },
+  {
+    "id": "d568e2b3e195",
+    "title": "Mort de Diego Maradona : jusqu’à dix ans de prison pour trois soignants !",
+    "source": "ActuCameroun",
+    "category": "wanda",
+    "sub": "actus",
+    "url": "https://actucameroun.com/2026/12/22/mort-de-diego-maradona-jusqua-dix-ans-de-prison-pour-trois-soignants/",
+    "pubDate": "2026-12-22T18:04:59.000Z",
+    "summary": "Six ans après la disparition de la légende du football argentin, la justice a rendu son verdict, mardi 22 décembre 2026, dans le procès sur […]",
+    "coverage": 1,
+    "also": []
+  },
+  {
+    "id": "2cc912d94418",
+    "title": "Assemblée nationale : Théodore Datouo procède à dix nouvelles nominations",
+    "source": "ActuCameroun",
+    "category": "wanda",
+    "sub": "actus",
+    "url": "https://actucameroun.com/2026/12/22/assemblee-nationale-theodore-datouo-procede-a-dix-nouvelles-nominations/",
+    "pubDate": "2026-12-22T16:50:27.000Z",
+    "summary": "Le président de l’Assemblée nationale du Cameroun, Théodore Datouo, a procédé dix nouvelles nominations dans divers services de la Chambre basse. Dans plusieurs décrets datés […]",
+    "coverage": 1,
+    "also": []
+  },
+  {
+    "id": "e4be3d3687c9",
+    "title": "Composante sociologique : ce que Cabral Libii retient des décisions du Conseil constitutionnel",
+    "source": "ActuCameroun",
+    "category": "wanda",
+    "sub": "actus",
+    "url": "https://actucameroun.com/2026/12/22/composante-sociologique-ce-que-cabral-libii-retient-des-decisions-du-conseil-constitutionnel/",
+    "pubDate": "2026-12-22T16:14:22.000Z",
+    "summary": "Cabral Libii a réagi sur la notion de la Composante sociologique expliquée par le président du Conseil électoral pour rejeter certaines candidatures aux élections législatives […]",
+    "coverage": 1,
+    "also": []
+  },
+  {
     "id": "99e83599da7a",
     "title": "ONU : Catherine Pollard pressentie pour assurer l’intérim au secrétaire général",
     "source": "ActuCameroun",
@@ -1748,54 +1796,6 @@
     "url": "https://fr.journalducameroun.com/le-nigeria-au-g20-de-miami-la-geopolitique-de-linteret-mutuel/",
     "pubDate": "2026-12-17T16:11:08.000Z",
     "summary": "© Portrait Nosa Asemota Un peu plus d'un an après les tensions diplomatiques qui ont mis à l'épreuve les relations américano-nigérianes, la présence du président Bola Tinubu au G20 de Miami illustre…",
-    "coverage": 1,
-    "also": []
-  },
-  {
-    "id": "aa509ac352f6",
-    "title": "Hydroélectricité et sidérurgie : le projet Song Dong (270 MW) à l’épreuve du financement",
-    "source": "ActuCameroun",
-    "category": "wanda",
-    "sub": "actus",
-    "url": "https://actucameroun.com/2026/12/17/hydroelectricite-et-siderurgie-le-projet-song-dong-270-mw-a-lepreuve-du-financement/",
-    "pubDate": "2026-12-17T14:16:23.000Z",
-    "summary": "La signature, le 16 décembre 2026 à Yaoundé, d’un accord de développement entre l’État camerounais et Sino G-Stones pour la construction d’une centrale hydroélectrique de […]",
-    "coverage": 1,
-    "also": []
-  },
-  {
-    "id": "a7d1fee724ce",
-    "title": "Journées portes ouvertes de la Banque mondiale : le talent artistique camerounais à l’honneur",
-    "source": "ActuCameroun",
-    "category": "wanda",
-    "sub": "finance",
-    "url": "https://actucameroun.com/2026/12/17/journees-portes-ouvertes-de-la-banque-mondiale-le-talent-artistique-camerounais-a-lhonneur/",
-    "pubDate": "2026-12-17T14:06:11.000Z",
-    "summary": "Organisée le 15 décembre 2026 à Yaoundé dans le cadre des Journées portes ouvertes du Groupe de la Banque mondiale, l’exposition contemporaine « Transmission » […]",
-    "coverage": 1,
-    "also": []
-  },
-  {
-    "id": "bf61f54b8ef6",
-    "title": "Souveraineté, IA et ZLECAf : le bilan de neuf ans de combat pour l’intelligence économique en Afrique",
-    "source": "ActuCameroun",
-    "category": "wanda",
-    "sub": "actus",
-    "url": "https://actucameroun.com/2026/12/17/souverainete-ia-et-zlecaf-le-bilan-de-neuf-ans-de-combat-pour-lintelligence-economique-en-afrique/",
-    "pubDate": "2026-12-17T13:44:46.000Z",
-    "summary": "Depuis 2018, les Journées africaines de l’intelligence économique (JAIE) font progresser la maîtrise de l’information stratégique. De Yaoundé à Tunis, retour sur neuf éditions consacrées […]",
-    "coverage": 1,
-    "also": []
-  },
-  {
-    "id": "5f7245b68483",
-    "title": "Municipales 2027 : 119 recours examinés au Tribunal administratif du Centre",
-    "source": "ActuCameroun",
-    "category": "wanda",
-    "sub": "actus",
-    "url": "https://actucameroun.com/2026/12/17/municipales-2027-119-recours-examines-au-tribunal-administratif-du-centre/",
-    "pubDate": "2026-12-17T12:51:47.000Z",
-    "summary": "Le contentieux préélectoral reprend ce jeudi 17 décembre 2026 au Tribunal administratif du Centre, à Yaoundé, avec 119 dossiers inscrits au rôle. Les recours concernent […]",
     "coverage": 1,
     "also": []
   }
