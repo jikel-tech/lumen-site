@@ -1,5 +1,6 @@
 {
   "ids": [
+    "ff42c6eb304e",
     "81e30d78a2b6",
     "589cf422a33f",
     "24ab1cceff70",
@@ -62,8 +63,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "logiciels",
+  "lastCategory": "smartphones",
   "log": [
+    {
+      "at": "2026-12-22T15:27:22.554Z",
+      "id": "ff42c6eb304e",
+      "title": "Amazon brade à -30 % la Kindle Scribe Colorsoft, sa liseuse XXL couleur livrée à temps pour Noël",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-21T23:55:59.852Z",
       "id": "81e30d78a2b6",
@@ -500,15 +510,6 @@
       "at": "2026-10-28T22:02:30.918Z",
       "id": "ca05a2c72f8d",
       "title": "Apple lance un Mac à plus de 16 000 euros",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-28T14:43:29.440Z",
-      "id": "2fc56a1692fa",
-      "title": "OpenAI prévoit d'acheter des puces TPU de Google, un affront à NVIDIA ?",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
