@@ -1,5 +1,6 @@
 {
   "ids": [
+    "d18c6fcf6d65",
     "5f6eaa93cc0a",
     "e4e87d03088c",
     "ff42c6eb304e",
@@ -65,8 +66,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "smartphones",
+  "lastCategory": "culture",
   "log": [
+    {
+      "at": "2026-12-23T22:26:58.932Z",
+      "id": "d18c6fcf6d65",
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-23T15:23:29.140Z",
       "id": "5f6eaa93cc0a",
@@ -503,15 +513,6 @@
       "at": "2026-10-30T14:43:05.359Z",
       "id": "e52e71f525cf",
       "title": "Le Tunisien Yahya Hmida crée une IA pour libérer les entreprises du travail répétitif",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-29T22:14:09.559Z",
-      "id": "0bd1d573ceee",
-      "title": "Google autorise l’installation d’apps Android en un seul clic depuis Chrome",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
