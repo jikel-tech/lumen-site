@@ -1,5 +1,6 @@
 {
   "ids": [
+    "5f6eaa93cc0a",
     "e4e87d03088c",
     "ff42c6eb304e",
     "81e30d78a2b6",
@@ -64,8 +65,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "ia",
+  "lastCategory": "smartphones",
   "log": [
+    {
+      "at": "2026-12-23T15:23:29.140Z",
+      "id": "5f6eaa93cc0a",
+      "title": "Amazon brade l’iPhone 18 Pro Max juste avant la fin de l’année",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-22T22:39:19.622Z",
       "id": "e4e87d03088c",
@@ -502,15 +512,6 @@
       "at": "2026-10-29T22:14:09.559Z",
       "id": "0bd1d573ceee",
       "title": "Google autorise l’installation d’apps Android en un seul clic depuis Chrome",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-29T14:50:08.408Z",
-      "id": "d2712e7e1681",
-      "title": "\"Un véritable génie\" : Poutine encense Elon Musk, et c’est tout sauf anodin",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
