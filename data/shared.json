@@ -1,5 +1,6 @@
 {
   "ids": [
+    "17c40d33f2e7",
     "d18c6fcf6d65",
     "5f6eaa93cc0a",
     "e4e87d03088c",
@@ -66,8 +67,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "culture",
+  "lastCategory": "smartphones",
   "log": [
+    {
+      "at": "2026-12-24T15:17:05.233Z",
+      "id": "17c40d33f2e7",
+      "title": "Amazon casse le prix du Samsung Galaxy Book 4 Edge, un laptop performant sous Snapdragon X Plus",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-23T22:26:58.932Z",
       "id": "d18c6fcf6d65",
@@ -504,15 +514,6 @@
       "at": "2026-10-30T21:49:23.326Z",
       "id": "102cad4ffe0e",
       "title": "Inoxtag dévoile The Blood Island pour Halloween, 48 heures de survie et d’horreur, avec une vidéo de 2 heures !",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-30T14:43:05.359Z",
-      "id": "e52e71f525cf",
-      "title": "Le Tunisien Yahya Hmida crée une IA pour libérer les entreprises du travail répétitif",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
