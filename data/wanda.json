@@ -1,5 +1,53 @@
 [
   {
+    "id": "cc6d4862ba5c",
+    "title": "Fête de Noël : Issa Tchiroma Bakary s’adresse à la communauté chrétienne du Cameroun",
+    "source": "ActuCameroun",
+    "category": "wanda",
+    "sub": "actus",
+    "url": "https://actucameroun.com/2026/12/24/fete-de-noel-issa-tchiroma-bakary-sadresse-a-la-communaute-chretienne-du-cameroun/",
+    "pubDate": "2026-12-24T17:43:53.000Z",
+    "summary": "En exil à Banjul en Gambie, Issa Tchiroma Bakary a adressé un message à la communauté chrétienne du Cameroun à la veille de la fête […]",
+    "coverage": 1,
+    "also": []
+  },
+  {
+    "id": "747b5e44eb73",
+    "title": "Collision au Port de Douala : l’épave du MV Black Rhino bientôt retirée du chenal d’accès",
+    "source": "ActuCameroun",
+    "category": "wanda",
+    "sub": "actus",
+    "url": "https://actucameroun.com/2026/12/24/collision-au-port-de-douala-lepave-du-mv-black-rhino-bientot-retiree-du-chenal-dacces/",
+    "pubDate": "2026-12-24T17:37:07.000Z",
+    "summary": "Le ministre des Transports, Jean Ernest Masséna Ngallè Bibéhè, s’est déclaré satisfait de l’avancement des opérations d’enlèvement de l’épave du porte-conteneurs MV Black Rhino. En […]",
+    "coverage": 1,
+    "also": []
+  },
+  {
+    "id": "87f1ab530c4b",
+    "title": "Législatives 2027 : le MRC à la conquête de 71 sièges après le verdict du Conseil constitutionnel",
+    "source": "ActuCameroun",
+    "category": "wanda",
+    "sub": "actus",
+    "url": "https://actucameroun.com/2026/12/24/legislatives-2027-le-mrc-a-la-conquete-de-71-sieges-apres-le-verdict-du-conseil-constitutionnel/",
+    "pubDate": "2026-12-24T17:20:33.000Z",
+    "summary": "Le Mouvement pour la Renaissance du Cameroun (MRC) est en lice pour 71 sièges à l’Assemblée nationale pour les législatives du 7 février 2027 selon […]",
+    "coverage": 1,
+    "also": []
+  },
+  {
+    "id": "e0dc9e1a8283",
+    "title": "Armée camerounaise : le chef de bataillon Koagne Sidze Edmond prend le commandement du CEAF",
+    "source": "ActuCameroun",
+    "category": "wanda",
+    "sub": "actus",
+    "url": "https://actucameroun.com/2026/12/24/armee-camerounaise-le-chef-de-bataillon-koagne-sidze-edmond-prend-le-commandement-du-ceaf/",
+    "pubDate": "2026-12-24T16:42:16.000Z",
+    "summary": "Le chef de bataillon Koagne Sidze Edmond a officiellement pris les commandes du Centre d’Entraînement et d’Aguerrissement en zone Forestière (CEAF). La cérémonie d’installation s’est […]",
+    "coverage": 1,
+    "also": []
+  },
+  {
     "id": "dcca3582278d",
     "title": "Nécrologie : Luther André Meka salue la mémoire du Pr Robert Kpwang Kpwang",
     "source": "ActuCameroun",
@@ -96,6 +144,18 @@
     "also": []
   },
   {
+    "id": "686f08401624",
+    "title": "Corée du Sud : « Divorce du siècle », le patron du géant technologique SK condamné à verser 434 milliards de F.CFA à son ex-épouse",
+    "source": "Digital Business Africa",
+    "category": "wanda",
+    "sub": "tech",
+    "url": "https://www.digitalbusiness.africa/coree-du-sud-divorce-du-siecle-le-patron-du-geant-technologique-sk-condamne-a-verser-434-milliards-de-f-cfa-a-son-ex-epouse/",
+    "pubDate": "2026-12-24T12:40:35.000Z",
+    "summary": "[DIGITAL Business Africa] – Chey Tae-won, président de SK Group, l’un des principaux conglomérats industriels et technologiques de Corée du Sud, devra verser 944 milliards de wons, soit 661,7…",
+    "coverage": 1,
+    "also": []
+  },
+  {
     "id": "b0dec1c85aa3",
     "title": "Présidentielle au Nigeria : la candidature d’Atiku Abubakar invalidée en appel",
     "source": "ActuCameroun",
@@ -104,6 +164,18 @@
     "url": "https://actucameroun.com/2026/12/24/presidentielle-au-nigeria-la-candidature-datiku-abubakar-invalidee-en-appel/",
     "pubDate": "2026-12-24T12:31:41.000Z",
     "summary": "La Cour d’appel d’Abuja a confirmé l’invalidation de la direction du Congrès démocratique africain (ADC) et des décisions prises sous son autorité, remettant ainsi en […]",
+    "coverage": 1,
+    "also": []
+  },
+  {
+    "id": "83bff9f2c2ae",
+    "title": "Cameroun : l’ART accentue la pression sur Camtel et Nexttel pour le recouvrement de leurs dettes",
+    "source": "Digital Business Africa",
+    "category": "wanda",
+    "sub": "tech",
+    "url": "https://www.digitalbusiness.africa/cameroun-lart-accentue-la-pression-sur-camtel-et-nexttel-pour-le-recouvrement-de-leurs-dettes/",
+    "pubDate": "2026-12-24T12:31:28.000Z",
+    "summary": "[DIGITAL Business Africa] – L’Agence de régulation des télécommunications (ART) du Cameroun entend intensifier le recouvrement des créances accumulées auprès de certains opérateurs du secteur,…",
     "coverage": 1,
     "also": []
   },
@@ -1724,78 +1796,6 @@
     "url": "https://actucameroun.com/2026/12/20/ballon-dor-camerounais-2026-samuel-etoo-seduit-par-une-soiree-reussie/",
     "pubDate": "2026-12-20T07:32:47.000Z",
     "summary": "La cérémonie du Ballon d’Or camerounais 2026, organisée samedi soir à Yaoundé, a été marquée par une ambiance festive et des moments de satisfaction. Présent […]",
-    "coverage": 1,
-    "also": []
-  },
-  {
-    "id": "c75ea5e2b352",
-    "title": "Ballon d’Or camerounais 2026 : Patrick Fergani Edzimbii et Yvana Makana Yakana sur le toit du Cameroun",
-    "source": "ActuCameroun",
-    "category": "wanda",
-    "sub": "actus",
-    "url": "https://actucameroun.com/2026/12/20/ballon-dor-camerounais-2026-patrick-fergani-edzimbii-et-yvana-makana-yakana-sur-le-toit-du-cameroun/",
-    "pubDate": "2026-12-20T07:23:05.000Z",
-    "summary": "Le football camerounais a célébré ses nouvelles figures de proue. Patrick Fergani Edzimbii et Yvana Makana Yakana ont été sacrés Ballons d’Or camerounais 2026, samedi […]",
-    "coverage": 1,
-    "also": []
-  },
-  {
-    "id": "a7fc31856dad",
-    "title": "Contentieux pré-électoral des législatives : reprise des audiences lundi après l’examen de 39 requêtes",
-    "source": "ActuCameroun",
-    "category": "wanda",
-    "sub": "educ",
-    "url": "https://actucameroun.com/2026/12/20/contentieux-pre-electoral-des-legislatives-reprise-des-audiences-lundi-apres-lexamen-de-39-requetes/",
-    "pubDate": "2026-12-20T06:59:46.000Z",
-    "summary": "À l’issue d’une première journée d’audiences particulièrement dense au Palais des Congrès de Yaoundé, le président du Conseil constitutionnel, Rémy Nama, a suspendu les débats […]",
-    "coverage": 1,
-    "also": []
-  },
-  {
-    "id": "ccd5b979ff46",
-    "title": "Rejet de la liste du MRC dans le Mfoundi : le critère d’autochtonie menace-t-il l’unité nationale ?",
-    "source": "ActuCameroun",
-    "category": "wanda",
-    "sub": "actus",
-    "url": "https://actucameroun.com/2026/12/20/rejet-de-la-liste-du-mrc-dans-le-mfoundi-le-critere-dautochtonie-menace-t-il-lunite-nationale/",
-    "pubDate": "2026-12-20T06:51:34.000Z",
-    "summary": "À la suite de l’invalidation de la liste du MRC dans le Mfoundi pour non-respect de la « composante sociologique », le Conseil constitutionnel a […]",
-    "coverage": 1,
-    "also": []
-  },
-  {
-    "id": "7619a8f96f6c",
-    "title": "Elections 2027 au Cameroun : composante sociologique ou repli identitaire ?",
-    "source": "ActuCameroun",
-    "category": "wanda",
-    "sub": "actus",
-    "url": "https://actucameroun.com/2026/12/20/elections-2027-au-cameroun-composante-sociologique-ou-repli-identitaire/",
-    "pubDate": "2026-12-20T06:34:43.000Z",
-    "summary": "À l’approche des élections législatives et municipales du 7 février 2027, la scène politique camerounaise est traversée par une vive controverse juridique et sociale : […]",
-    "coverage": 1,
-    "also": []
-  },
-  {
-    "id": "046173ead32c",
-    "title": "Un tournant historique : quatre investisseurs camerounais prennent les rênes de la Sosucam",
-    "source": "ActuCameroun",
-    "category": "wanda",
-    "sub": "actus",
-    "url": "https://actucameroun.com/2026/12/20/un-tournant-historique-quatre-investisseurs-camerounais-prennent-les-renes-de-la-sosucam/",
-    "pubDate": "2026-12-20T06:24:06.000Z",
-    "summary": "Après quatre mois d’âpres négociations et d’examen institutionnel, le premier producteur de sucre du Cameroun bascule officiellement sous le contrôle de quatre investisseurs nationaux. Actée […]",
-    "coverage": 1,
-    "also": []
-  },
-  {
-    "id": "96c38abf6073",
-    "title": "Patrimoine : voici l’architecture traditionnelle des 7 groupements du Mfoundi",
-    "source": "ActuCameroun",
-    "category": "wanda",
-    "sub": "culture",
-    "url": "https://actucameroun.com/2026/12/20/patrimoine-voici-larchitecture-traditionnelle-des-7-groupements-du-mfoundi/",
-    "pubDate": "2026-12-20T06:11:38.000Z",
-    "summary": "Si le département du Mfoundi se confond aujourd’hui avec la Communauté urbaine de Yaoundé et ses sept arrondissements modernes, il repose sur une organisation coutumière […]",
     "coverage": 1,
     "also": []
   }
