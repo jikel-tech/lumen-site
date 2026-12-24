@@ -1,5 +1,6 @@
 {
   "ids": [
+    "5c875d9a1fd8",
     "17c40d33f2e7",
     "d18c6fcf6d65",
     "5f6eaa93cc0a",
@@ -67,8 +68,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "smartphones",
+  "lastCategory": "ia",
   "log": [
+    {
+      "at": "2026-12-24T22:22:21.085Z",
+      "id": "5c875d9a1fd8",
+      "title": "J’ai testé le Philips 65OLED811 : un bel OLED Ambilight aux couleurs très fidèles que Titan OS freine",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-24T15:17:05.233Z",
       "id": "17c40d33f2e7",
@@ -505,15 +515,6 @@
       "at": "2026-10-31T14:07:07.671Z",
       "id": "9cd0974a7de6",
       "title": "Google envoie un prompt à ses puces d’IA dans l’espace (elles ont répondu)",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-30T21:49:23.326Z",
-      "id": "102cad4ffe0e",
-      "title": "Inoxtag dévoile The Blood Island pour Halloween, 48 heures de survie et d’horreur, avec une vidéo de 2 heures !",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
