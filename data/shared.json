@@ -1,5 +1,6 @@
 {
   "ids": [
+    "94ed5b3477c6",
     "c465d5730153",
     "5c875d9a1fd8",
     "17c40d33f2e7",
@@ -69,8 +70,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "culture",
+  "lastCategory": "smartphones",
   "log": [
+    {
+      "at": "2026-12-25T22:20:16.491Z",
+      "id": "94ed5b3477c6",
+      "title": "NordPass : -60 % sur le gestionnaire de mots de passe avec notre offre exclusive",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-25T15:22:16.239Z",
       "id": "c465d5730153",
@@ -507,15 +517,6 @@
       "at": "2026-11-01T14:38:06.282Z",
       "id": "765ccb3efabb",
       "title": "Elon Musk promet de rendre la vue aux aveugles et de faire remarcher les paralysés grâce à Neuralink",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-31T20:49:21.111Z",
-      "id": "0191020af1d4",
-      "title": "Mini LED, 144 Hz, 75″ : ce TV 4K XXL signé Samsung profite du Black Friday pour perdre 200 €",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
