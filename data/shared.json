@@ -1,5 +1,6 @@
 {
   "ids": [
+    "c465d5730153",
     "5c875d9a1fd8",
     "17c40d33f2e7",
     "d18c6fcf6d65",
@@ -68,8 +69,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "ia",
+  "lastCategory": "culture",
   "log": [
+    {
+      "at": "2026-12-25T15:22:16.239Z",
+      "id": "c465d5730153",
+      "title": "Xbox Game Pass en 2026 : Essential, Premium ou Ultimate ? Tout ce qu’il faut savoir",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-24T22:22:21.085Z",
       "id": "5c875d9a1fd8",
@@ -506,15 +516,6 @@
       "at": "2026-10-31T20:49:21.111Z",
       "id": "0191020af1d4",
       "title": "Mini LED, 144 Hz, 75″ : ce TV 4K XXL signé Samsung profite du Black Friday pour perdre 200 €",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-31T14:07:07.671Z",
-      "id": "9cd0974a7de6",
-      "title": "Google envoie un prompt à ses puces d’IA dans l’espace (elles ont répondu)",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
