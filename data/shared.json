@@ -1,5 +1,6 @@
 {
   "ids": [
+    "a697a6da2979",
     "94ed5b3477c6",
     "c465d5730153",
     "5c875d9a1fd8",
@@ -70,8 +71,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "smartphones",
+  "lastCategory": "culture",
   "log": [
+    {
+      "at": "2026-12-26T14:35:59.694Z",
+      "id": "a697a6da2979",
+      "title": "Sur Netflix, deux personnages ont disparu du film de David Fincher avec Brad Pitt après des soupçons d'images générées par IA",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-25T22:20:16.491Z",
       "id": "94ed5b3477c6",
@@ -508,15 +518,6 @@
       "at": "2026-11-01T21:31:13.107Z",
       "id": "9872f59c8039",
       "title": "Quel smartphone Samsung Galaxy choisir en 2026 ? Nos recommandations par budget",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-01T14:38:06.282Z",
-      "id": "765ccb3efabb",
-      "title": "Elon Musk promet de rendre la vue aux aveugles et de faire remarcher les paralysés grâce à Neuralink",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
