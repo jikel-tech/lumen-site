@@ -1,5 +1,6 @@
 {
   "ids": [
+    "b0d98cd85337",
     "a697a6da2979",
     "94ed5b3477c6",
     "c465d5730153",
@@ -71,8 +72,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "culture",
+  "lastCategory": "logiciels",
   "log": [
+    {
+      "at": "2026-12-26T21:14:57.351Z",
+      "id": "b0d98cd85337",
+      "title": "Le cabinet d'avocats de Pavel Durov et de Nicolas Sarkozy a porté plainte après une cyberattaque revendiquée par le groupe Anubis",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-26T14:35:59.694Z",
       "id": "a697a6da2979",
@@ -509,15 +519,6 @@
       "at": "2026-11-02T17:37:11.637Z",
       "id": "f8a8f428d56a",
       "title": "Yann LeCun tient peut-être la preuve que la taille d’un LLM ne fait pas sa qualité",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-01T21:31:13.107Z",
-      "id": "9872f59c8039",
-      "title": "Quel smartphone Samsung Galaxy choisir en 2026 ? Nos recommandations par budget",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
