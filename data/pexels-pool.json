@@ -1860,7 +1860,7 @@
     ]
   },
   "african city skyline": {
-    "at": "2026-12-17T14:47:17.810Z",
+    "at": "2026-12-26T10:48:19.193Z",
     "photos": [
       {
         "url": "https://images.pexels.com/photos/15496531/pexels-photo-15496531.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -1873,14 +1873,14 @@
         "page": "https://www.pexels.com/photo/skyscrapers-in-nairobi-9833512/"
       },
       {
-        "url": "https://images.pexels.com/photos/17290955/pexels-photo-17290955.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "K",
-        "page": "https://www.pexels.com/photo/drone-shot-of-yaounde-17290955/"
-      },
-      {
         "url": "https://images.pexels.com/photos/31729409/pexels-photo-31729409.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "alameen .ng",
         "page": "https://www.pexels.com/photo/aerial-view-of-urban-landscape-in-kano-nigeria-31729409/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/17290955/pexels-photo-17290955.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Kelly",
+        "page": "https://www.pexels.com/photo/drone-shot-of-yaounde-17290955/"
       },
       {
         "url": "https://images.pexels.com/photos/36202135/pexels-photo-36202135.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -1898,6 +1898,11 @@
         "page": "https://www.pexels.com/photo/skyline-view-of-nairobi-cityscape-at-daytime-29069344/"
       },
       {
+        "url": "https://images.pexels.com/photos/32170342/pexels-photo-32170342.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "SINAL Multimédia",
+        "page": "https://www.pexels.com/photo/aerial-view-of-urban-landscape-in-africa-32170342/"
+      },
+      {
         "url": "https://images.pexels.com/photos/29069329/pexels-photo-29069329.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Ken Mwaura",
         "page": "https://www.pexels.com/photo/stunning-nairobi-skyline-at-dusk-29069329/"
@@ -1906,11 +1911,6 @@
         "url": "https://images.pexels.com/photos/30380875/pexels-photo-30380875.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Alex Levis",
         "page": "https://www.pexels.com/photo/aerial-view-of-dar-es-salaam-cityscape-30380875/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/32170342/pexels-photo-32170342.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "SINAL Multimédia",
-        "page": "https://www.pexels.com/photo/aerial-view-of-urban-landscape-in-africa-32170342/"
       },
       {
         "url": "https://images.pexels.com/photos/40419117/pexels-photo-40419117.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -1923,14 +1923,14 @@
         "page": "https://www.pexels.com/photo/industrial-tower-and-buildings-roofs-in-city-15010364/"
       },
       {
-        "url": "https://images.pexels.com/photos/18435332/pexels-photo-18435332.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Jean Marc Bonnel",
-        "page": "https://www.pexels.com/photo/residential-buildings-by-water-in-city-18435332/"
-      },
-      {
         "url": "https://images.pexels.com/photos/39296230/pexels-photo-39296230.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Jax pexels",
         "page": "https://www.pexels.com/photo/cityscape-view-of-downtown-kigali-rwanda-39296230/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/18435332/pexels-photo-18435332.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Jean Marc Bonnel",
+        "page": "https://www.pexels.com/photo/residential-buildings-by-water-in-city-18435332/"
       },
       {
         "url": "https://images.pexels.com/photos/31007656/pexels-photo-31007656.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -1938,19 +1938,9 @@
         "page": "https://www.pexels.com/photo/modern-phnom-penh-stadium-at-dusk-31007656/"
       },
       {
-        "url": "https://images.pexels.com/photos/33702880/pexels-photo-33702880.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Zak H",
-        "page": "https://www.pexels.com/photo/skyline-of-sandton-south-africa-with-blue-sky-33702880/"
-      },
-      {
         "url": "https://images.pexels.com/photos/33622134/pexels-photo-33622134.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "K",
+        "by": "Kelly",
         "page": "https://www.pexels.com/photo/aerial-view-of-urban-cityscape-in-sandton-33622134/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/34862400/pexels-photo-34862400.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Andrew Harvard",
-        "page": "https://www.pexels.com/photo/cape-town-skyline-at-sunset-with-table-mountain-34862400/"
       },
       {
         "url": "https://images.pexels.com/photos/30184930/pexels-photo-30184930.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -1958,9 +1948,14 @@
         "page": "https://www.pexels.com/photo/scenic-view-of-bukavu-waterfront-in-drc-30184930/"
       },
       {
-        "url": "https://images.pexels.com/photos/9833514/pexels-photo-9833514.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Justin  Brian",
-        "page": "https://www.pexels.com/photo/view-of-the-uhuru-park-in-nairobi-kenya-9833514/"
+        "url": "https://images.pexels.com/photos/34862400/pexels-photo-34862400.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Andrew Harvard",
+        "page": "https://www.pexels.com/photo/cape-town-skyline-at-sunset-with-table-mountain-34862400/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/33702880/pexels-photo-33702880.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Zak H",
+        "page": "https://www.pexels.com/photo/skyline-of-sandton-south-africa-with-blue-sky-33702880/"
       },
       {
         "url": "https://images.pexels.com/photos/39128396/pexels-photo-39128396.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -1968,9 +1963,9 @@
         "page": "https://www.pexels.com/photo/scenic-view-of-kigali-s-urban-landscape-39128396/"
       },
       {
-        "url": "https://images.pexels.com/photos/38101663/pexels-photo-38101663.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "josh_ dago__",
-        "page": "https://www.pexels.com/photo/aerial-view-of-kampala-with-prominent-mosque-38101663/"
+        "url": "https://images.pexels.com/photos/9833514/pexels-photo-9833514.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Justin  Brian",
+        "page": "https://www.pexels.com/photo/view-of-the-uhuru-park-in-nairobi-kenya-9833514/"
       },
       {
         "url": "https://images.pexels.com/photos/37766791/pexels-photo-37766791.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -1978,19 +1973,34 @@
         "page": "https://www.pexels.com/photo/aerial-view-of-durban-cityscape-in-south-africa-37766791/"
       },
       {
+        "url": "https://images.pexels.com/photos/38101663/pexels-photo-38101663.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "josh_ dago__",
+        "page": "https://www.pexels.com/photo/aerial-view-of-kampala-with-prominent-mosque-38101663/"
+      },
+      {
         "url": "https://images.pexels.com/photos/41353372/pexels-photo-41353372.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Taiwo Samson",
         "page": "https://www.pexels.com/photo/dusk-cityscape-over-lagos-lagoon-in-nigeria-41353372/"
       },
       {
-        "url": "https://images.pexels.com/photos/17290956/pexels-photo-17290956.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "K",
-        "page": "https://www.pexels.com/photo/cityscape-with-national-museum-in-yaounde-17290956/"
+        "url": "https://images.pexels.com/photos/41679432/pexels-photo-41679432.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Khaya Motsa",
+        "page": "https://www.pexels.com/photo/construction-in-manzini-with-lush-greenery-41679432/"
       },
       {
         "url": "https://images.pexels.com/photos/9833517/pexels-photo-9833517.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Justin  Brian",
         "page": "https://www.pexels.com/photo/skyscrapers-in-nairobi-9833517/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/17290956/pexels-photo-17290956.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Kelly",
+        "page": "https://www.pexels.com/photo/cityscape-with-national-museum-in-yaounde-17290956/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/35175022/pexels-photo-35175022.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Cephas  Phaso",
+        "page": "https://www.pexels.com/photo/aerial-view-of-sowutoum-neighborhood-in-accra-35175022/"
       },
       {
         "url": "https://images.pexels.com/photos/33952949/pexels-photo-33952949.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -2001,16 +2011,6 @@
         "url": "https://images.pexels.com/photos/30188147/pexels-photo-30188147.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "SINAL Multimédia",
         "page": "https://www.pexels.com/photo/aerial-view-of-maputo-cityscape-with-bridge-30188147/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/33622126/pexels-photo-33622126.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "K",
-        "page": "https://www.pexels.com/photo/johannesburg-skyline-with-hillbrow-tower-33622126/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/35175022/pexels-photo-35175022.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Cephas  Phaso",
-        "page": "https://www.pexels.com/photo/aerial-view-of-sowutoum-neighborhood-in-accra-35175022/"
       }
     ]
   },
