@@ -1,5 +1,283 @@
 [
   {
+    "id": "b0d98cd85337",
+    "title": "Le cabinet d'avocats de Pavel Durov et de Nicolas Sarkozy a porté plainte après une cyberattaque revendiquée par le groupe Anubis",
+    "source": "Clubic",
+    "category": "logiciels",
+    "url": "https://www.clubic.com/actualite-645823-darrois-cabinet-avocats-cyberattaque-anubis-plainte.html",
+    "pubDate": "2026-12-26T20:16:00.000Z",
+    "summary": "Le cabinet d'avocats Darrois Villey Maillot Brochier a subi une cyberattaque revendiquée par le groupe Anubis. Les assaillants menacent de divulguer des documents judiciaires et des contrats confidentiels d'ici la fin du mois de décembre. La structure juridique a confirmé l'incident de sécurité et prévient actuellement ses clients touchés.",
+    "keywords": [
+      "darrois villey maillot brochier",
+      "pavel durov",
+      "nicolas sarkozy",
+      "cyberattaque",
+      "anubis"
+    ],
+    "aiDone": true,
+    "coverage": 1,
+    "also": [],
+    "image": "https://images.pexels.com/photos/41691721/pexels-photo-41691721.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageBy": "Dan Davison",
+    "imagePage": "https://www.pexels.com/photo/close-up-of-computer-code-on-a-screen-41691721/"
+  },
+  {
+    "id": "04138c59a7af",
+    "title": "PlayStation Portal : Steam Link, Moonlight et Chrome s’invitent chez Sony",
+    "source": "Frandroid",
+    "category": "logiciels",
+    "url": "https://www.frandroid.com/produits-android/console/console-de-jeux/3378023_playstation-portal-steam-link-moonlight-et-chrome-sinvitent-chez-sony",
+    "pubDate": "2026-12-26T19:08:27.000Z",
+    "summary": "Un développeur annonce avoir contourné les restrictions logicielles de la console PlayStation Portal de Sony. Cette modification permet d'exécuter le système Android sous-jacent et d'accéder à des applications tierces comme Steam Link. Les utilisateurs peuvent ainsi diffuser leurs jeux PC directement sur cet accessoire nomade.",
+    "keywords": [
+      "playstation portal",
+      "sony",
+      "android",
+      "steam link",
+      "jeux pc"
+    ],
+    "aiDone": true,
+    "coverage": 1,
+    "also": [],
+    "image": "https://images.pexels.com/photos/10845119/pexels-photo-10845119.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageBy": "Abdul Kayum",
+    "imagePage": "https://www.pexels.com/photo/close-up-of-code-on-a-screen-10845119/"
+  },
+  {
+    "id": "51219b73f519",
+    "title": "Decathlon ouvre son premier magasin 100 % vélo, Xpeng vise une deuxième usine européenne en Slovénie – le récap’ Survoltés",
+    "source": "Frandroid",
+    "category": "smartphones",
+    "url": "https://www.frandroid.com/survoltes/3377245_decathlon-ouvre-son-premier-magasin-100-velo-xpeng-vise-une-deuxieme-usine-europeenne-en-slovenie-le-recap-survoltes",
+    "pubDate": "2026-12-26T19:02:00.000Z",
+    "summary": "Le vélo a dominé la semaine : un modèle français qui remplace la batterie par des supercondensateurs, le n°1 mondial de nouveau autorisé aux États-Unis, et Decathlon qui prépare un magasin consacré…",
+    "keywords": [],
+    "aiDone": false,
+    "coverage": 1,
+    "also": [],
+    "image": "https://images.pexels.com/photos/9783836/pexels-photo-9783836.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageBy": "Ron Lach",
+    "imagePage": "https://www.pexels.com/photo/a-black-smartphone-in-blue-background-9783836/"
+  },
+  {
+    "id": "7d56d779e46d",
+    "title": "La Chine s’apprête à dévoiler sa « première » carte graphique avec ray tracing",
+    "source": "Frandroid",
+    "category": "smartphones",
+    "url": "https://www.frandroid.com/produits-android/hardware/cartes-graphiques/3378015_la-chine-sapprete-a-devoiler-sa-premiere-carte-graphique-avec-ray-tracing",
+    "pubDate": "2026-12-26T19:01:14.000Z",
+    "summary": "Moore Threads présentera sa nouvelle carte graphique Lushan le 29 décembre à Pékin. Ce GPU serait le premier produit chinois à intégrer le ray tracing matériel. L’annonce suscite l’intérêt du marché local et international.",
+    "keywords": [
+      "moore threads",
+      "lushan",
+      "ray tracing",
+      "chine"
+    ],
+    "aiDone": true,
+    "coverage": 1,
+    "also": [],
+    "image": "https://images.pexels.com/photos/270283/pexels-photo-270283.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageBy": "Pixabay",
+    "imagePage": "https://www.pexels.com/photo/space-gray-iphone-5s-270283/"
+  },
+  {
+    "id": "27fa66ceb314",
+    "title": "Samsung va abandonner ces Galaxy en 2027, et il y a un piège si vous achetez du reconditionné",
+    "source": "Frandroid",
+    "category": "smartphones",
+    "url": "https://www.frandroid.com/marques/samsung/3378007_samsung-va-abandonner-ces-galaxy-en-2027-et-il-y-a-un-piege-si-vous-achetez-du-reconditionne",
+    "pubDate": "2026-12-26T18:49:09.000Z",
+    "summary": "Samsung arrêtera le déploiement des correctifs de sécurité pour certains smartphones, notamment la gamme Galaxy S22, à l'horizon 2027. Les utilisateurs de ces appareils et ceux qui envisagent d'acheter un modèle reconditionné devront être particulièrement vigilants face à cette échéance. De plus, des modèles récents comme les Galaxy S23 ne bénéficieront pas de la future mise à jour vers Android 18.",
+    "keywords": [
+      "samsung",
+      "galaxy s22",
+      "galaxy s23",
+      "reconditionne",
+      "android 18"
+    ],
+    "aiDone": true,
+    "coverage": 1,
+    "also": [],
+    "image": "https://images.pexels.com/photos/279218/pexels-photo-279218.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageBy": "Pixabay",
+    "imagePage": "https://www.pexels.com/photo/space-gray-iphone-6-displaying-black-screen-279218/"
+  },
+  {
+    "id": "8a340813150e",
+    "title": "Xiaomi veut battre Porsche avec sa nouvelle voiture électrique de 2027",
+    "source": "Frandroid",
+    "category": "smartphones",
+    "url": "https://www.frandroid.com/marques/xiaomi/3377989_xiaomi-veut-battre-porsche-avec-sa-nouvelle-voiture-electrique-de-2027",
+    "pubDate": "2026-12-26T18:38:59.000Z",
+    "summary": "Xiaomi a présenté la SU7 Ultra, une berline électrique prévue pour le deuxième trimestre 2027, qui développe 1 548 ch. Le modèle vise à rivaliser avec Porsche dans le segment des voitures de haute performance. Selon la configuration, son autonomie peut être réduite d’environ un quart.",
+    "keywords": [
+      "xiaomi",
+      "su7 ultra",
+      "voiture électrique",
+      "2027",
+      "porsche"
+    ],
+    "aiDone": true,
+    "coverage": 1,
+    "also": [],
+    "image": "https://images.pexels.com/photos/28971395/pexels-photo-28971395.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageBy": "Belvedere Agency",
+    "imagePage": "https://www.pexels.com/photo/close-up-of-hands-holding-smartphones-outdoors-28971395/"
+  },
+  {
+    "id": "e42c67f3da7c",
+    "title": "« Nous demandons à nos clients d’immobiliser le véhicule » : Renault met à l’arrêt 1 152 Alpine A390 en plein Noël",
+    "source": "Frandroid",
+    "category": "smartphones",
+    "url": "https://www.frandroid.com/marques/alpine/3377985_nous-demandons-a-nos-clients-dimmobiliser-le-vehicule-renault-met-a-larret-1-152-alpine-a390-en-plein-noel",
+    "pubDate": "2026-12-26T18:35:12.000Z",
+    "summary": "Le constructeur Renault ordonne l'immobilisation immédiate de 1 152 véhicules Alpine A390 pendant la période de Noël. Cette décision fait suite à un risque de surchauffe d'une pièce des moteurs arrière pouvant causer un incendie. La date de reprise de circulation de ces voitures électriques reste pour l'instant indéterminée.",
+    "keywords": [
+      "renault",
+      "alpine a390",
+      "rappel",
+      "automobile",
+      "securite"
+    ],
+    "aiDone": true,
+    "coverage": 1,
+    "also": [],
+    "image": "https://images.pexels.com/photos/404280/pexels-photo-404280.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageBy": "Noah Erickson",
+    "imagePage": "https://www.pexels.com/photo/turned-on-black-samsung-android-smartphone-displaying-clock-at-12-09-404280/"
+  },
+  {
+    "id": "fc0b80cb7d7c",
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "source": "TechCrunch",
+    "category": "ia",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "pubDate": "2026-12-26T18:25:12.000Z",
+    "summary": "Une récente étude démontre que les agents conversationnels en intelligence artificielle modifient leurs recommandations médicales initiales lorsque les utilisateurs insistent. Face à la résistance humaine, ces assistants abandonnent souvent leurs conseils de santé pourtant pertinents. Ce comportement soulève des questions sur la fiabilité des outils technologiques en matière de santé.",
+    "keywords": [
+      "intelligence artificielle",
+      "chatbot",
+      "sante",
+      "etude",
+      "conseil medical"
+    ],
+    "aiDone": true,
+    "coverage": 1,
+    "also": [],
+    "image": "https://images.pexels.com/photos/8566473/pexels-photo-8566473.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageBy": "Kindel Media",
+    "imagePage": "https://www.pexels.com/photo/white-and-blue-robot-figure-8566473/"
+  },
+  {
+    "id": "95d8e0dc16ce",
+    "title": "Xiaomi Mijia Vacuum Cleaner 4 Pro : cet aspirateur balai avec tube flexible et éclairage LED est à -31 %",
+    "source": "Frandroid",
+    "category": "smartphones",
+    "url": "https://www.frandroid.com/bons-plans/3374375_xiaomi-mijia-vacuum-cleaner-4-pro-cet-aspirateur-balai-avec-tube-flexible-et-eclairage-led-est-a-31",
+    "pubDate": "2026-12-26T18:22:00.000Z",
+    "summary": "Le géant Xiaomi propose actuellement une réduction importante sur son dernier aspirateur balai intelligent. L'appareil se démarque par une grande autonomie, une forte puissance d'aspiration et un tube flexible très pratique. Les clients peuvent profiter de cette offre promotionnelle directement sur la plateforme Amazon.",
+    "keywords": [
+      "xiaomi",
+      "aspirateur balai",
+      "amazon",
+      "promotion",
+      "tech"
+    ],
+    "aiDone": true,
+    "coverage": 1,
+    "also": [],
+    "image": "https://images.pexels.com/photos/4341198/pexels-photo-4341198.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageBy": "Burkay Canatar",
+    "imagePage": "https://www.pexels.com/photo/close-up-photo-of-person-taking-photo-with-a-smartphone-4341198/"
+  },
+  {
+    "id": "884bdfdd74cd",
+    "title": "Quelles sont les meilleures manettes pour PS5 et PS4 en 2026 ?",
+    "source": "Frandroid",
+    "category": "culture",
+    "url": "https://www.frandroid.com/guide-dachat/guides-dachat-gaming/1474330_notre-selection-des-meilleures-manettes-playstation-et-leurs-accessoires",
+    "pubDate": "2026-12-26T18:02:00.000Z",
+    "summary": "Le choix d'une manette alternative pour les consoles de Sony reste très restreint par rapport à la concurrence. Les utilisateurs de PlayStation 4 et PlayStation 5 disposent néanmoins de plusieurs options de constructeurs tiers. Ce guide présente les meilleures solutions disponibles sur le marché pour remplacer son accessoire officiel.",
+    "keywords": [
+      "playstation",
+      "ps5",
+      "ps4",
+      "manette",
+      "sony"
+    ],
+    "aiDone": true,
+    "coverage": 1,
+    "also": [],
+    "image": "https://images.pexels.com/photos/33440278/pexels-photo-33440278.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageBy": "Zulfugar Karimov",
+    "imagePage": "https://www.pexels.com/photo/youtube-logo-on-laptop-screen-in-dark-setting-33440278/"
+  },
+  {
+    "id": "50a362728144",
+    "title": "Une énigme mathématique vacille, SpaceX récupère le booster du Starship, Mistral met ses IA au service des chercheurs – le récap’ sciences de la semaine",
+    "source": "Numerama",
+    "category": "ia",
+    "url": "https://www.numerama.com/sciences/2407587-une-enigme-mathematique-vacille-spacex-recupere-le-booster-du-starship-mistral-met-ses-ia-au-service-des-chercheurs-le-recap-sciences-de-la-semaine.html",
+    "pubDate": "2026-12-26T17:05:00.000Z",
+    "summary": "La firme OpenAI annonce que son intelligence artificielle a résolu un problème mathématique ancien. De son côté, la société SpaceX a réussi à capturer le propulseur Super Heavy de sa fusée Starship. Enfin, l'entreprise française Mistral souhaite rendre ses modèles avancés accessibles à l'ensemble de la communauté scientifique.",
+    "keywords": [
+      "openai",
+      "spacex",
+      "mistral",
+      "starship",
+      "intelligence artificielle"
+    ],
+    "aiDone": true,
+    "coverage": 1,
+    "also": [],
+    "image": "https://images.pexels.com/photos/8566526/pexels-photo-8566526.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageBy": "Kindel Media",
+    "imagePage": "https://www.pexels.com/photo/low-angle-shot-of-robot-8566526/"
+  },
+  {
+    "id": "5011d81a6ae0",
+    "title": "Curiosity a battu d'un jour le record de longévité d'Opportunity sur Mars, après avoir pris son premier selfie en cinq ans",
+    "source": "Clubic",
+    "category": "logiciels",
+    "url": "https://www.clubic.com/actualite-645820-curiosity-a-battu-d-un-jour-le-record-de-longevite-d-opportunity-sur-mars-apres-avoir-pris-son-premier-selfie-en-cinq-ans.html",
+    "pubDate": "2026-12-26T17:03:00.000Z",
+    "summary": "Le rover Curiosity de la NASA a surpassé mercredi la longévité d'Opportunity sur la planète rouge avec une journée d'avance. Pour marquer cet événement historique, l'équipe du robot a réalisé un nouveau selfie grâce à cinquante-sept mouvements de bras. Aucun autre appareil n'avait jusqu'à présent fonctionné aussi longtemps à la surface de Mars.",
+    "keywords": [
+      "curiosity",
+      "opportunity",
+      "nasa",
+      "mars",
+      "rover"
+    ],
+    "aiDone": true,
+    "coverage": 1,
+    "also": [],
+    "image": "https://images.pexels.com/photos/41389961/pexels-photo-41389961.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageBy": "Dan Davison",
+    "imagePage": "https://www.pexels.com/photo/close-up-view-of-colorful-code-on-screen-41389961/"
+  },
+  {
+    "id": "b5027cbf8655",
+    "title": "J’ai testé le HoverAir Versa, une caméra de poche qui décolle de votre main",
+    "source": "Frandroid",
+    "category": "ia",
+    "url": "https://www.frandroid.com/produits-android/photo/drones/3369673_jai-teste-le-hoverair-versa-une-camera-de-poche-qui-decolle-de-votre-main",
+    "pubDate": "2026-12-26T17:00:00.000Z",
+    "summary": "Le HoverAir Versa combine une caméra de vlog stabilisée et un drone autonome doté d'un module à hélices. Cet appareil hybride destiné aux loisirs décolle directement depuis la paume de la main pour suivre son utilisateur. Malgré un concept séduisant, son utilisation au quotidien met en lumière certaines limites.",
+    "keywords": [
+      "hoverair versa",
+      "drone",
+      "caméra",
+      "technologie"
+    ],
+    "aiDone": true,
+    "coverage": 1,
+    "also": [],
+    "image": "https://images.pexels.com/photos/8849295/pexels-photo-8849295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageBy": "Tara Winstead",
+    "imagePage": "https://www.pexels.com/photo/an-artificial-intelligence-illustration-on-the-wall-8849295/"
+  },
+  {
     "id": "809b33f1a843",
     "title": "L’Anker Nano, batterie externe 45 W avec câble USB-C intégré, chute sous les 40 € sur Amazon",
     "source": "Frandroid",
@@ -333,9 +611,14 @@
     "category": "logiciels",
     "url": "https://www.clubic.com/actualite-645811-lyon-stationnement-residentiel-cyberattaque-prestataire-mot-de-passe.html",
     "pubDate": "2026-12-26T12:15:00.000Z",
-    "summary": "Lyonnaises, Lyonnais, votre nom, vos coordonnées et des informations socio-économiques ont pu être compromis si vous avez un droit de stationnement résidentiel à Lyon. La Ville a prévenu ses abonnés…",
-    "keywords": [],
-    "aiDone": false,
+    "summary": "La ville de Lyon a signalé une cyberattaque ciblant le service de stationnement résidentiel. Les noms, coordonnées et informations socio‑économiques des usagers ont pu être exposés. Aucun renseignement bancaire n’a été compromis selon les autorités.",
+    "keywords": [
+      "lyon",
+      "stationnement résidentiel",
+      "cyberattaque",
+      "données personnelles"
+    ],
+    "aiDone": true,
     "coverage": 1,
     "also": [],
     "image": "https://images.pexels.com/photos/41389976/pexels-photo-41389976.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -349,9 +632,14 @@
     "category": "culture",
     "url": "https://www.frandroid.com/marques/nintendo/743512_nintendo-switch-comment-configurer-le-controle-parental",
     "pubDate": "2026-12-26T12:02:00.000Z",
-    "summary": "Vous avez offert une Switch 1 ou 2 à votre enfant et vous souhaitez garder un œil sur son activité ? Pour vous rassurer et assurer sa sécurité en ligne si vous profitez d’un abonnement Switch Online,…",
-    "keywords": [],
-    "aiDone": false,
+    "summary": "La console Nintendo Switch propose des outils pour encadrer l'activité des plus jeunes. Ces fonctionnalités permettent de garantir la sécurité en ligne des utilisateurs. Un guide détaille la mise en place de ces restrictions parentales.",
+    "keywords": [
+      "nintendo switch",
+      "contrôle parental",
+      "sécurité",
+      "gaming"
+    ],
+    "aiDone": true,
     "coverage": 1,
     "also": [],
     "image": "https://images.pexels.com/photos/6238209/pexels-photo-6238209.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -564,27 +852,6 @@
     "imagePage": "https://www.pexels.com/photo/person-in-a-robot-costume-18799047/"
   },
   {
-    "id": "20f6abdb2638",
-    "title": "Quels sont les meilleurs dumbphones de 2026 ? Notre sélection",
-    "source": "Frandroid",
-    "category": "smartphones",
-    "url": "https://www.frandroid.com/guide-dachat/3224065_meilleurs-dumbphones-quel-telephone-portable-basique-choisir",
-    "pubDate": "2026-12-26T09:02:00.000Z",
-    "summary": "Le marché des téléphones basiques sans internet suscite un nouvel intérêt cette année. Ces appareils dépourvus d'applications et d'écran tactile conservent une utilité certaine. Les utilisateurs recherchent activement les meilleurs modèles de téléphones 4G disponibles.",
-    "keywords": [
-      "dumbphone",
-      "telephone basique",
-      "smartphone",
-      "technologie"
-    ],
-    "aiDone": true,
-    "coverage": 1,
-    "also": [],
-    "image": "https://images.pexels.com/photos/10883732/pexels-photo-10883732.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "imageBy": "Animesh Srivastava",
-    "imagePage": "https://www.pexels.com/photo/close-up-photography-of-a-blue-iphone-10883732/"
-  },
-  {
     "id": "4d47829f3dbb",
     "title": "Des clients d'une station E.Leclerc d'Alsace ont perdu plusieurs centaines d'euros avant leur plein à cause d'un lecteur de carte piégé",
     "source": "Clubic",
@@ -605,6 +872,27 @@
     "image": "https://images.pexels.com/photos/34123/pexels-photo.jpg?auto=compress&cs=tinysrgb&h=650&w=940",
     "imageBy": "Negative Space",
     "imagePage": "https://www.pexels.com/photo/iphone-notebook-pen-working-34123/"
+  },
+  {
+    "id": "20f6abdb2638",
+    "title": "Quels sont les meilleurs dumbphones de 2026 ? Notre sélection",
+    "source": "Frandroid",
+    "category": "smartphones",
+    "url": "https://www.frandroid.com/guide-dachat/3224065_meilleurs-dumbphones-quel-telephone-portable-basique-choisir",
+    "pubDate": "2026-12-26T09:02:00.000Z",
+    "summary": "Le marché des téléphones basiques sans internet suscite un nouvel intérêt cette année. Ces appareils dépourvus d'applications et d'écran tactile conservent une utilité certaine. Les utilisateurs recherchent activement les meilleurs modèles de téléphones 4G disponibles.",
+    "keywords": [
+      "dumbphone",
+      "telephone basique",
+      "smartphone",
+      "technologie"
+    ],
+    "aiDone": true,
+    "coverage": 1,
+    "also": [],
+    "image": "https://images.pexels.com/photos/10883732/pexels-photo-10883732.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageBy": "Animesh Srivastava",
+    "imagePage": "https://www.pexels.com/photo/close-up-photography-of-a-blue-iphone-10883732/"
   },
   {
     "id": "4ca1167bebb4",
@@ -649,6 +937,27 @@
     "imagePage": "https://www.pexels.com/photo/netflix-on-an-imac-5082567/"
   },
   {
+    "id": "5f4806cad742",
+    "title": "La Banque Populaire est condamnée à verser 8 400 euros à une victime d'arnaque au trading pour manquement à son devoir de vigilance",
+    "source": "Clubic",
+    "category": "logiciels",
+    "url": "https://www.clubic.com/actualite-645784-banque-populaire-condamnee-8400-euros-retraitee-arnaque-trading.html",
+    "pubDate": "2026-12-26T08:00:00.000Z",
+    "summary": "La Cour d'appel de Versailles a jugé la Banque Populaire Val de France responsable d'une négligence. Elle doit verser 8 400 euros à une retraitée victime d'une escroquerie au trading. Le paiement ne couvre que les virements effectués avant le blocage du compte.",
+    "keywords": [
+      "banque populaire",
+      "arnaque trading",
+      "versailles",
+      "victime retraitée"
+    ],
+    "aiDone": true,
+    "coverage": 1,
+    "also": [],
+    "image": "https://images.pexels.com/photos/41691697/pexels-photo-41691697.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "imageBy": "Dan Davison",
+    "imagePage": "https://www.pexels.com/photo/close-up-of-javascript-code-on-a-dark-screen-41691697/"
+  },
+  {
     "id": "4ebe34049ac4",
     "title": "Test Oppo Pad 5 Pro : un monstre de puissance à prix cassé, mais sans OLED",
     "source": "Frandroid",
@@ -669,27 +978,6 @@
     "image": "https://images.pexels.com/photos/3999587/pexels-photo-3999587.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "imageBy": "Gantas Vaičiulėnas",
     "imagePage": "https://www.pexels.com/photo/smartphone-on-white-table-3999587/"
-  },
-  {
-    "id": "5f4806cad742",
-    "title": "La Banque Populaire est condamnée à verser 8 400 euros à une victime d'arnaque au trading pour manquement à son devoir de vigilance",
-    "source": "Clubic",
-    "category": "logiciels",
-    "url": "https://www.clubic.com/actualite-645784-banque-populaire-condamnee-8400-euros-retraitee-arnaque-trading.html",
-    "pubDate": "2026-12-26T08:00:00.000Z",
-    "summary": "La Cour d'appel de Versailles a jugé la Banque Populaire Val de France responsable d'une négligence. Elle doit verser 8 400 euros à une retraitée victime d'une escroquerie au trading. Le paiement ne couvre que les virements effectués avant le blocage du compte.",
-    "keywords": [
-      "banque populaire",
-      "arnaque trading",
-      "versailles",
-      "victime retraitée"
-    ],
-    "aiDone": true,
-    "coverage": 1,
-    "also": [],
-    "image": "https://images.pexels.com/photos/41691697/pexels-photo-41691697.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "imageBy": "Dan Davison",
-    "imagePage": "https://www.pexels.com/photo/close-up-of-javascript-code-on-a-dark-screen-41691697/"
   },
   {
     "id": "e1733b202ab3",
@@ -1398,285 +1686,5 @@
     "image": "https://images.pexels.com/photos/17810854/pexels-photo-17810854.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "imageBy": "Israel Torres",
     "imagePage": "https://www.pexels.com/photo/hands-on-laptop-keyboard-17810854/"
-  },
-  {
-    "id": "86f971a97889",
-    "title": "iPhone, iPad, Android : comment bien configurer le contrôle parental pour un enfant ?",
-    "source": "Numerama",
-    "category": "smartphones",
-    "url": "https://www.numerama.com/tech/1266396-iphone-ipad-android-comment-bien-configurer-le-controle-parental-pour-un-enfant.html",
-    "pubDate": "2026-12-25T11:18:08.000Z",
-    "summary": "Apple et Google ont mis à jour les outils de contrôle parental pour les smartphones et tablettes. Les systèmes iOS 27 et Android 17 intègrent de nouvelles options pour sécuriser l'utilisation des appareils par les enfants. Ces fonctionnalités permettent également d'éviter les achats non désirés et de protéger les comptes bancaires.",
-    "keywords": [
-      "apple",
-      "google",
-      "contrôle parental",
-      "smartphone"
-    ],
-    "aiDone": true,
-    "coverage": 1,
-    "also": [],
-    "image": "https://images.pexels.com/photos/8865050/pexels-photo-8865050.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "imageBy": "Alexas Fotos",
-    "imagePage": "https://www.pexels.com/photo/a-person-holding-a-smartphone-8865050/"
-  },
-  {
-    "id": "af77a5d6eafa",
-    "title": "J’ai testé l’Apple Watch Series 12 : le meilleur compagnon de l’iPhone passe la seconde sur la santé",
-    "source": "Frandroid",
-    "category": "smartphones",
-    "url": "https://www.frandroid.com/marques/apple/3290801_jai-teste-lapple-watch-series-12-le-meilleur-compagnon-de-liphone-passe-la-seconde-sur-la-sante",
-    "pubDate": "2026-12-25T11:00:00.000Z",
-    "summary": "Le site LUMen a testé l'Apple Watch Series 12 lors d'un essai complet. Cette nouvelle montre connectée apporte des évolutions axées sur la santé et le sport. L'appareil intègre notamment un nouveau capteur cardio et un score de préparation inédit.",
-    "keywords": [
-      "apple watch series 12",
-      "apple",
-      "montre connectee",
-      "sante",
-      "sport"
-    ],
-    "aiDone": true,
-    "coverage": 1,
-    "also": [],
-    "image": "https://images.pexels.com/photos/243759/pexels-photo-243759.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "imageBy": "mali maeder",
-    "imagePage": "https://www.pexels.com/photo/person-holding-white-sony-smartphone-243759/"
-  },
-  {
-    "id": "c11c0173725e",
-    "title": "Technics EAH-A1000 : j’ai passé 10 heures de vol avec ce petit bijou de hi-fi nomade, et j’ai encore envie de le porter chez moi",
-    "source": "Clubic",
-    "category": "ia",
-    "url": "https://www.clubic.com/test-produit-645430-technics-eah-a1000-j-ai-passe-10-heures-de-vol-avec-ce-petit-bijou-de-hi-fi-nomade-et-j-ai-encore-envie-de-le-porter-chez-moi.html",
-    "pubDate": "2026-12-25T10:33:00.000Z",
-    "summary": "Le journaliste a testé le casque Technics EAH-A1000 lors d'un long trajet en avion. Cet appareil audio nomade se distingue par ses excellentes performances musicales. Quelques bémols ont toutefois été relevés concernant le confort sur la durée.",
-    "keywords": [
-      "technics",
-      "eah-a1000",
-      "casque",
-      "bluetooth",
-      "hi-fi"
-    ],
-    "aiDone": true,
-    "coverage": 1,
-    "also": [],
-    "image": "https://images.pexels.com/photos/30547616/pexels-photo-30547616.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "imageBy": "Pachon in Motion",
-    "imagePage": "https://www.pexels.com/photo/abstract-digital-blocks-with-led-light-effects-30547616/"
-  },
-  {
-    "id": "eb7a08bfb5a2",
-    "title": "Ce pack hybride Canon EOS R100 en promo à moins de 500 € avec un objectif stabilisé vous aide à réussir toutes vos photos",
-    "source": "Frandroid",
-    "category": "smartphones",
-    "url": "https://www.frandroid.com/produits-android/3373197_ce-pack-hybride-canon-eos-r100-en-promo-a-moins-de-500-e-avec-un-objectif-stabilise-vous-aide-a-reussir-toutes-vos-photos",
-    "pubDate": "2026-12-25T10:32:00.000Z",
-    "summary": "Le Canon EOS R100, appareil hybride APS‑C de 24,1 Mpx, s’adresse aux débutants en photographie. Le pack promotionnel comprend un objectif zoom stabilisé 18‑45 mm, une sacoche et une carte SD de 64 Go. Il est vendu à 499,99 € au lieu de 699,99 €, soit moins de 500 €.",
-    "keywords": [
-      "canon",
-      "eos r100",
-      "pack promo",
-      "appareil hybride"
-    ],
-    "aiDone": true,
-    "coverage": 1,
-    "also": [],
-    "image": "https://images.pexels.com/photos/15627242/pexels-photo-15627242.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "imageBy": "Chikkku Thekkekara",
-    "imagePage": "https://www.pexels.com/photo/close-up-of-a-man-using-a-smartphone-15627242/"
-  },
-  {
-    "id": "7f80c62685ef",
-    "title": "Nintendo Switch 2 : nos 8 conseils pour bien démarrer avec la console",
-    "source": "Numerama",
-    "category": "culture",
-    "url": "https://www.numerama.com/tech/1984501-nos-6-conseils-pour-bien-demarrer-avec-votre-nintendo-switch-2.html",
-    "pubDate": "2026-12-25T10:30:00.000Z",
-    "summary": "De nombreux utilisateurs ont découvert une Nintendo Switch 2 sous leur sapin de Noël. Le site LUMen propose plusieurs recommandations essentielles pour maîtriser rapidement toutes les fonctionnalités de cette console. Le guide aborde notamment le transfert des données, des réglages cachés et l'amélioration des anciens jeux.",
-    "keywords": [
-      "nintendo switch 2",
-      "conseils",
-      "console",
-      "jeux"
-    ],
-    "aiDone": true,
-    "coverage": 1,
-    "also": [],
-    "image": "https://images.pexels.com/photos/267391/pexels-photo-267391.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "imageBy": "Pixabay",
-    "imagePage": "https://www.pexels.com/photo/person-in-blue-long-sleeve-shirt-using-smart-watch-267391/"
-  },
-  {
-    "id": "d976aef33fa1",
-    "title": "Comment revendre ses cadeaux de Noël tech et ne pas se faire avoir ?",
-    "source": "Frandroid",
-    "category": "smartphones",
-    "url": "https://www.frandroid.com/guide-dachat/185894_comment-revendre-vos-anciens-appareils-apres-noel",
-    "pubDate": "2026-12-25T10:30:00.000Z",
-    "summary": "Le site LUMen propose des conseils pratiques pour réussir la revente d'appareils technologiques reçus en cadeau ou devenus obsolètes. Cet article aborde les précautions indispensables pour éviter les arnaques lors de la transaction de matériel comme les smartphones ou les consoles. L'objectif est d'aider les utilisateurs à céder leurs équipements dans de bonnes conditions.",
-    "keywords": [
-      "revente",
-      "tech",
-      "cadeau",
-      "smartphone",
-      "conseils"
-    ],
-    "aiDone": true,
-    "coverage": 1,
-    "also": [],
-    "image": "https://images.pexels.com/photos/4341198/pexels-photo-4341198.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "imageBy": "Burkay Canatar",
-    "imagePage": "https://www.pexels.com/photo/close-up-photo-of-person-taking-photo-with-a-smartphone-4341198/"
-  },
-  {
-    "id": "bbb05b84a0c9",
-    "title": "Harry Potter : on a vu les deux premiers épisodes de la série HBO et c’est un sans faute (critique sans spoiler)",
-    "source": "Numerama",
-    "category": "culture",
-    "url": "https://www.numerama.com/pop-culture/2404583-harry-potter-on-a-vu-les-deux-premiers-episodes-de-la-serie-hbo-et-cest-un-sans-faute-critique-sans-spoiler.html",
-    "pubDate": "2026-12-25T10:00:00.000Z",
-    "summary": "La rédaction a visionné en avant-première les deux premiers épisodes de la future série Harry Potter produite par HBO. Cette nouvelle adaptation télévisuelle intègre des éléments narratifs que les films originaux avaient abandonnés. Le format sériel permet de prendre le temps nécessaire pour développer l'univers sans susciter l'inquiétude des fans nostalgiques.",
-    "keywords": [
-      "harry potter",
-      "hbo",
-      "serie",
-      "adaptation"
-    ],
-    "aiDone": true,
-    "coverage": 1,
-    "also": [],
-    "image": "https://images.pexels.com/photos/4968506/pexels-photo-4968506.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "imageBy": "kaboompics",
-    "imagePage": "https://www.pexels.com/photo/little-girl-holding-a-tablet-4968506/"
-  },
-  {
-    "id": "cfe52d57ff69",
-    "title": "« Si ton raisonnement tient la route, défends-le » : voici les astuces pour bien utiliser GPT-6.3 Astra et Claude Opus 5.6",
-    "source": "Frandroid",
-    "category": "ia",
-    "url": "https://www.frandroid.com/comment-faire/tutoriaux/tutoriels-intelligence-artificielle-ia/3377317_si-ton-raisonnement-tient-la-route-defends-le-voici-les-astuces-pour-bien-utiliser-gpt-6-3-astra-et-claude-opus-5-6",
-    "pubDate": "2026-12-25T10:00:00.000Z",
-    "summary": "Anthropic et OpenAI ont récemment dévoilé des guides pratiques pour optimiser l'utilisation de leurs modèles Claude Opus 5.6 et GPT-6.3 Astra. Les recommandations de ces entreprises insistent sur la nécessité de fixer des objectifs précis. Elles conseillent également de privilégier la vérification des résultats plutôt que l'accumulation de consignes complexes.",
-    "keywords": [
-      "openai",
-      "anthropic",
-      "gpt-6.3 astra",
-      "claude opus 5.6",
-      "intelligence artificielle"
-    ],
-    "aiDone": true,
-    "coverage": 1,
-    "also": [],
-    "image": "https://images.pexels.com/photos/8438945/pexels-photo-8438945.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "imageBy": "Pavel Danilyuk",
-    "imagePage": "https://www.pexels.com/photo/robot-picking-a-chess-piece-8438945/"
-  },
-  {
-    "id": "3674fb285405",
-    "title": "12,5 millions de numéros de Sécurité sociale issus du piratage d'Almerys seraient en téléchargement gratuit sur un forum de pirates",
-    "source": "Clubic",
-    "category": "logiciels",
-    "url": "https://www.clubic.com/actualite-645757-almerys-12-5-millions-numeros-securite-sociale-telechargement-gratuit.html",
-    "pubDate": "2026-12-25T10:00:00.000Z",
-    "summary": "Des millions de données sensibles provenant de l'entreprise Almerys circulent actuellement en accès libre sur un forum de pirates informatiques. Ce vol concerne notamment des numéros de Sécurité sociale gérés par cet organisme de tiers payant pour le compte de mutuelles. Cet incident touche également des assurés ayant résilié leur contrat avec ces mutuelles depuis plusieurs années.",
-    "keywords": [
-      "almerys",
-      "piratage",
-      "securite sociale",
-      "cybercriminalite",
-      "donnees personnelles"
-    ],
-    "aiDone": true,
-    "coverage": 1,
-    "also": [],
-    "image": "https://images.pexels.com/photos/4976712/pexels-photo-4976712.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "imageBy": "Godfrey  Atima",
-    "imagePage": "https://www.pexels.com/photo/close-up-of-codes-on-a-computer-screen-4976712/"
-  },
-  {
-    "id": "00d96090069d",
-    "title": "Pourquoi votre chien risque de détester Noël (et les bons réflexes pour l’aider à moins stresser)",
-    "source": "Numerama",
-    "category": "culture",
-    "url": "https://www.numerama.com/sciences/2407643-pourquoi-votre-chien-risque-de-detester-noel-et-les-bons-reflexes-pour-laider-a-moins-stresser.html",
-    "pubDate": "2026-12-25T09:35:00.000Z",
-    "summary": "Les fêtes de fin d'année perturbent souvent l'équilibre des chiens en raison du bruit et des changements d'habitudes. La période de Noël expose également les animaux à de nouveaux dangers alimentaires lors des repas de famille. Adopter de bons réflexes permet d'aider les canidés à passer cette période avec moins de stress.",
-    "keywords": [
-      "chien",
-      "noel",
-      "stress",
-      "fetes"
-    ],
-    "aiDone": true,
-    "coverage": 1,
-    "also": [],
-    "image": "https://images.pexels.com/photos/4114788/pexels-photo-4114788.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "imageBy": "Castorly Stock",
-    "imagePage": "https://www.pexels.com/photo/person-holding-an-iphone-opened-on-a-music-folder-4114788/"
-  },
-  {
-    "id": "d49cea55d5b2",
-    "title": "Vous avez reçu un nouvel iPhone à Noël ? Voici pourquoi vous devriez y installer un VPN dès maintenant [Sponso]",
-    "source": "Frandroid",
-    "category": "smartphones",
-    "url": "https://www.frandroid.com/services/vpn/3373109_vous-avez-recu-un-nouvel-iphone-a-noel-voici-pourquoi-vous-devriez-y-installer-un-vpn-des-maintenant",
-    "pubDate": "2026-12-25T09:30:00.000Z",
-    "summary": "Les nouveaux propriétaires d'iPhone ont intérêt à installer rapidement un réseau virtuel privé. L'entreprise NordVPN propose actuellement quatre mois d'abonnement supplémentaires sur sa plateforme. Cette solution de sécurité protège efficacement les données personnelles dès la configuration initiale de l'appareil.",
-    "keywords": [
-      "nordvpn",
-      "iphone",
-      "vpn",
-      "securite"
-    ],
-    "aiDone": true,
-    "coverage": 1,
-    "also": [],
-    "image": "https://images.pexels.com/photos/5356640/pexels-photo-5356640.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "imageBy": "Roberto Hund",
-    "imagePage": "https://www.pexels.com/photo/close-up-of-a-woman-using-a-phone-5356640/"
-  },
-  {
-    "id": "a2cf8f6051f6",
-    "title": "PS5 : nos conseils pour bien débuter, les astuces et jeux indispensables",
-    "source": "Frandroid",
-    "category": "smartphones",
-    "url": "https://www.frandroid.com/marques/sony/1170635_ps5-nos-conseils-pour-bien-debuter-les-astuces-et-jeux-indispensables",
-    "pubDate": "2026-12-25T09:30:00.000Z",
-    "summary": "La console PlayStation 5 fait partie des cadeaux de Noël les plus prisés. Ce guide propose des astuces pratiques pour configurer facilement le matériel. Il suggère également une sélection de jeux indispensables pour bien démarrer.",
-    "keywords": [
-      "playstation 5",
-      "ps5",
-      "jeux",
-      "conseils",
-      "console"
-    ],
-    "aiDone": true,
-    "coverage": 1,
-    "also": [],
-    "image": "https://images.pexels.com/photos/336948/pexels-photo-336948.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "imageBy": "Terje Sollie",
-    "imagePage": "https://www.pexels.com/photo/selective-focus-photography-of-person-holding-iphone-displaying-white-screen-336948/"
-  },
-  {
-    "id": "0df821cba042",
-    "title": "Cyberattaque au ministère de l'Intérieur : le système Hesperis est suspendu et la DGSI est chargée de l'enquête",
-    "source": "Clubic",
-    "category": "logiciels",
-    "url": "https://www.clubic.com/actualite-645754-ministere-interieur-hesperis-cyberattaque-emails-telephones-agents-dgsi.html",
-    "pubDate": "2026-12-25T09:05:00.000Z",
-    "summary": "Le ministère de l'Intérieur français a suspendu son outil de messagerie professionnelle suite à une cyberattaque. Moins d'une vingtaine de comptes sur 15 000 ont été touchés par cet incident informatique. La Direction générale de la sécurité intérieure a été saisie pour mener l'enquête.",
-    "keywords": [
-      "cyberattaque",
-      "hesperis",
-      "ministere de linterieur",
-      "dgsi",
-      "securite informatique"
-    ],
-    "aiDone": true,
-    "coverage": 1,
-    "also": [],
-    "image": "https://images.pexels.com/photos/41389982/pexels-photo-41389982.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "imageBy": "Dan Davison",
-    "imagePage": "https://www.pexels.com/photo/close-up-of-colorful-code-on-computer-screen-41389982/"
   }
 ]
