@@ -1,5 +1,6 @@
 {
   "ids": [
+    "f028df7cf089",
     "b0d98cd85337",
     "a697a6da2979",
     "94ed5b3477c6",
@@ -72,8 +73,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "logiciels",
+  "lastCategory": "ia",
   "log": [
+    {
+      "at": "2026-12-27T14:57:58.621Z",
+      "id": "f028df7cf089",
+      "title": "J’ai conduit un camion électrique de 625 ch : 660 km d’autonomie et un confort de Rolls pour ce Renault Trucks T 780",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-26T21:14:57.351Z",
       "id": "b0d98cd85337",
@@ -510,15 +520,6 @@
       "at": "2026-11-03T00:14:22.950Z",
       "id": "60a2f0712c33",
       "title": "Web host Squarespace lays off 19% of its employees",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-11-02T17:37:11.637Z",
-      "id": "f8a8f428d56a",
-      "title": "Yann LeCun tient peut-être la preuve que la taille d’un LLM ne fait pas sa qualité",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
