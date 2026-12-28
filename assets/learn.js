@@ -6,7 +6,7 @@
   if (!JT) return;
   const { $, $$, esc, getProg, saveProg, logHist, touchStreak, level, toast, dayKey, track } = JT;
   const C = window.LUMEN || {};
-  const BASES = [C.LEARN_FALLBACK_URL || 'learn/', C.LEARN_URL || 'learn/'];
+  const BASES = [C.LEARN_URL || 'learn/', C.LEARN_FALLBACK_URL || 'learn/'];
 
   /* ---------- Chargement du contenu ---------- */
   const cache = {};
@@ -16,7 +16,9 @@
     for (const nm of names) {
       for (const base of BASES) {
         try {
-          const r = await fetch(base + nm);
+          // GitHub d'abord (mises à jour des cours sans redéploiement), mais pas plus de 3 s : sinon la copie du site.
+          const ac = new AbortController(); const tm = setTimeout(() => ac.abort(), base === BASES[BASES.length - 1] ? 20000 : 3000);
+          const r = await fetch(base + nm, { signal: ac.signal }).finally(() => clearTimeout(tm));
           if (!r.ok) continue;
           const d = await r.json();
           if (d) { cache[name] = d; return d; }

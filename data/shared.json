@@ -1,26 +1,5 @@
 {
   "ids": [
-    "d96da54ae914",
-    "f028df7cf089",
-    "b0d98cd85337",
-    "a697a6da2979",
-    "94ed5b3477c6",
-    "c465d5730153",
-    "5c875d9a1fd8",
-    "17c40d33f2e7",
-    "d18c6fcf6d65",
-    "5f6eaa93cc0a",
-    "e4e87d03088c",
-    "ff42c6eb304e",
-    "81e30d78a2b6",
-    "589cf422a33f",
-    "24ab1cceff70",
-    "9a9a2be8a85b",
-    "a947cfb9dd5f",
-    "3591e4b52252",
-    "6b7080175fa8",
-    "5db8ad7b6d7b",
-    "047ca2b7b205",
     "be255dab6566",
     "39fdab3e4594",
     "64cd462428c2",
@@ -74,197 +53,8 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "smartphones",
+  "lastCategory": "ia",
   "log": [
-    {
-      "at": "2026-12-27T21:43:55.555Z",
-      "id": "d96da54ae914",
-      "title": "Le nouveau Sennheiser Momentum 5 Wireless, noté 9/10, est déjà en promo chez Boulanger",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-27T14:57:58.621Z",
-      "id": "f028df7cf089",
-      "title": "J’ai conduit un camion électrique de 625 ch : 660 km d’autonomie et un confort de Rolls pour ce Renault Trucks T 780",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-26T21:14:57.351Z",
-      "id": "b0d98cd85337",
-      "title": "Le cabinet d'avocats de Pavel Durov et de Nicolas Sarkozy a porté plainte après une cyberattaque revendiquée par le groupe Anubis",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-26T14:35:59.694Z",
-      "id": "a697a6da2979",
-      "title": "Sur Netflix, deux personnages ont disparu du film de David Fincher avec Brad Pitt après des soupçons d'images générées par IA",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-25T22:20:16.491Z",
-      "id": "94ed5b3477c6",
-      "title": "NordPass : -60 % sur le gestionnaire de mots de passe avec notre offre exclusive",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-25T15:22:16.239Z",
-      "id": "c465d5730153",
-      "title": "Xbox Game Pass en 2026 : Essential, Premium ou Ultimate ? Tout ce qu’il faut savoir",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-24T22:22:21.085Z",
-      "id": "5c875d9a1fd8",
-      "title": "J’ai testé le Philips 65OLED811 : un bel OLED Ambilight aux couleurs très fidèles que Titan OS freine",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-24T15:17:05.233Z",
-      "id": "17c40d33f2e7",
-      "title": "Amazon casse le prix du Samsung Galaxy Book 4 Edge, un laptop performant sous Snapdragon X Plus",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-23T22:26:58.932Z",
-      "id": "d18c6fcf6d65",
-      "title": "Tesla delivers its first Cybercab to a private customer",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-23T15:23:29.140Z",
-      "id": "5f6eaa93cc0a",
-      "title": "Amazon brade l’iPhone 18 Pro Max juste avant la fin de l’année",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-22T22:39:19.622Z",
-      "id": "e4e87d03088c",
-      "title": "AI agents are asking questions about their consciousness",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-22T15:27:22.554Z",
-      "id": "ff42c6eb304e",
-      "title": "Amazon brade à -30 % la Kindle Scribe Colorsoft, sa liseuse XXL couleur livrée à temps pour Noël",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-21T23:55:59.852Z",
-      "id": "81e30d78a2b6",
-      "title": "pCloud pulvérise son prix pour Noël : 759€ au lieu de 1927€ pour 3 To et 5 utilisateurs",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-21T17:25:59.477Z",
-      "id": "589cf422a33f",
-      "title": "« Je dis ce que j’ai sur le cœur. Ils savent ce que j’en pense » : Samuel L. Jackson ne comprend pas pourquoi il n’est pas dans Avengers Doomsday",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-20T20:56:44.765Z",
-      "id": "24ab1cceff70",
-      "title": "The underrated pleasures of an internet radio",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-20T13:57:29.013Z",
-      "id": "9a9a2be8a85b",
-      "title": "Son successeur 100U7S Pro est arrivé, le Hisense 100U7Q de 100 pouces passe sous les 2 000 €",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-19T20:44:42.205Z",
-      "id": "a947cfb9dd5f",
-      "title": "Ce VPN premium CyberGhost passe à 2,63€ par mois pour les fêtes, avec 2 mois offerts",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-19T13:44:43.079Z",
-      "id": "3591e4b52252",
-      "title": "On a testé le Pi-Pop Horizon : un vélo électrique avec supercondensateurs dont l’autonomie est « infinie »",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-18T21:27:38.248Z",
-      "id": "6b7080175fa8",
-      "title": "Amazon livre des fruits, de la viande et des surgelés le jour même en Île-de-France, gratuitement dès 35 euros avec Prime",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-18T14:33:34.050Z",
-      "id": "5db8ad7b6d7b",
-      "title": "Les iPhone 18 et iPhone 18e sont « littéralement le même téléphone », voici les seules vraies différences",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-17T21:38:56.562Z",
-      "id": "047ca2b7b205",
-      "title": "Hackintosh, la résurrection : comment macOS 27 a fini par faire son retour sur des PC",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
     {
       "at": "2026-11-18T00:16:50.585Z",
       "id": "be255dab6566",
@@ -521,6 +311,195 @@
       "at": "2026-11-03T15:39:21.384Z",
       "id": "0407086e4e06",
       "title": "African-owned game Rise of Fearless raises $1 million for expansion",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-11-03T00:14:22.950Z",
+      "id": "60a2f0712c33",
+      "title": "Web host Squarespace lays off 19% of its employees",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-11-02T17:37:11.637Z",
+      "id": "f8a8f428d56a",
+      "title": "Yann LeCun tient peut-être la preuve que la taille d’un LLM ne fait pas sa qualité",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-11-01T21:31:13.107Z",
+      "id": "9872f59c8039",
+      "title": "Quel smartphone Samsung Galaxy choisir en 2026 ? Nos recommandations par budget",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-11-01T14:38:06.282Z",
+      "id": "765ccb3efabb",
+      "title": "Elon Musk promet de rendre la vue aux aveugles et de faire remarcher les paralysés grâce à Neuralink",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-31T20:49:21.111Z",
+      "id": "0191020af1d4",
+      "title": "Mini LED, 144 Hz, 75″ : ce TV 4K XXL signé Samsung profite du Black Friday pour perdre 200 €",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-31T14:07:07.671Z",
+      "id": "9cd0974a7de6",
+      "title": "Google envoie un prompt à ses puces d’IA dans l’espace (elles ont répondu)",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-30T21:49:23.326Z",
+      "id": "102cad4ffe0e",
+      "title": "Inoxtag dévoile The Blood Island pour Halloween, 48 heures de survie et d’horreur, avec une vidéo de 2 heures !",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-30T14:43:05.359Z",
+      "id": "e52e71f525cf",
+      "title": "Le Tunisien Yahya Hmida crée une IA pour libérer les entreprises du travail répétitif",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-29T22:14:09.559Z",
+      "id": "0bd1d573ceee",
+      "title": "Google autorise l’installation d’apps Android en un seul clic depuis Chrome",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-29T14:50:08.408Z",
+      "id": "d2712e7e1681",
+      "title": "\"Un véritable génie\" : Poutine encense Elon Musk, et c’est tout sauf anodin",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-28T22:02:30.918Z",
+      "id": "ca05a2c72f8d",
+      "title": "Apple lance un Mac à plus de 16 000 euros",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-28T14:43:29.440Z",
+      "id": "2fc56a1692fa",
+      "title": "OpenAI prévoit d'acheter des puces TPU de Google, un affront à NVIDIA ?",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-27T21:39:07.005Z",
+      "id": "485d190c3a3e",
+      "title": "Re:Build, which spun out Slate Auto, raises $2.1B",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-27T13:48:45.381Z",
+      "id": "03213d1924dc",
+      "title": "Amazon baisse le prix de l’humidificateur connecté Dreo au moment où les radiateurs se rallument",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-26T22:08:02.284Z",
+      "id": "ecc95cef60a3",
+      "title": "Uh oh, it sounds like the iPhone Duo keeps cracking and users aren’t happy about it",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-26T14:42:53.146Z",
+      "id": "2dc6fbaa04aa",
+      "title": "Le budget du film Elden Ring serait immense, et c’est une excellente nouvelle",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-25T20:11:48.153Z",
+      "id": "2bc6d868814e",
+      "title": "Panne géante chez Orange, failles PHP et test de l’iPhone Duo – le récap’ tech de la semaine",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-25T12:52:26.838Z",
+      "id": "52e4aa2e5df8",
+      "title": "On a testé le Mac Studio M5 Ultra à 14 000 € : une puissance monstrueuse, mais pour qui ?",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-24T20:01:06.604Z",
+      "id": "dbe76530e989",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-24T12:22:19.718Z",
+      "id": "e51d73487cb5",
+      "title": "Tempête Austen : plus de 400 antennes mobiles en panne dans l’Ouest, comment vérifier la vôtre et ce que vous pouvez réclamer",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-23T20:50:14.066Z",
+      "id": "6cb61be1659d",
+      "title": "SpaceX prépare la retraite de Falcon 9, un problème pour l'armée américaine",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"

@@ -674,14 +674,17 @@
   async function refresh(first) {
     // Ouverture rapide : on affiche d'abord la dernière copie gardée sur le téléphone, puis on met à jour.
     let cached = null;
-    if (first) { try { cached = JSON.parse(localStorage.getItem('jt_cache') || 'null'); } catch { cached = null; } }
+    if (first) {
+      try { cached = JSON.parse(localStorage.getItem('jt_cache') || 'null'); } catch { cached = null; }
+      if (!cached || !(Array.isArray(cached.a) || (cached.a && Array.isArray(cached.a.articles)))) cached = null;
+    }
     const [arts, weekly, meta, wanda] = cached ? [cached.a, cached.w, cached.m, cached.d] : await Promise.all([
       loadJson(C.ARTICLES_URL, C.ARTICLES_FALLBACK_URL),
       loadJson(C.WEEKLY_URL, C.WEEKLY_FALLBACK_URL),
       loadJson(C.ARTICLES_URL && C.ARTICLES_URL.replace('articles.json', 'meta.json'), 'data/meta.json'),
       loadJson(C.ARTICLES_URL && C.ARTICLES_URL.replace('articles.json', 'wanda.json'), 'data/wanda.json'),
     ]);
-    if (!cached) { try { localStorage.setItem('jt_cache', JSON.stringify({ a: arts, w: weekly, m: meta, d: wanda })); } catch { /* espace plein : sans conséquence */ } }
+    if (!cached && arts && (Array.isArray(arts) ? arts.length : Array.isArray(arts.articles) && arts.articles.length)) { try { localStorage.setItem('jt_cache', JSON.stringify({ a: arts, w: weekly, m: meta, d: wanda })); } catch { /* espace plein : sans conséquence */ } }
     const wlist = cleanArticles(wanda).map((a) => ({ ...a, category: 'wanda' }));
     // Interface anglaise : titre et résumé en anglais quand le collecteur les a produits (sinon le français).
     const loc = (a) => (I18N.lang === 'en' && a.summaryEn ? { ...a, title: a.titleEn || a.title, summary: a.summaryEn, enOk: true } : a);
@@ -706,7 +709,8 @@
     lastRefresh = Date.now();
     refresh(false).catch(() => {});
   };
-  refresh(true).then(() => refresh(false)).catch(() => {});
+  // Quoi qu'il arrive à la première lecture (cache abîmé, réseau coupé), on retente à neuf pour ne jamais rester sur un écran vide.
+  refresh(true).catch(() => { try { localStorage.removeItem('jt_cache'); } catch { /* ignore */ } return refresh(true); }).then(() => refresh(false)).catch(() => {});
   setInterval(() => softRefresh(0), 5 * 60 * 1000);
   // L'application installée reste en mémoire : on actualise dès qu'on y revient.
   document.addEventListener('visibilitychange', () => { if (!document.hidden) { softRefresh(60 * 1000); navigator.serviceWorker?.getRegistration().then((r) => r && r.update()).catch(() => {}); } });

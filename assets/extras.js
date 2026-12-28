@@ -89,7 +89,7 @@
     if (loaded[k]) return loaded[k];
     loaded[k] = new Promise((ok, ko) => {
       const s = document.createElement('script');
-      s.src = 'assets/' + FILES[k]; s.onload = () => ok(); s.onerror = () => { delete loaded[k]; ko(new Error('load')); };
+      s.src = 'assets/' + FILES[k] + '?v=27'; s.onload = () => ok(); s.onerror = () => { delete loaded[k]; ko(new Error('load')); };
       document.head.appendChild(s);
     });
     return loaded[k];

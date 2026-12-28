@@ -1,0 +1,12 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Réparer JikelTech</title>
+<style>body{margin:0;background:#0b0f0d;color:#ece9df;font:17px system-ui,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:24px}b{color:#7fffb0}</style></head>
+<body><div><h2>Réparation de JikelTech…</h2><p id="m">Nettoyage du cache en cours.</p></div>
+<script>
+(async function(){
+  try{var r=await navigator.serviceWorker.getRegistrations();await Promise.all(r.map(function(x){return x.unregister();}));}catch(e){}
+  try{var k=await caches.keys();await Promise.all(k.map(function(n){return caches.delete(n);}));}catch(e){}
+  try{localStorage.removeItem('jt_cache');sessionStorage.removeItem('jt_fix');}catch(e){}
+  document.getElementById('m').innerHTML='<b>Terminé.</b> Ta progression est gardée. Ouverture du site…';
+  setTimeout(function(){location.replace('/?r='+Date.now());},1200);
+})();
+</script></body></html>
