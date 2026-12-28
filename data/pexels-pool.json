@@ -620,7 +620,7 @@
     ]
   },
   "smartphone": {
-    "at": "2026-11-15T18:18:07.688Z",
+    "at": "2026-12-28T21:17:28.630Z",
     "photos": [
       {
         "url": "https://images.pexels.com/photos/47261/pexels-photo-47261.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -658,19 +658,14 @@
         "page": "https://www.pexels.com/photo/lineup-of-modern-smartphones-on-display-39903142/"
       },
       {
-        "url": "https://images.pexels.com/photos/33797540/pexels-photo-33797540.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Andrey Matveev",
-        "page": "https://www.pexels.com/photo/comparison-of-two-modern-smartphones-on-a-surface-33797540/"
-      },
-      {
         "url": "https://images.pexels.com/photos/40576001/pexels-photo-40576001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Larysa Stratiichuk",
         "page": "https://www.pexels.com/photo/energetic-party-scene-with-crowd-and-lights-40576001/"
       },
       {
-        "url": "https://images.pexels.com/photos/33915434/pexels-photo-33915434.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "url": "https://images.pexels.com/photos/33797540/pexels-photo-33797540.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Andrey Matveev",
-        "page": "https://www.pexels.com/photo/colorful-smartphones-on-vibrant-yellow-background-33915434/"
+        "page": "https://www.pexels.com/photo/comparison-of-two-modern-smartphones-on-a-surface-33797540/"
       },
       {
         "url": "https://images.pexels.com/photos/5417844/pexels-photo-5417844.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -678,9 +673,19 @@
         "page": "https://www.pexels.com/photo/iphone-smartphone-app-i-os-5417844/"
       },
       {
+        "url": "https://images.pexels.com/photos/33915434/pexels-photo-33915434.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Andrey Matveev",
+        "page": "https://www.pexels.com/photo/colorful-smartphones-on-vibrant-yellow-background-33915434/"
+      },
+      {
         "url": "https://images.pexels.com/photos/33274220/pexels-photo-33274220.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Kader Azra Namuslu",
         "page": "https://www.pexels.com/photo/exciting-concert-captured-with-smartphones-33274220/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/267535/pexels-photo-267535.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pixabay",
+        "page": "https://www.pexels.com/photo/space-gray-iphone-5s-and-case-267535/"
       },
       {
         "url": "https://images.pexels.com/photos/10883732/pexels-photo-10883732.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -718,24 +723,29 @@
         "page": "https://www.pexels.com/photo/close-up-of-a-man-photographing-a-mosque-with-a-smartphone-20509343/"
       },
       {
-        "url": "https://images.pexels.com/photos/17467837/pexels-photo-17467837.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Soundarapandian MS",
-        "page": "https://www.pexels.com/photo/close-up-of-a-smartphone-17467837/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/4341198/pexels-photo-4341198.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Burkay Canatar",
-        "page": "https://www.pexels.com/photo/close-up-photo-of-person-taking-photo-with-a-smartphone-4341198/"
-      },
-      {
         "url": "https://images.pexels.com/photos/4114779/pexels-photo-4114779.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Castorly Stock",
         "page": "https://www.pexels.com/photo/humorous-slogan-on-smartphone-4114779/"
       },
       {
+        "url": "https://images.pexels.com/photos/17467837/pexels-photo-17467837.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Soundarapandian MS",
+        "page": "https://www.pexels.com/photo/close-up-of-a-smartphone-17467837/"
+      },
+      {
         "url": "https://images.pexels.com/photos/3999587/pexels-photo-3999587.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Gantas Vaičiulėnas",
         "page": "https://www.pexels.com/photo/smartphone-on-white-table-3999587/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/270283/pexels-photo-270283.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Pixabay",
+        "page": "https://www.pexels.com/photo/space-gray-iphone-5s-270283/"
+      },
+      {
+        "url": "https://images.pexels.com/photos/4341198/pexels-photo-4341198.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "by": "Burkay Canatar",
+        "page": "https://www.pexels.com/photo/close-up-photo-of-person-taking-photo-with-a-smartphone-4341198/"
       },
       {
         "url": "https://images.pexels.com/photos/28243791/pexels-photo-28243791.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
@@ -761,16 +771,6 @@
         "url": "https://images.pexels.com/photos/6388/apple-iphone-smartphone-technology.jpg?auto=compress&cs=tinysrgb&h=650&w=940",
         "by": "Karolina Grabowska www.kaboompics.com",
         "page": "https://www.pexels.com/photo/closeup-view-of-white-smart-phone-connectors-details-6388/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/347696/pexels-photo-347696.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Torsten Dettlaff",
-        "page": "https://www.pexels.com/photo/closeup-photo-of-black-iphone-7-347696/"
-      },
-      {
-        "url": "https://images.pexels.com/photos/6901037/pexels-photo-6901037.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "by": "Zain Ali",
-        "page": "https://www.pexels.com/photo/person-holding-black-mobile-phone-6901037/"
       }
     ]
   },
