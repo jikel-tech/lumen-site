@@ -25,7 +25,7 @@ async function main() {
     app_id: appId,
     target_channel: 'push',
     included_segments: ['Total Subscriptions'],
-    headings: { fr: `LUMen · ${labelOf(pick)}`, en: `LUMen · ${labelOf(pick)}` },
+    headings: { fr: `JikelTech · ${labelOf(pick)}`, en: `JikelTech · ${labelOf(pick)}` },
     contents: { fr: pick.title, en: pick.title },
     url: `${SITE_URL}/#a=${encodeURIComponent(pick.id)}`,
   };

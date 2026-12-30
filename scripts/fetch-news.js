@@ -1,4 +1,4 @@
-// Script d'agrégation LUMen
+// Script d'agrégation JikelTech
 // Lit des flux RSS officiels (pas de scraping de pages HTML : on respecte les conditions
 // d'utilisation des sites sources), puis écrit data/articles.json que le site affiche.
 // Exécuté toutes les 30 min par GitHub Actions (.github/workflows/fetch-news.yml).
@@ -140,7 +140,7 @@ async function fetchXml(url) {
     try {
       const res = await fetch(url, {
         headers: {
-          'User-Agent': 'LUMEN-Aggregator/1.0 (+https://jikeltech.netlify.app)',
+          'User-Agent': 'JikelTech-Aggregator/1.0 (+https://jikeltech.netlify.app)',
           Accept: 'application/rss+xml, application/atom+xml, application/xml;q=0.9, */*;q=0.8',
         },
         signal: AbortSignal.timeout(12000),
@@ -245,7 +245,7 @@ function dedupe(items) {
 // Résumé IA (Gemini, repli Anthropic) — renvoie { summary, keywords } ou null
 // -----------------------------------------------------------------------
 function buildPrompt(item) {
-  return `Tu es rédacteur pour LUMen, un site d'actualité tech francophone lu notamment en Afrique francophone.
+  return `Tu es rédacteur pour JikelTech, un site d'actualité tech francophone lu notamment en Afrique francophone.
 À partir du titre et de l'extrait ci-dessous, réponds uniquement par un objet JSON {"summary": string, "keywords": string[]}.
 - summary : exactement 3 phrases courtes en français, factuelles, sans recopier les phrases du texte source. N'invente aucun fait absent du titre ou de l'extrait. Cite naturellement la marque, le produit ou l'entreprise concernés.
 - keywords : 3 à 5 mots-clés de recherche précis (marque, produit, sujet, pays), en minuscules, sans dièse.

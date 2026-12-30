@@ -2,7 +2,7 @@
   "name": "lumen-news-fetcher",
   "version": "1.0.0",
   "type": "module",
-  "description": "Script d'agrégation d'actualité tech pour LUMEN",
+  "description": "Script d'agrégation d'actualité tech pour JikelTech",
   "scripts": {
     "fetch": "node fetch-news.js"
   },
