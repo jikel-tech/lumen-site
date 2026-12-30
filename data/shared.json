@@ -1,8 +1,5 @@
 {
   "ids": [
-    "edd990623d92",
-    "617dfe4952a3",
-    "6000f89bc183",
     "be255dab6566",
     "39fdab3e4594",
     "64cd462428c2",
@@ -56,35 +53,8 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "culture",
+  "lastCategory": "ia",
   "log": [
-    {
-      "at": "2026-12-29T22:57:36.549Z",
-      "id": "edd990623d92",
-      "title": "L'Europe prévoit 5 satellites pour installer Internet sur la Lune, SpaceX en veut 605 avec \"Lunarlink\"",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-29T16:06:47.327Z",
-      "id": "617dfe4952a3",
-      "title": "La Corée du Nord aurait dérobé pour 6,5 milliards d'euros de cryptomonnaies en 2026",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-12-28T18:21:34.772Z",
-      "id": "6000f89bc183",
-      "title": "Samsung lance un capteur de 200 mégapixels plus grand que jamais, mais Sony l’avait fait un an avant",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
     {
       "at": "2026-11-18T00:16:50.585Z",
       "id": "be255dab6566",
@@ -503,6 +473,33 @@
       "at": "2026-10-25T12:52:26.838Z",
       "id": "52e4aa2e5df8",
       "title": "On a testé le Mac Studio M5 Ultra à 14 000 € : une puissance monstrueuse, mais pour qui ?",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-24T20:01:06.604Z",
+      "id": "dbe76530e989",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-24T12:22:19.718Z",
+      "id": "e51d73487cb5",
+      "title": "Tempête Austen : plus de 400 antennes mobiles en panne dans l’Ouest, comment vérifier la vôtre et ce que vous pouvez réclamer",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
+    {
+      "at": "2026-10-23T20:50:14.066Z",
+      "id": "6cb61be1659d",
+      "title": "SpaceX prépare la retraite de Falcon 9, un problème pour l'armée américaine",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"

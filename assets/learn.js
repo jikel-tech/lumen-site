@@ -77,7 +77,7 @@
       return { id: c.id, name: c.title, emoji: c.emoji || '📘', total, done, pct: total ? Math.round((done / total) * 100) : 0, nextTitle: i >= 0 ? c.chapters[i].title : '', finished: i < 0 };
     });
   };
-  JT.openCourse = (id) => { L.course = id; L.view = 'course'; learnNav.enter(); JT.go('learn'); renderLearn(); };
+  JT.openCourse = (id) => { L.course = id; L.view = 'domains'; JT.go('learn'); renderLearn(); };
   JT.courseSummary = () => {
     const list = JT.coursesProgress();
     if (!list.length) return null;
@@ -97,8 +97,8 @@
   async function renderLearn() {
     const el = learnEl();
     if (!el) return;
-    if (L.view === 'domains') await renderDomains(el);
-    else if (L.view === 'course') await renderCourse(el);
+    if (L.view === 'domains' || L.view === 'course') await renderDomains(el);
+    else if (L.view === 'subjects') await renderSubjects(el);
     else if (L.view === 'lesson') renderLesson(el);
     else if (L.view === 'ex') renderExercise(el);
     else if (L.view === 'result') renderResult(el);
@@ -108,52 +108,57 @@
   /* ----- Écran d'accueil d'Apprendre ----- */
   function dailyHtml(g, defis) {
     if (!defis || !defis.length) return '';
-    const today = dayKey();
-    if (g.daily.date === today) {
-      return `<div class="daily"><div class="k">Défi du jour</div><h3>${g.daily.ok ? '✅ Bien joué ! +15 XP' : '🙂 Raté pour aujourd\'hui, mais tu as appris quelque chose.'}</h3><p class="av-sub" style="margin:0">Reviens demain pour un nouveau défi.</p></div>`;
-    }
+    if (g.daily.date === dayKey()) return '';
     const d = defis[dayNumber() % defis.length];
     L.daily = { d, perm: shuffle(d.options) };
-    return `<div class="daily" id="daily"><div class="k">Défi du jour · +15 XP</div><h3>${esc(d.q)}</h3>
-      <div class="opts" style="font-family:inherit">${L.daily.perm.map(([o, i]) => `<button type="button" class="opt" style="font-family:inherit" data-daily="${i}">${esc(o)}</button>`).join('')}</div><div id="dailyFb"></div></div>`;
+    return `<div class="daily" id="daily"><button type="button" class="daily-open" data-dopen aria-expanded="false"><span><i class="k">Défi du jour</i><small>+15 XP si tu trouves</small></span><b aria-hidden="true">›</b></button>
+      <div id="dailyBody" hidden><h3>${esc(d.q)}</h3>
+      <div class="opts" style="font-family:inherit">${L.daily.perm.map(([o, i]) => `<button type="button" class="opt" style="font-family:inherit" data-daily="${i}">${esc(o)}</button>`).join('')}</div><div id="dailyFb"></div></div></div>`;
   }
 
-  async function renderDomains(el) {
-    const [domains, defis] = await Promise.all([loadJson('domains.json'), loadJson('defis.json')]);
-    if (L.view !== 'domains') return;
-    const g = getProg();
-    const lv = level(g.xp);
-    el.innerHTML = `
-      <div class="av-top"><span class="av-brand">Jikel<em>Tech</em><i class="av-sec">${T('Apprendre')}</i></span><span class="pill xp">⭐ ${g.xp} XP · ${T('Niv.')} ${lv.lvl}</span></div>
-      <div class="hero-learn"><h2>Apprends en jouant</h2><p>Une leçon courte, puis des exercices pour valider. Chaque chapitre réussi te donne un badge.</p></div>
-      ${dailyHtml(g, defis)}
-      <h2 class="sect-title">Domaines</h2>
-      ${domains ? `<div class="dom-grid">${domains.map((d) => `<button type="button" class="dom ${d.status === 'open' ? 'open' : 'soon'}" ${d.status === 'open' ? `data-open="${esc(d.course)}"` : 'disabled'}>
-        <span class="tag ${d.status === 'open' ? 'go' : ''}">${d.status === 'open' ? 'Ouvert' : 'Bientôt'}</span><span class="ic">${esc(d.emoji)}</span><b>${esc(d.title)}</b><small>${esc(d.desc)}</small></button>`).join('')}</div>
-      <p class="soon-note">De nouveaux domaines arrivent régulièrement : Python avancé, Android, bases de données…</p>`
-      : '<p class="av-sub">Impossible de charger les cours. Vérifie ta connexion et réessaie.</p>'}`;
-  }
-
-  /* ----- Page d'un cours ----- */
-  async function renderCourse(el) {
-    const course = await loadJson(L.course + '.json');
-    if (!course) { el.innerHTML = '<button class="back-btn" data-lback>← Retour</button><p class="av-sub">Impossible de charger ce cours. Vérifie ta connexion.</p>'; return; }
-    const g = getProg();
-    const sts = chapterStatus(course, g);
-    const done = sts.filter((s) => s === 'done').length;
-    el.innerHTML = `
-      <button type="button" class="back-btn" data-lback>← Domaines</button>
-      <h1 class="av-title">${esc(course.emoji)} ${esc(course.title)}</h1>
-      <p class="av-sub">${esc(course.tagline)}</p>
-      <div class="pstats"><span class="pill">${T('{a}/{b} étapes validées', { a: done, b: stepsTotal() })}</span><span class="pill xp">⭐ ${g.xp} XP</span></div>
-      <div class="path">${course.chapters.map((c, i) => {
+  /* Chemin d'un cours (chapitres) */
+  function pathHtml(course, sts) {
+    return `<div class="path">${course.chapters.map((c, i) => {
         const s = sts[i];
         const node = s === 'done' ? '✓' : s === 'soon' ? '…' : s === 'locked' ? '🔒' : c.final ? '🏆' : i + 1;
         const sub = s === 'soon' ? T('Bientôt disponible') : s === 'locked' ? (c.final ? T('Valide les 6 chapitres pour le débloquer') : T('Valide le chapitre précédent')) : `${c.minutes || 10} min · badge ${esc(c.badge?.emoji || '')} ${esc(c.badge?.name || '')}`;
         const clickable = s === 'done' || s === 'current';
-        return `<button type="button" class="chap ${s} ${c.final ? 'final' : ''}" ${clickable ? `data-chap="${esc(c.id)}"` : 'disabled'}><span class="node">${node}</span><span><small>${c.final ? T('Examen final') : T('Chapitre {n}', { n: i + 1 })}</small><b>${esc(c.title)}</b><small>${sub}</small></span></button>`;
-      }).join('')}
-      </div>`;
+        return `<button type="button" class="chap ${s} ${c.final ? 'final' : ''}" ${clickable ? `data-chap="${esc(c.id)}"` : 'disabled'}><span class="node">${node}</span><span><small>${c.final ? T('Examen final') : T('Chapitre {n}', { n: i + 1 })}</small><b>${esc(c.title)}</b><small>${sub}</small></span>${s === 'current' ? `<em class="go">${T('Continuer')} →</em>` : ''}</button>`;
+      }).join('')}</div>`;
+  }
+
+  const MENU_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
+  /* Accueil d'Apprendre : le cours choisi (Python par défaut), le défi du jour, et un menu pour changer de matière */
+  async function renderDomains(el) {
+    if (!L.course) L.course = 'python';
+    const [domains, defis, course] = await Promise.all([loadJson('domains.json'), loadJson('defis.json'), loadJson(L.course + '.json')]);
+    if (L.view !== 'domains' && L.view !== 'course') return;
+    const g = getProg();
+    const lv = level(g.xp);
+    const top = `<div class="av-top"><span class="av-brand">Jikel<em>Tech</em><i class="av-sec">${T('Apprendre')}</i></span><span class="top-r"><span class="pill xp">⭐ ${g.xp} XP · ${T('Niv.')} ${lv.lvl}</span><button type="button" class="menu-btn" data-subjects aria-label="${esc(T('Matières'))}">${MENU_SVG}</button></span></div>`;
+    let body;
+    if (!course) body = '<p class="av-sub">Impossible de charger ce cours. Vérifie ta connexion et réessaie.</p>';
+    else {
+      const sts = chapterStatus(course, g);
+      const done = sts.filter((s) => s === 'done').length;
+      body = `<h2 class="sect-title course-h">${esc(course.emoji)} ${esc(course.title)}</h2>
+        <p class="av-sub">${esc(course.tagline)}</p>
+        <div class="pstats"><span class="pill">${T('{a}/{b} étapes validées', { a: done, b: stepsTotal() })}</span></div>
+        ${pathHtml(course, sts)}`;
+    }
+    el.innerHTML = `${top}
+      <div class="hero-learn"><h2>Apprends aujourd’hui pour demain</h2><p>Une leçon courte, puis des exercices pour valider chaque chapitre.</p></div>
+      ${dailyHtml(g, defis)}
+      ${body}`;
+    L.domains = domains;
+  }
+
+  /* Liste des matières (ouverte par le menu à trois barres) */
+  async function renderSubjects(el) {
+    const domains = L.domains || await loadJson('domains.json');
+    el.innerHTML = `<button type="button" class="back-btn" data-subjclose>← ${T('Retour')}</button>
+      <h1 class="av-title">${T('Matières')}</h1>
+      <div class="subj-list">${(domains || []).map((d) => `<button type="button" class="subj ${d.course === L.course ? 'cur' : ''}" ${d.status === 'open' ? `data-open="${esc(d.course)}"` : 'disabled'}><span class="ic">${esc(d.emoji)}</span><span><b>${esc(d.title)}</b><small>${esc(d.desc)}</small></span>${d.status === 'open' ? '' : `<em>${T('Bientôt')}</em>`}</button>`).join('')}</div>`;
   }
 
   /* ----- Leçon ----- */
@@ -488,7 +493,10 @@ catch(e){self.postMessage({type:'done',id:m.id,out:out,err:String(e&&e.message||
   learnEl().addEventListener('click', async (e) => {
     const t = e.target;
     const open = t.closest('[data-open]');
-    if (open) { L.course = open.dataset.open; L.view = 'course'; learnNav.enter(); renderLearn(); return; }
+    if (t.closest('[data-subjects]')) { L.view = 'subjects'; renderLearn(); return; }
+    if (t.closest('[data-subjclose]')) { L.view = 'domains'; renderLearn(); return; }
+    if (t.closest('[data-dopen]')) { const bd = $('#dailyBody'); if (bd) { bd.hidden = !bd.hidden; t.closest('[data-dopen]').setAttribute('aria-expanded', String(!bd.hidden)); t.closest('#daily').classList.toggle('open', !bd.hidden); } return; }
+    if (open) { L.course = open.dataset.open; L.view = 'domains'; renderLearn(); return; }
     const chap = t.closest('[data-chap]');
     if (chap) { L.chapter = chap.dataset.chap; L.view = 'lesson'; learnNav.enter(); renderLearn(); track('chapter_open', { chapter: L.chapter }); return; }
     if (t.closest('[data-lback]')) { learnNav.back(); return; }
@@ -506,6 +514,7 @@ catch(e){self.postMessage({type:'done',id:m.id,out:out,err:String(e&&e.message||
       $$('[data-daily]').forEach((b) => { b.disabled = true; if (+b.dataset.daily === L.daily.d.answer) b.classList.add('good'); else if (b === dly) b.classList.add('bad'); });
       $('#dailyFb').innerHTML = `<div class="feedback ${ok ? 'ok' : 'ko'}"><b>${ok ? 'Bravo ! +15 XP' : 'Pas cette fois.'}</b> ${esc(L.daily.d.why || '')}</div>`;
       track('daily_challenge', { ok });
+      const box = $('#daily'); setTimeout(() => { if (box && box.isConnected) { box.classList.add('gone'); setTimeout(() => box.remove(), 500); } }, 4500);
       return;
     }
 
@@ -575,7 +584,7 @@ catch(e){self.postMessage({type:'done',id:m.id,out:out,err:String(e&&e.message||
     const el = sosEl();
     const guides = await loadJson('sos.json');
     if (!el) return;
-    if (!guides) { el.innerHTML = '<div class="av-top"><span class="av-brand">Jikel<em>Tech</em><i class="av-sec">SOS Tech</i></span></div><p class="av-sub">Impossible de charger les guides. Vérifie ta connexion.</p>'; return; }
+    if (!guides) { el.innerHTML = '<div class="av-top"><span class="av-brand">Jikel<em>Tech</em><i class="av-sec">SOS Ndem</i></span></div><p class="av-sub">Impossible de charger les guides. Vérifie ta connexion.</p>'; return; }
     if (Sx.view === 'guide') {
       const gd = guides.find((x) => x.id === Sx.guide);
       if (!gd) { Sx.view = 'list'; return renderSos(); }
@@ -593,12 +602,12 @@ catch(e){self.postMessage({type:'done',id:m.id,out:out,err:String(e&&e.message||
     const q = Sx.q.trim().toLowerCase();
     const list = guides.filter((x) => (Sx.tag === 'tous' || x.tags.includes(Sx.tag)) && (!q || (x.title + ' ' + x.tags.join(' ') + ' ' + x.intro).toLowerCase().includes(q)));
     el.innerHTML = `
-      <div class="av-top"><span class="av-brand">Jikel<em>Tech</em><i class="av-sec">SOS Tech</i></span></div>
-      <h1 class="av-title">Un problème ? On t'aide.</h1>
-      <p class="av-sub">Des guides pas à pas pour dépanner ton téléphone, ton PC ou ta connexion.</p>
+      <div class="av-top"><span class="av-brand">Jikel<em>Tech</em><i class="av-sec">SOS Ndem</i></span></div>
+      <h1 class="av-title">Un PB / Marta ? On work !</h1>
+      <p class="av-sub">Des guides pas à pas pour dépanner ta situation ou ton problème informatique actuel.</p>
       <div class="hsearch"><span aria-hidden="true">⌕</span><input type="search" id="sosSearch" value="${esc(Sx.q)}" placeholder="Décris ton problème (ex. : wifi, lent, batterie…)" aria-label="Chercher un guide" autocomplete="off"></div>
       <div class="chips-row">${TAGS.map((t) => `<button type="button" class="sub-btn ${Sx.tag === t ? 'active' : ''}" data-tag="${t}">${t === 'tous' ? T('Tous') : cap(t)}</button>`).join('')}</div>
-      <div class="sos-list">${list.length ? list.map((x) => `<button type="button" class="sos-card" data-guide="${esc(x.id)}"><span class="ic">${esc(x.emoji)}</span><span><b>${esc(x.title)}</b><small>${T('{n} étapes', { n: x.steps.length })}</small></span></button>`).join('') : '<p class="av-sub">Aucun guide ne correspond. D\'autres arrivent bientôt.</p>'}</div>
+      <div class="sos-list">${list.length ? list.map((x) => `<button type="button" class="sos-card" data-guide="${esc(x.id)}"><span class="ic">${esc(x.emoji)}</span><span><b>${esc(x.title)}</b></span></button>`).join('') : '<p class="av-sub">Aucun guide ne correspond. D\'autres arrivent bientôt.</p>'}</div>
       <p class="soon-note">De nouveaux guides sont ajoutés régulièrement.</p>`;
     if (Sx.focusSearch) { Sx.focusSearch = false; const i = $('#sosSearch'); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }
   }

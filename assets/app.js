@@ -183,7 +183,7 @@
     const hero = $('#hero');
     if (!ARTICLES.length) {
       hero.innerHTML = '<div class="empty-state" style="grid-column:1/-1">' + T('Les actus arrivent : la première collecte automatique a lieu dans les 30 prochaines minutes.') + '</div>';
-      $('#catSections').innerHTML = '';
+      $('#catSections').innerHTML = ''; if ($('#wandaTop')) $('#wandaTop').innerHTML = '';
       $('#latestList').innerHTML = '';
       $('#moreBtn').hidden = true;
       $('#trending').innerHTML = '';
@@ -204,13 +204,14 @@
     renderForYou(heroIds);
 
     // Section Wanda Info (actus du Cameroun) juste après « À la une »
-    const wandaItems = WANDA.slice(0, 3);
+    const wandaItems = WANDA.slice(0, 4);
     const wandaBlock = wandaItems.length
-      ? `<section class="block" aria-labelledby="sec-wanda"><h2 class="block-title" id="sec-wanda">🇨🇲 Wanda Info<button type="button" class="see-all" data-cat="wanda">${T('Voir tout →')}</button></h2><div class="cat-grid">${wandaItems.map(catCard).join('')}</div></section>`
+      ? `<section class="block" aria-labelledby="sec-wanda"><h2 class="block-title" id="sec-wanda">🇨🇲 Actualité du Cameroun<button type="button" class="see-all" data-cat="wanda">${T('Voir tout →')}</button></h2><div class="cat-grid">${wandaItems.map(catCard).join('')}</div></section>`
       : '';
 
     // Sections par rubrique
-    $('#catSections').innerHTML = wandaBlock + SECTION_ORDER.map((cat) => {
+    if ($('#wandaTop')) $('#wandaTop').innerHTML = wandaBlock;
+    $('#catSections').innerHTML = ($('#wandaTop') ? '' : wandaBlock) + SECTION_ORDER.map((cat) => {
       const items = ARTICLES.filter((a) => a.category === cat && !heroIds.has(a.id)).slice(0, 3);
       if (!items.length) return '';
       return `<section class="block" aria-labelledby="sec-${cat}"><h2 class="block-title" id="sec-${cat}">${esc(catLabel(cat))}<button type="button" class="see-all" data-cat="${cat}">${T('Voir tout →')}</button></h2><div class="cat-grid">${items.map(catCard).join('')}</div></section>`;

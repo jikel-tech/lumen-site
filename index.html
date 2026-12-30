@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>JikelTech — Actus tech, cours et dépannage</title>
 <meta name="description" content="JikelTech rassemble l'actualité tech et du Cameroun (mise à jour toutes les 30 minutes, avec la source), des cours gratuits avec ateliers immersifs et des guides de dépannage pas à pas.">
-<meta name="theme-color" content="#0B0F0D">
+<meta name="theme-color" content="#0D1210">
 <link rel="canonical" href="https://jikeltech.netlify.app/">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/icon-192.png">
@@ -40,9 +40,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="assets/style.css?v=27">
-<link rel="stylesheet" href="assets/shell.css?v=27">
-<link rel="stylesheet" href="assets/extras.css?v=27">
+<link rel="stylesheet" href="assets/style.css?v=34">
+<link rel="stylesheet" href="assets/shell.css?v=34">
+<link rel="stylesheet" href="assets/extras.css?v=34">
+<link rel="stylesheet" href="assets/refonte.css?v=34">
 <script>
 /* Garde-fou JikelTech : si rien ne s'affiche après 8 s, l'appli se répare toute seule (une fois) sans effacer ta progression. */
 (function(){
@@ -114,7 +115,7 @@ try{var h=location.hash,m=h.match(/^#t=(home|news|learn|sos|me)$/);document.body
 <div id="appViews">
   <section class="app-view" id="view-home" aria-label="Accueil"></section>
   <section class="app-view v-learn" id="view-learn" aria-label="Apprendre"></section>
-  <section class="app-view" id="view-sos" aria-label="SOS Tech"></section>
+  <section class="app-view" id="view-sos" aria-label="SOS Ndem"></section>
   <section class="app-view" id="view-me" aria-label="Profil"></section>
 </div>
 
@@ -163,6 +164,7 @@ try{var h=location.hash,m=h.match(/^#t=(home|news|learn|sos|me)$/);document.body
   <div id="homeView">
     <div class="layout">
       <div class="primary">
+        <div id="wandaTop" class="wanda-top"></div>
         <section class="hero" id="hero" aria-label="À la une"></section>
         <div id="forYou"></div>
         <div id="catSections"></div>
@@ -248,7 +250,7 @@ try{var h=location.hash,m=h.match(/^#t=(home|news|learn|sos|me)$/);document.body
     <p class="summary" data-i18n-html="h-a2"><strong>Accueil :</strong> ton prénom, la recherche, ton parcours en cours et la progression de chaque module, puis les actus à la une.</p>
     <p class="summary" data-i18n-html="h-a3"><strong>Actualités :</strong> l'actualité tech (smartphones, intelligence artificielle, logiciels, culture numérique, tech africaine) et <strong>Wanda Info</strong>, l'actualité du Cameroun. Les sources sont collectées automatiquement toutes les 30 minutes. Chaque actu a un résumé court, une photo d'illustration et toujours un lien vers l'article d'origine. Tu peux enregistrer des favoris, filtrer par rubrique et recevoir des recommandations « Pour toi ».</p>
     <p class="summary" data-i18n-html="h-a4"><strong>Apprendre :</strong> sept modules gratuits : Python, Labo Python (un vrai éditeur de code), Réseau, Maintenance PC, Cybersécurité, Linux et Web. Chaque module est découpé en chapitres avec une leçon courte, des exercices-jeux (QCM, ordre, câblage, enquête, code) et un badge. Les derniers chapitres sont des <strong>ateliers immersifs</strong> qui simulent le vrai travail : monter un réseau de cybercafé, réparer des PC, protéger des comptes, administrer un serveur, corriger des pages web.</p>
-    <p class="summary" data-i18n-html="h-a5"><strong>SOS Tech :</strong> des guides pas à pas pour les pannes courantes (téléphone lent, PC qui ne démarre pas, Wi-Fi sans Internet, compte piraté, forfait data qui fond…).</p>
+    <p class="summary" data-i18n-html="h-a5"><strong>SOS Ndem :</strong> des guides pas à pas pour les pannes courantes (téléphone lent, PC qui ne démarre pas, Wi-Fi sans Internet, compte piraté, forfait data qui fond…).</p>
     <p class="summary" data-i18n-html="h-a6"><strong>Profil :</strong> ton prénom, ta photo, tes XP, ton niveau, ta ligue (Bronze à Diamant), tes badges et ton historique. Tu peux sauvegarder ta progression avec un code, et rejoindre si tu veux un classement en ligne facultatif.</p>
     <p class="summary" data-i18n-html="h-a7"><strong>Aussi :</strong> un défi du jour, une analyse hebdomadaire des actus, une newsletter quotidienne (3 actus tech), des notifications, un thème clair ou sombre, le français et l'anglais, et l'installation sur l'écran d'accueil du téléphone avec lecture hors ligne de la dernière version vue.</p>
     <h3 class="mh">Comment ça marche</h3>
@@ -303,9 +305,9 @@ try{var h=location.hash,m=h.match(/^#t=(home|news|learn|sos|me)$/);document.body
     <h3 class="mh">Utilisation du site</h3>
     <p class="summary" data-i18n-html="h-t2">JikelTech est gratuit et destiné à un usage personnel et pédagogique. Tu t'engages à ne pas perturber le site, à ne pas tenter d'accéder aux données des autres et, si tu rejoins le classement, à choisir un prénom ou pseudo respectueux. Un nom inapproprié peut être retiré.</p>
     <h3 class="mh">Contenus et droits d'auteur</h3>
-    <p class="summary" data-i18n-html="h-t3">Les cours, exercices, ateliers, guides SOS Tech, le logo et le design sont la propriété de JikelTech : tu peux t'en servir pour apprendre, pas les revendre ni les republier. Les articles d'actualité appartiennent à leurs auteurs et sources, cités avec un lien vers l'original ; les photos d'illustration viennent de Pexels et Unsplash, et leurs auteurs sont crédités. Si tu es titulaire de droits et souhaites un retrait, écris-nous.</p>
+    <p class="summary" data-i18n-html="h-t3">Les cours, exercices, ateliers, guides SOS Ndem, le logo et le design sont la propriété de JikelTech : tu peux t'en servir pour apprendre, pas les revendre ni les republier. Les articles d'actualité appartiennent à leurs auteurs et sources, cités avec un lien vers l'original ; les photos d'illustration viennent de Pexels et Unsplash, et leurs auteurs sont crédités. Si tu es titulaire de droits et souhaites un retrait, écris-nous.</p>
     <h3 class="mh">Limites de responsabilité</h3>
-    <p class="summary" data-i18n-html="h-t4">Les résumés par IA peuvent contenir des erreurs : réfère-toi à l'article d'origine. Les guides SOS Tech et les cours sont donnés à titre informatif ; suis-les avec prudence et fais appel à un technicien de confiance en cas de doute (surtout pour ouvrir un appareil ou supprimer des données). Les cours ne délivrent pas de diplôme officiel. Le site est fourni tel quel, sans garantie de disponibilité permanente, et peut évoluer ou s'arrêter.</p>
+    <p class="summary" data-i18n-html="h-t4">Les résumés par IA peuvent contenir des erreurs : réfère-toi à l'article d'origine. Les guides SOS Ndem et les cours sont donnés à titre informatif ; suis-les avec prudence et fais appel à un technicien de confiance en cas de doute (surtout pour ouvrir un appareil ou supprimer des données). Les cours ne délivrent pas de diplôme officiel. Le site est fourni tel quel, sans garantie de disponibilité permanente, et peut évoluer ou s'arrêter.</p>
     <h3 class="mh">Liens et loi applicable</h3>
     <p class="summary" data-i18n-html="h-t5">Les liens vers des sites tiers sont fournis pour ton information ; nous ne sommes pas responsables de leur contenu. Les présentes conditions sont soumises au droit camerounais.</p>
   </div>
@@ -343,17 +345,17 @@ try{var h=location.hash,m=h.match(/^#t=(home|news|learn|sos|me)$/);document.body
   <button type="button" class="tab-btn" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg><span>Accueil</span></button>
   <button type="button" class="tab-btn" data-tab="news"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span>Actualités</span></button>
   <button type="button" class="tab-btn" data-tab="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11.5v4.3c0 1.2 2.5 2.7 5.5 2.7s5.5-1.5 5.5-2.7v-4.3"/><path d="M21.5 9v5"/></svg><span>Apprendre</span></button>
-  <button type="button" class="tab-btn" data-tab="sos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5a4 4 0 0 0-5 5L4 16a2 2 0 0 0 2.8 2.8l5.5-5.5a4 4 0 0 0 5-5l-2.5 2.5-2.3-.5-.5-2.3z"/></svg><span>SOS Tech</span></button>
+  <button type="button" class="tab-btn" data-tab="sos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5a4 4 0 0 0-5 5L4 16a2 2 0 0 0 2.8 2.8l5.5-5.5a4 4 0 0 0 5-5l-2.5 2.5-2.3-.5-.5-2.3z"/></svg><span>SOS Ndem</span></button>
   <button type="button" class="tab-btn" data-tab="me"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.7"/><path d="M4.5 20c.8-3.8 3.7-5.8 7.5-5.8s6.7 2 7.5 5.8"/></svg><span>Profil</span></button>
 </nav>
 
-<script defer src="assets/i18n.js?v=27"></script>
-<script defer src="assets/lang-en.js?v=27"></script>
-<script defer src="assets/config.js?v=27"></script>
-<script defer src="assets/app.js?v=27"></script>
-<script defer src="assets/shell.js?v=27"></script>
-<script defer src="assets/learn.js?v=27"></script>
-<script defer src="assets/rank.js?v=27"></script>
-<script defer src="assets/extras.js?v=27"></script>
+<script defer src="assets/i18n.js?v=34"></script>
+<script defer src="assets/lang-en.js?v=34"></script>
+<script defer src="assets/config.js?v=34"></script>
+<script defer src="assets/app.js?v=34"></script>
+<script defer src="assets/shell.js?v=34"></script>
+<script defer src="assets/learn.js?v=34"></script>
+<script defer src="assets/rank.js?v=34"></script>
+<script defer src="assets/extras.js?v=34"></script>
 </body>
 </html>

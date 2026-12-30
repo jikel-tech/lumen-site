@@ -89,7 +89,7 @@
     if (loaded[k]) return loaded[k];
     loaded[k] = new Promise((ok, ko) => {
       const s = document.createElement('script');
-      s.src = 'assets/' + FILES[k] + '?v=27'; s.onload = () => ok(); s.onerror = () => { delete loaded[k]; ko(new Error('load')); };
+      s.src = 'assets/' + FILES[k] + '?v=34'; s.onload = () => ok(); s.onerror = () => { delete loaded[k]; ko(new Error('load')); };
       document.head.appendChild(s);
     });
     return loaded[k];
@@ -149,25 +149,51 @@
   window.JTX = { EP, X, EN, MODS, open, close: () => closeOv(false), body, seeded, shuffle, dayNum, normTxt, award, loadFile, WORDS, FACTS, todayWord, todayFact };
 
   /* ---------- Accueil : cartes « Plus » ---------- */
+  const ICONS = {"ai": "<rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><rect x=\"9\" y=\"9\" width=\"6\" height=\"6\"/><path d=\"M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3\"/>", "tools": "<path d=\"M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6\"/>", "arena": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/>", "exam": "<path d=\"M9 11l3 3L22 4\"/><path d=\"M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11\"/>", "certs": "<circle cx=\"12\" cy=\"8\" r=\"7\"/><path d=\"M8.21 13.89L7 23l5-3 5 3-1.21-9.12\"/>", "comm": "<path d=\"M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z\"/>", "myfeed": "<path d=\"M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16\"/><circle cx=\"5\" cy=\"19\" r=\"1\"/>", "wrapped": "<path d=\"M18 20V10M12 20V4M6 20v-6\"/>"};
   const TILES = [
     ['ai', '🤖', 'Jikel AI', 'Jikel AI'], ['tools', '🧰', 'Outils', 'Tools'], ['arena', '🎮', 'Human Arena', 'Human Arena'],
     ['exam', '📝', 'Examens blancs', 'Mock exams'], ['certs', '🏅', 'Certificats', 'Certificates'], ['comm', '💬', 'Communauté', 'Community'],
     ['myfeed', '📰', 'Mon actualité', 'My news'], ['wrapped', '📈', 'JikelTech Wrapped', 'JikelTech Wrapped'],
   ];
-  function homeHtml() {
+  /* Accueil : Mot du jour et Le saviez-vous, l'un après l'autre (30 s) */
+  let dailyTimer = 0;
+  function dailyPanels() {
     const w = todayWord(), f = todayFact();
-    return `<h2 class="sect-title">${X('Plus de JikelTech', 'More from JikelTech')}</h2>
-      <div class="xtiles">${TILES.map((t) => `<button type="button" class="xtile" data-xo="${t[0]}"><span>${t[1]}</span><b>${X(t[2], t[3])}</b></button>`).join('')}</div>
-      <div class="xdaily"><div class="xk">${X('Mot du jour', 'Word of the day')}</div><h3>${esc(X(w[0], w[1]))}</h3><p>${esc(X(w[2], w[3]))}</p></div>
-      <div class="xdaily alt"><div class="xk">${X('Le saviez-vous ?', 'Did you know?')}</div><p>${esc(X(f[0], f[1]))}</p></div>`;
+    return [
+      `<div class="xk">${X('Mot du jour', 'Word of the day')}</div><h3>${esc(X(w[0], w[1]))}</h3><p>${esc(X(w[2], w[3]))}</p>`,
+      `<div class="xk">${X('Le saviez-vous ?', 'Did you know?')}</div><p class="xfact">${esc(X(f[0], f[1]))}</p>`,
+    ];
   }
-  function paintHome() { const h = $('#homeMore'); if (h) h.innerHTML = homeHtml(); }
+  function paintHome() {
+    const h = $('#homeDaily');
+    clearInterval(dailyTimer);
+    if (!h) return;
+    const P = dailyPanels();
+    let i = 0;
+    h.innerHTML = '<div class="xdaily" id="xdailyBox"></div><div class="xdots"><i class="on"></i><i></i></div>';
+    const box = h.querySelector('#xdailyBox'), dots = h.querySelectorAll('.xdots i');
+    const show = () => { box.innerHTML = P[i]; dots.forEach((d, k) => d.classList.toggle('on', k === i)); };
+    show();
+    dailyTimer = setInterval(() => {
+      if (!box.isConnected) { clearInterval(dailyTimer); return; }
+      if (document.hidden) return;
+      box.classList.add('out');
+      setTimeout(() => { i = (i + 1) % P.length; show(); box.classList.remove('out'); }, 350);
+    }, 30000);
+  }
+  MODS.options = {
+    title: () => X('Options', 'Options'),
+    render(el) {
+      el.innerHTML = `<div class="xlinks opt-list">${TILES.map((t) => `<button type="button" class="xlink" data-xo="${t[0]}"><svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[t[0]] || ''}</svg><span>${X(t[2], t[3])}</span></button>`).join('')}</div>`;
+    },
+  };
   window.JTX.home = paintHome;
   document.addEventListener('click', (e) => {
     const t = e.target.closest('[data-xo]');
     if (!t) return;
     const k = t.dataset.xo;
     if (k === 'ai' || k === 'tools' || k === 'arena' || k === 'exam' || k === 'certs' || k === 'comm' || k === 'sosdiag') open(k, t.dataset.arg);
+    else if (k === 'options') open(k);
     else if (k === 'myfeed' || k === 'wrapped' || k === 'quiz' || k === 'offline') open(k);
   });
 
@@ -316,15 +342,14 @@
   };
 
   /* ---------- Raccourcis dans SOS Tech et Apprendre ---------- */
-  const sosBtn = () => {
-    const v = $('#view-sos');
-    if (!v || $('#xsosbar') || !v.children.length) return;
-    const b = document.createElement('div'); b.id = 'xsosbar'; b.className = 'xbar';
-    b.innerHTML = `<button type="button" class="btn-line" data-xo="sosdiag">🔎 ${X('Diagnostic intelligent', 'Smart diagnosis')}</button><button type="button" class="btn-line" data-xo="ai" data-arg="photo">📷 ${X('Diagnostic par photo', 'Photo diagnosis')}</button>`;
-    v.insertBefore(b, v.firstChild);
-  };
-  new MutationObserver(sosBtn).observe($('#view-sos'), { childList: true });
-  sosBtn();
+  /* Assistant flottant « Toc à un technicien » (onglet SOS Tech) */
+  const fab = document.createElement('button');
+  fab.type = 'button'; fab.id = 'xtech'; fab.className = 'xtech'; fab.dataset.xo = 'ai'; fab.hidden = true;
+  fab.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></svg><span>${X('Ndem Assist', 'Ndem Assist')}</span>`;
+  document.body.appendChild(fab);
+  const paintFab = () => { fab.hidden = !document.body.classList.contains('tab-sos'); };
+  new MutationObserver(paintFab).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+  paintFab();
 
   /* ---------- Démarrage ---------- */
   document.addEventListener('jt:tab', (e) => { if (e.detail === 'home') paintHome(); });

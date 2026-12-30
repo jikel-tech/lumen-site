@@ -1,10 +1,10 @@
 /* Service worker JikelTech : site installable (PWA) + lecture hors ligne de la dernière version vue.
    Il inclut aussi le worker OneSignal pour les notifications push (sans effet tant que OneSignal n'est pas configuré).
    Pense à changer VERSION quand tu modifies index.html, app.js ou style.css pour forcer la mise à jour du cache. */
-const VERSION = 'lumen-v27';
+const VERSION = 'lumen-v34';
 const SHELL = [
   './', 'index.html', 'manifest.json',
-  'assets/style.css?v=27', 'assets/shell.css?v=27', 'assets/i18n.js?v=27', 'assets/lang-en.js?v=27', 'assets/app.js?v=27', 'assets/config.js?v=27', 'assets/shell.js?v=27', 'assets/learn.js?v=27', 'assets/rank.js?v=27', 'assets/extras.js?v=27', 'assets/extras.css?v=27',
+  'assets/style.css?v=34', 'assets/shell.css?v=34', 'assets/i18n.js?v=34', 'assets/lang-en.js?v=34', 'assets/app.js?v=34', 'assets/config.js?v=34', 'assets/shell.js?v=34', 'assets/learn.js?v=34', 'assets/rank.js?v=34', 'assets/extras.js?v=34', 'assets/extras.css?v=34', 'assets/refonte.css?v=34',
   'assets/categories/default.svg', 'assets/categories/smartphones.svg', 'assets/categories/ia.svg',
   'assets/categories/logiciels.svg', 'assets/categories/culture.svg', 'assets/categories/afrique.svg',
   'icons/icon-192.png',

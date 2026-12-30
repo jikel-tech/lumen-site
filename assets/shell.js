@@ -201,23 +201,34 @@
     }).join('');
   }
 
+  function rows(list) {
+    const app = APP();
+    return list.map((a) => {
+      const bg = photoOk(a.image) ? `style="background-image:url('${esc(a.image)}')"` : `style="background-image:url('assets/categories/${esc(app.catKey(a.category))}.svg')"`;
+      return `<button type="button" class="xrow" data-art="${esc(a.id)}"><span class="th" ${bg}></span><span><span class="k">${esc(a.category === 'wanda' && a.sub && app.wsubs && app.wsubs[a.sub] ? app.wsubs[a.sub] : app.catLabel(a.category))}</span><h4>${esc(a.title)}</h4><small>${esc(a.source)} · ${esc(app.timeAgo(a.pubDate))}</small></span></button>`;
+    }).join('');
+  }
+  function cmHtml() {
+    const app = APP();
+    const list = app && app.wanda ? [...app.wanda].sort((a, b) => app.score(b) - app.score(a)).slice(0, 3) : [];
+    if (!list.length) return '<p class="av-sub">' + T('Les actus du Cameroun arrivent très bientôt.') + '</p>';
+    return rows(list);
+  }
   function renderHome() {
     const p = getProfile();
     const ask = !p.name && !store.get('jt_name_skip');
     $('#view-home').innerHTML = `
-      <div class="av-top"><span class="av-brand">Jikel<em>Tech</em></span><button type="button" class="avatar-btn" data-act="to-me" aria-label="Mon profil" style="background:none;border:none;padding:0;cursor:pointer">${avatarHtml()}</button></div>
-      <h1 class="greet">${greeting()}${p.name ? ', <em>' + esc(p.name) + '</em>' : ''} 👋</h1>
+      <div class="av-top"><span class="av-brand">Jikel<em>Tech</em></span>
+        <form class="hsearch mini" id="homeSearch" role="search"><span aria-hidden="true">⌕</span><input type="search" id="homeSearchInput" placeholder="Rechercher" aria-label="Recherche" autocomplete="off"></form>
+        <button type="button" class="menu-btn" data-xo="options" aria-label="Options"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+      <h1 class="greet">${greeting()}${p.name ? ', <em>' + esc(p.name) + '</em>' : ''}</h1>
       <p class="greet-sub">Qu'est-ce qu'on fait aujourd'hui ?</p>
       ${ask ? `<div class="name-ask"><p>Comment dois-je t'appeler ?</p>
         <form id="nameForm"><input id="nameInput" type="text" maxlength="24" placeholder="Ton prénom" autocomplete="given-name" aria-label="Ton prénom"><button class="btn-main" type="submit">OK</button></form>
         <small>Pas de compte : ton prénom reste sur ton téléphone. <button type="button" data-act="skip-name" style="background:none;border:none;color:var(--phosphor);cursor:pointer;font:inherit;text-decoration:underline">Plus tard</button></small></div>` : ''}
-      <form class="hsearch" id="homeSearch" role="search"><span aria-hidden="true">⌕</span><input type="search" id="homeSearchInput" placeholder="Rechercher une actu, une marque, un sujet…" aria-label="Recherche" autocomplete="off"></form>
-      <div class="hcards">
-        <button type="button" class="hcard sos" data-act="to-sos"><span class="ic">🛠️</span><b>SOS Tech</b><small>Une panne ? On t'aide pas à pas.</small></button>
-        <button type="button" class="hcard learn" data-act="to-learn"><span class="ic">🎓</span><b>Apprendre</b><small>Cours, jeux et badges.</small></button>
-        <button type="button" class="hcard" data-act="to-news"><span class="ic">📰</span><b>Actualités</b><small>Tech et Cameroun, en bref.</small></button>
-      </div>
-      <div id="homeMore"></div>
+      <div id="homeDaily" class="hdaily"></div>
+      <h2 class="sect-title">🇨🇲 Actualité du Cameroun en vogue <button type="button" data-act="to-news">Tout →</button></h2>
+      <div id="homeCm">${cmHtml()}</div>
       <h2 class="sect-title">Ton parcours</h2>
       <div id="homeParcours">${parcoursHtml()}</div>
       <h2 class="sect-title">À la une <button type="button" data-act="to-news">Toutes les actus →</button></h2>
@@ -258,7 +269,7 @@
   });
 
   // Les actus arrivent après le chargement : on met à jour l'extrait sans toucher au champ de recherche.
-  document.addEventListener('lumen:data', () => { if (current === 'home' && $('#homeExtract')) { $('#homeExtract').innerHTML = extractHtml(); I18N.apply($('#homeExtract')); } });
+  document.addEventListener('lumen:data', () => { if (current === 'home' && $('#homeExtract')) { $('#homeExtract').innerHTML = extractHtml(); if ($('#homeCm')) $('#homeCm').innerHTML = cmHtml(); I18N.apply($('#view-home')); } });
   document.addEventListener('jt:ready', () => { if (current === 'home' && $('#homeParcours')) { $('#homeParcours').innerHTML = parcoursHtml(); I18N.apply($('#homeParcours')); } });
 
   /* ---------- Profil ---------- */
@@ -313,25 +324,43 @@
       const tile = (v, ico, t, sub) => `<button type="button" class="tile2" data-view="${v}"><span class="ti">${ico}</span><span class="tx"><b>${t}</b><small>${sub}</small></span><i class="ch">›</i></button>`;
       const avatar = p.photo ? `<span class="avatar photo big"><img src="${p.photo}" alt=""></span>` : avatarHtml('big');
       const msg = g.xp === 0 ? [T('Bienvenue !'), T('Valide ton premier chapitre 🚀')] : [T('Continue d\'avancer !'), T('Tu es sur la bonne voie 💪')];
+      const since = (() => { const d = p.since ? new Date(p.since) : null; return d && !isNaN(d) ? d.toLocaleDateString(I18N.locale, { month: 'long', year: 'numeric' }) : ''; })();
+      const stat = (ico, v, l) => `<div class="pstat"><span class="pi">${ico}</span><b>${v}</b><small>${l}</small></div>`;
+      const rw = (a, ico, tt) => `<button type="button" class="prow" ${a}><span class="pi">${ico}</span><b>${tt}</b><i>›</i></button>`;
+      const ICO = {
+        stats: '<svg viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>',
+        fav: '<svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>',
+        def: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>',
+        rew: '<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><path d="M8.2 13.9L7 23l5-3 5 3-1.2-9.1"/></svg>',
+        rank: '<svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>',
+        set: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>',
+        help: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg>',
+      };
       html = `<div class="av-top"><span class="av-brand">Jikel<em>Tech</em><i class="av-sec">${T('Profil')}</i></span></div>
-        <div class="hero">
-          <button type="button" class="hero-edit" data-me="editname" aria-label="${T('Changer mon prénom')}">✎</button>
-          <label class="me-photo" for="photoInput" aria-label="${T('Changer la photo')}">${avatar}<span class="cam" aria-hidden="true">📷</span></label>
+        <div class="phead">
+          <label class="me-photo" for="photoInput" aria-label="${T('Changer la photo')}">${avatar}</label>
           <input type="file" id="photoInput" accept="image/*" hidden>
-          <div class="hero-name"><b id="heroName">${p.name ? esc(p.name) : T('Invité')}</b> <span>${L.cur.e}</span></div>
-          <form class="me-name-form" id="meNameForm" hidden><input class="field" id="meName" type="text" maxlength="24" placeholder="Ton prénom" value="${esc(p.name)}" aria-label="Ton prénom"><button class="btn-line" type="submit">✓</button></form>
-          <p class="hero-tag">${T('Apprendre • Explorer • Réussir')}</p>
-          <div class="hero-pills"><span class="pill2">📊 ${T('Niveau')} ${lv.lvl}</span><span class="pill2">⭐ ${fmtN(g.xp)} XP</span></div>
+          <button type="button" class="hero-edit" data-me="editname" aria-label="${T('Changer mon prénom')}">✎</button>
+          <div class="pinfo">
+            <div class="hero-name"><b id="heroName">${p.name ? esc(p.name) : T('Invité')}</b> <span>${L.cur.e}</span></div>
+            <form class="me-name-form" id="meNameForm" hidden><input class="field" id="meName" type="text" maxlength="24" placeholder="Ton prénom" value="${esc(p.name)}" aria-label="Ton prénom"><button class="btn-line" type="submit">✓</button></form>
+            ${since ? `<small class="psince">${T('Membre depuis')} ${esc(since)}</small>` : ''}
+            <div class="plvl"><span>${T('Niveau')} ${lv.lvl}</span><span>${lv.into}%</span></div>
+            <div class="pbar"><i style="width:${lv.into}%"></i></div>
+          </div>
         </div>
-        <h3 class="space-t">⭐ ${T('Ton espace')}</h3>
-        <div class="tiles2">
-          ${tile('rewards', '🏅', T('Mes récompenses'), T('Médailles & Badges'))}
-          ${tile('rank', '🏆', T('Classement'), T('Top 100'))}
-          ${tile('progress', '📈', T('Ma progression'), T('Stats & Historique'))}
-          ${tile('settings', '⚙️', T('Paramètres'), T('Notifications, Thème…'))}
-          ${tile('info', 'ℹ️', T('Informations'), T('À propos, Contact…'))}
+        <div class="pstats4">
+          ${stat('⭐', fmtN(g.xp), 'XP')}${stat('🏆', g.badges.length, T('Badges'))}${stat('🔥', (g.streak && g.streak.count) || 0, T('Séries'))}${stat(L.cur.e, '', T('Classement'))}
         </div>
-        <div class="encour"><span>👑</span><div><b>${msg[0]}</b><small>${msg[1]}</small></div></div>`;
+        <div class="prows">
+          ${rw('data-view="progress"', ICO.stats, T('Mes statistiques'))}
+          ${rw('data-me="favs"', ICO.fav, T('Mes favoris'))}
+          ${rw('data-xo="arena"', ICO.def, T('Mes défis'))}
+          ${rw('data-view="rewards"', ICO.rew, T('Mes récompenses'))}
+          ${rw('data-view="rank"', ICO.rank, T('Classement'))}
+          ${rw('data-view="settings"', ICO.set, T('Paramètres du compte'))}
+          ${rw('data-view="info"', ICO.help, T('Aide & Support'))}
+        </div>`;
     } else if (meView === 'rewards') {
       html = head(T('Mes récompenses'), '🏆') + tabs(['🏅 ' + T('Médailles'), '🎖️ ' + T('Badges')]);
       if (meTab === 0) {
@@ -442,6 +471,7 @@
     const b = e.target.closest('[data-me]');
     if (!b) return;
     const act = b.dataset.me;
+    if (act === 'favs') { if (window.LUMEN_APP && window.LUMEN_APP.openCategory) window.LUMEN_APP.openCategory('favoris'); setTab('news'); return; }
     if (act === 'back') { meView = 'hub'; meTab = 0; renderMe(); scrollTo(0, 0); }
     else if (act === 'editname') { $('.hero-name').hidden = true; const fm = $('#meNameForm'); fm.hidden = false; $('#meName').focus(); $('#meName').select(); }
     else if (act === 'theme') { $('#themeToggle').click(); renderMe(); }

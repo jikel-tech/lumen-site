@@ -74,7 +74,7 @@
       <textarea class="xin" id="qT" rows="3" maxlength="270" placeholder="https://jikeltech.netlify.app">https://jikeltech.netlify.app</textarea>
       <div class="xcenter"><canvas id="qC" width="280" height="280"></canvas></div><p class="xerr" id="qE"></p>
       <div class="xrow wrap"><button type="button" class="btn-main" id="qD">⬇️ ${X('Télécharger (PNG)', 'Download (PNG)')}</button></div>`);
-    if (!window.JTQR) await new Promise((ok) => { const s = document.createElement('script'); s.src = 'assets/qr.js?v=27'; s.onload = ok; s.onerror = ok; document.head.appendChild(s); });
+    if (!window.JTQR) await new Promise((ok) => { const s = document.createElement('script'); s.src = 'assets/qr.js?v=28'; s.onload = ok; s.onerror = ok; document.head.appendChild(s); });
     const run = () => { const t = $('#qT', el).value; const ok = t && window.JTQR && window.JTQR.draw($('#qC', el), t, 560); $('#qE', el).textContent = !t ? '' : ok ? '' : X('Texte trop long ou générateur indisponible.', 'Text too long or generator unavailable.'); if (!ok) { const c = $('#qC', el); c.getContext('2d').clearRect(0, 0, c.width, c.height); } };
     el.oninput = run; run();
     $('#qD', el).onclick = () => { const a = document.createElement('a'); a.download = 'qr-jikeltech.png'; a.href = $('#qC', el).toDataURL('image/png'); a.click(); };

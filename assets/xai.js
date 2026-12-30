@@ -14,7 +14,7 @@
   const bump = () => jset('jt_aiuse', { d: dayKey(), n: used() + 1 });
 
   MODS.ai = {
-    title: () => 'Jikel AI',
+    title: () => 'Ndem Assist',
     render(el, arg) {
       let mode = 'chat', hist = jget('jt_aichat', []), file = null, busy = false, speak = false, rec = null;
       if (arg === 'photo') mode = 'photo';
@@ -29,8 +29,17 @@
       const list = $('#aL', el), inp = $('#aI', el);
       const hint = () => ({ chat: X('Pose ta question tech…', 'Ask your tech question…'), doc: X('Joins une image ou un PDF, puis demande ce que tu veux…', 'Attach an image or PDF, then ask…'), photo: X('Joins la photo de la panne et décris-la…', 'Attach the fault photo and describe it…'), img: X('Décris l\'image à créer (en anglais = meilleur résultat)', 'Describe the image to create') })[mode];
       const paintModes = () => { $$('#aM .xchip', el).forEach((c) => c.classList.toggle('on', c.dataset.m === mode)); inp.placeholder = hint(); };
-      const bubble = (role, html) => { const d = document.createElement('div'); d.className = 'xmsg ' + role; d.innerHTML = html; list.appendChild(d); list.scrollTop = list.scrollHeight; d.scrollIntoView({ block: 'nearest' }); return d; };
-      const paintHist = () => { list.innerHTML = ''; if (!hist.length) bubble('model', md(X('Salut ! Je suis Jikel AI. Pose-moi une question sur ton téléphone, ton PC, Internet ou la sécurité, ou envoie-moi une photo.', 'Hi! I\'m Jikel AI. Ask me about your phone, PC, Internet or security, or send me a photo.'))); hist.forEach((m) => bubble(m.role, md(m.text))); };
+      const bubble = (role, html) => { const w0 = list.querySelector('.xwelcome'); if (w0) w0.remove(); const d = document.createElement('div'); d.className = 'xmsg ' + role; d.innerHTML = html; list.appendChild(d); list.scrollTop = list.scrollHeight; d.scrollIntoView({ block: 'nearest' }); return d; };
+      const SUG = [['Mon téléphone est lent', 'My phone is slow'], ['Le Wi-Fi est connecté mais sans Internet', 'Wi-Fi connected but no Internet'], ['Mon PC ne démarre plus', 'My PC will not start']];
+      const paintHist = () => {
+        list.innerHTML = '';
+        if (!hist.length) {
+          const d = document.createElement('div'); d.className = 'xwelcome';
+          d.innerHTML = `<h2>${X('Comment puis-je t\'aider ?', 'How can I help?')}</h2><p>${X('Décris ta panne, ou envoie une photo.', 'Describe the problem, or send a photo.')}</p><div class="xsug">${SUG.map((s) => `<button type="button" data-sug="${esc(X(s[0], s[1]))}">${esc(X(s[0], s[1]))}</button>`).join('')}</div>`;
+          list.appendChild(d);
+        }
+        hist.forEach((m) => bubble(m.role, md(m.text)));
+      };
       const save = () => jset('jt_aichat', hist.slice(-20));
       const say = (t) => { if (!speak || !window.speechSynthesis) return; try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t.replace(/[*`#]/g, '')); u.lang = EN ? 'en-GB' : 'fr-FR'; speechSynthesis.speak(u); } catch { /* ignore */ } };
       const setFile = (f) => { file = f; const b = $('#aF', el); b.hidden = !f; b.innerHTML = f ? `📎 ${esc(f.name)} <button type="button" class="btn-line" id="aFx">✕</button>` : ''; };
@@ -91,6 +100,7 @@
 
       el.onclick = (e) => {
         const b = e.target.closest('button'); if (!b) return;
+        if (b.dataset.sug) { inp.value = b.dataset.sug; inp.focus(); return; }
         if (b.dataset.m) { mode = b.dataset.m; paintModes(); if (mode === 'photo' || mode === 'doc') $('#aFile', el).click(); }
         else if (b.id === 'aA') $('#aFile', el).click();
         else if (b.id === 'aS') send();
