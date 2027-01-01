@@ -1,5 +1,6 @@
 {
   "ids": [
+    "d5dadc74ce60",
     "09389c6ce945",
     "a90c29aaca42",
     "695232ad928c",
@@ -58,8 +59,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "smartphones",
+  "lastCategory": "ia",
   "log": [
+    {
+      "at": "2027-01-01T23:02:53.145Z",
+      "id": "d5dadc74ce60",
+      "title": "« Jusqu’à 30 % plus rapide » : ce concurrent gratuit du DLSS fonctionne sur les cartes graphiques Nvidia, AMD et Intel",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2027-01-01T16:14:55.574Z",
       "id": "09389c6ce945",
@@ -496,15 +506,6 @@
       "at": "2026-10-26T22:08:02.284Z",
       "id": "ecc95cef60a3",
       "title": "Uh oh, it sounds like the iPhone Duo keeps cracking and users aren’t happy about it",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-26T14:42:53.146Z",
-      "id": "2dc6fbaa04aa",
-      "title": "Le budget du film Elden Ring serait immense, et c’est une excellente nouvelle",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
