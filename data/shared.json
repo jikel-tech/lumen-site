@@ -1,5 +1,6 @@
 {
   "ids": [
+    "09389c6ce945",
     "a90c29aaca42",
     "695232ad928c",
     "64f1f2104840",
@@ -57,8 +58,17 @@
     "d1259963a189",
     "2d8a9344d027"
   ],
-  "lastCategory": "logiciels",
+  "lastCategory": "smartphones",
   "log": [
+    {
+      "at": "2027-01-01T16:14:55.574Z",
+      "id": "09389c6ce945",
+      "title": "Google augmente discrètement les prix des Pixel 11 en France : jusqu’à 310 € de hausse dès le 1er janvier",
+      "results": {
+        "facebook": "publié",
+        "x": "ignoré (secrets absents)"
+      }
+    },
     {
       "at": "2026-12-31T23:00:36.467Z",
       "id": "a90c29aaca42",
@@ -495,15 +505,6 @@
       "at": "2026-10-26T14:42:53.146Z",
       "id": "2dc6fbaa04aa",
       "title": "Le budget du film Elden Ring serait immense, et c’est une excellente nouvelle",
-      "results": {
-        "facebook": "publié",
-        "x": "ignoré (secrets absents)"
-      }
-    },
-    {
-      "at": "2026-10-25T20:11:48.153Z",
-      "id": "2bc6d868814e",
-      "title": "Panne géante chez Orange, failles PHP et test de l’iPhone Duo – le récap’ tech de la semaine",
       "results": {
         "facebook": "publié",
         "x": "ignoré (secrets absents)"
